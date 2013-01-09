@@ -1,0 +1,1 @@
+Welcome to the sebasic4 wiki!
