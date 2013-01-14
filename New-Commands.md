@@ -6,7 +6,7 @@ COLOR _&lt;0-255&gt;_
 
 DELETE _&lt;first line&gt;,&lt;last line&gt;_
 
-EDIT [_&lt;line number&gt;_]
+EDIT _&lt;line number&gt;_
 
 FAST
 
