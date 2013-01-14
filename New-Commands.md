@@ -26,4 +26,4 @@ SLOW
 
 SOUND _&lt;register,value&gt;_ [;]
 
-UDG 7 | 8
+UDG [7 | 8]
