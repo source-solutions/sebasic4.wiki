@@ -1,8 +1,8 @@
 CALL _&lt;address&gt;_
 
-CLUT _&lt;0-3&gt;_
+CLUT _&lt;0-3&gt;_[;]
 
-COLOR _&lt;0-255&gt;_
+COLOR _&lt;0-255&gt;_[;]
 
 DELETE _&lt;first line&gt;,&lt;last line&gt;_
 
