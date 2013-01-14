@@ -27,3 +27,12 @@ SLOW
 SOUND _&lt;register,value&gt;_ [;]
 
 UDG [7 | 8]
+
+# Old Command Equivalents
+
+LPRINT **PRINT #3**
+LLIST **LIST #3**
+BRIGHT 0: FLASH 0 **CLUT 0**
+BRIGHT 1: FLASH 0 **CLUT 1**
+BRIGHT 0: FLASH 1 **CLUT 2**
+BRIGHT 1: FLASH 1 **CLUT 3**
