@@ -1,0 +1,14 @@
+CALL _&lt;address&gt;_
+CLUT _&lt;0-3&gt;_
+COLOR _&lt;0-255&gt;_
+DELETE _&lt;first line&gt;,&lt;last line&gt;_
+EDIT [_&lt;line number&gt;_]
+FAST
+LDIR _&lt;source&gt;,&lt;destination&gt;,&lt;bytes&gt;_
+MODE _&lt;0-1&gt;_
+ON ERROR GOTO _&lt;line number&gt;_ | CONTINUE | STOP
+PALETTE _&lt;register&gt;,&lt;value&gt;_
+RENUM _&lt;start line&gt;,&lt;step&gt;_
+RESET
+SOUND _&lt;register,value&gt;_[;]
+UDG 7 | 8
