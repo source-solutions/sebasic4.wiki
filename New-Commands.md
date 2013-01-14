@@ -14,7 +14,7 @@ LDIR _&lt;source&gt;,&lt;destination&gt;,&lt;bytes&gt;_
 
 MODE _&lt;0-1&gt;_
 
-ON ERROR GOTO _&lt;line number&gt;_ | CONTINUE | STOP
+ON ERROR [GOTO _&lt;line number&gt;_ | CONTINUE | STOP]
 
 PALETTE _&lt;register&gt;,&lt;value&gt;_
 
