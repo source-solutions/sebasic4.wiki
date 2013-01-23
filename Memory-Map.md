@@ -32,4 +32,4 @@ ELINE                         WORKSP                   STKBOT       STKEND
    |       |                     |    |
 STKEND    SP CHANS          RAMTOP  PRAMT</pre>
 
-\* In MODE 1 the entire area from 16384 to 23549 is available to the user as in this mode the screen is not store in main RAM. The area from 16384 to 17407 can be used to store a code-page for use with 8-bit character sets.
+\* In MODE 1 the entire area from 16384 to 23549 is available to the user as in this mode the screen is not stored in main RAM. The area from 16384 to 17407 can be used to store a code-page for use with 8-bit character sets.
