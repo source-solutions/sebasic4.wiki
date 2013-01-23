@@ -26,6 +26,6 @@ The SOUND command is followed by pairs of numbers, the pairs separates by semico
 # AY-3-891x Note Tables
 Note that the discrepancies in the tables in the TS2068 User Manual and the TS2068 Intermediate/Advanced Guide are due to the former being calculated against a 1.75 Mhz chip with truncation instead of rounding, and the latter being calculated on the TS2068 ROM which contains floating point errors that were present in the original ROM.
 
-[1.75000 Mhz](1.75000 Mhz) - Chloe 280SE, TC2068, Spectrum 16K/48K with external AY  
-[1.76400 Mhz](1.76400 Mhz) - TS2068  
-[1.77345 Mhz](1.77345 Mhz) - Spectrum 128K
+[Note Table (1.75000 Mhz)](Note Table (1.75000 Mhz)) - Chloe 280SE, TC2068, Spectrum 16K/48K with external AY  
+[Note Table (1.76400 Mhz)](Note Table (1.76400 Mhz)) - TS2068  
+[Note Table (1.77345 Mhz)](Note Table (1.77345 Mhz)) - Spectrum 128K
