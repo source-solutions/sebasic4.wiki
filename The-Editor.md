@@ -1,7 +1,7 @@
 The line editing capabilities have been greatly enhanced by SE BASIC. The cursor shows the current mode:
 
-**[.]** CAPS OFF
-**[’]** CAPS ON
+**[.]** CAPS OFF  
+**[’]** CAPS ON  
 **[I]** INSERT
 
 You will notice that [E] (EXTENDED mode) is missing. You can still use Control (Shift+Alternate) and the number keys to insert control codes, but all symbols are now accessed with Alternate and a key, for instance Alternate ‘I’ produces the copyright symbol. Holding down Shift in caps mode will produce a lower case letter and you can now cursor up and down in an EDIT line.
