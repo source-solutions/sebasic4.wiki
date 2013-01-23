@@ -39,7 +39,7 @@ Although SE BASIC IV does not allow you to create named procedures, you can use 
   20 GOSUB HISCORE
 1000 REM PROC: HISCORE</pre>
 
-**Note**: If you RENUMber your program you will have to manually change your definitions. Therefore you should use the REM statement to label your procedures.
+**Note**: If you renumber your program you will have to manually change your definitions. Therefore you should use the REM statement to label your procedures.
 
 # BOOLEAN LOGIC
 SE BASIC IV provides three Boolean operators, AND, OR, and NOT. The result of testing these operators is always 1 (true) or 0 (false). To make programs easier to read it may be worth defining variables for these results as follows:
