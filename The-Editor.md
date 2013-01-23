@@ -1,6 +1,6 @@
 The line editing capabilities have been greatly enhanced by SE BASIC. The cursor shows the current mode:
 
-**<code>[.]</code>** CAPS OFF  
+**<code>[,]</code>** CAPS OFF  
 **<code>[’]</code>** CAPS ON  
 **<code>[I]</code>** INSERT
 
