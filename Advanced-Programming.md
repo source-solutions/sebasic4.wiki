@@ -55,7 +55,7 @@ The double POKE command can be implemented as follows:
 
 <pre>10 POKE address, number - INT(number/256)*256
 20 POKE address + 1, INT(number/256)</pre>
- ‬
+
 # FREE ()
 This will return the same result as DEF FN F()=65536-USR 7962 does on the original ROM:
 
