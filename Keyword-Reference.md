@@ -441,7 +441,7 @@ RUN [int-num-expr]
 _Statement/Command_  
 SAVE string-expr [LINE int-num-expr]  
 SAVE string-expr CODE int-num-expr,int-num-expr  
-SAVE string-expr DATA letter[$]()  
+SAVE string-expr DATA letter\[$]()  
 SAVE string-expr SCREEN
 
 **SCREEN$**  
@@ -537,5 +537,5 @@ VAL$ string-expr
 _Command/Statement_  
 VERIFY string-expr  
 VERIFY string-expr CODE [int-num-expr][,int-num-expr]  
-VERIFY string-expr DATA letter[$]()  
+VERIFY string-expr DATA letter\[$]()  
 VERIFY string-expr SCREEN$
