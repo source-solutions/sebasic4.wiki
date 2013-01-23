@@ -3,7 +3,7 @@ This wiki replaces previous versions of the user guide.
 # Contents
 
 [Overview](Overview)  
-&nbsp;&nbsp;&nbsp;[New%20Commands](New%20Commands)  
+&nbsp;&nbsp;&nbsp;[New Commands](New%20Commands)  
 &nbsp;&nbsp;&nbsp;[New%20Functions](New%20Functions)  
 [Getting%20Started](Getting%20Started)  
 &nbsp;&nbsp;&nbsp;[The%20Keyboard](The%20Keyboard)  
