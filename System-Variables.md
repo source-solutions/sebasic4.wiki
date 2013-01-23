@@ -1,5 +1,4 @@
-<pre>OLDSP       23550   Used by DEF FN.  
-KSTATE      23552   (8) Keyboard state.  
+<pre>KSTATE      23552   (8) Keyboard state.  
 LASTK       23560   Shift and key code from last key press.  
 REPDEL      23561   Delay before keys auto-repeat (in 50ths. of a second); normally 25.  
 REPSPD      23562   Delay between key repeats (in 50ths. of a second); normally 2.
