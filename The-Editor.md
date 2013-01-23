@@ -4,7 +4,7 @@ The line editing capabilities have been greatly enhanced by SE BASIC. The cursor
 **<code>[’]</code>** CAPS ON  
 **<code>[I]</code>** INSERT
 
-You will notice that [E] (EXTENDED mode) is missing. You can still use Control (Shift+Alternate) and the number keys to insert control codes, but all symbols are now accessed with Alternate and a key, for instance Alternate ‘I’ produces the copyright symbol. Holding down Shift in caps mode will produce a lower case letter and you can now cursor up and down in an EDIT line.
+You will notice that \[E] (EXTENDED mode) is missing. You can still use Control (Shift+Alternate) and the number keys to insert control codes, but all symbols are now accessed with Alternate and a key, for instance Alternate ‘I’ produces the copyright symbol. Holding down Shift in caps mode will produce a lower case letter and you can now cursor up and down in an EDIT line.
 
 Because the placement of the EDIT key on some keyboards can cause you to frequently lose lines of code, it is replaced with the TAB key, enabling you to enter tab stops directly in a string. Instead, it is possible to edit any line in the program by using the ‘EDIT’ command. This command is followed by a numeric expression that shows which line is to be edited. If the required line does not exist, then the next program line is used. If no parameter is supplied, the last line entered is used; the equivalent of pressing the EDIT key.
 
