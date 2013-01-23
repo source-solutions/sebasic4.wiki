@@ -1,3 +1,4 @@
+The following commands do not have equivalents in the ZX Spectrum ROM.
 
 # Editing Commnads
 
@@ -36,10 +37,10 @@ A command used to toggle 8-bit character set support on and off where b is 7 or 
 
 #CPU Commands
 
-**FAST**
+**FAST**  
 A command used to enable maximum CPU speed on the Chloe 280SE.
 
-**SLOW**
+**SLOW**  
 A command used to set the CPU speed to 3.5Mhz on the Chloe 280SE.
 
 #Miscellaneous Commands
@@ -47,20 +48,20 @@ A command used to set the CPU speed to 3.5Mhz on the Chloe 280SE.
 **CALL** _&lt;address&gt;_  
 A command used to call a machine code routine without assigning the value returned in BC.
 
-**ON ERROR** [GOTO _&lt;line number&gt;_ | CONTINUE | STOP]
+**ON ERROR** [GOTO _&lt;line number&gt;_ | CONTINUE | STOP]  
 Use ON ERROR GOTO n to go to line ‘n’ when an error is trapped. Use ON ERROR CONTINUE to continue the program without displaying the error message. Use ON ERROR STOP to display the error message. See Error Trapping.
 
 **PUT** _&lt;source&gt;,&lt;destination&gt;,&lt;bytes&gt;_  
 A command to enable access to the Z80’s LDIR (block copy) instruction. A total of l bytes are copied from the source address s to the destination address d. Use with extreme caution as overwriting the system variables or the BASIC program will probably cause a crash.
 
-**SOUND** _&lt;register,value&gt;_ [;]
+**SOUND** _&lt;register,value&gt;_ [;]  
 A command used to produce sound effects and three channel tunes in computers fitted with an AY-3-8912 sound chip. See Programmable Sound Generator.
 
 # Old Command Equivalents
-BRIGHT 0: FLASH 0: **CLUT 0**
-BRIGHT 1: FLASH 0: **CLUT 1**
-BRIGHT 0: FLASH 1: **CLUT 2**
-BRIGHT 1: FLASH 1: **CLUT 3**
-BRIGHT 8: FLASH 8: **CLUT 8**
-LLIST: **LIST #3**
+BRIGHT 0: FLASH 0: **CLUT 0**  
+BRIGHT 1: FLASH 0: **CLUT 1**  
+BRIGHT 0: FLASH 1: **CLUT 2**  
+BRIGHT 1: FLASH 1: **CLUT 3**  
+BRIGHT 8: FLASH 8: **CLUT 8**  
+LLIST: **LIST #3**  
 LPRINT: **PRINT #3**
