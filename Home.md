@@ -2,7 +2,7 @@ This wiki replaces previous versions of the user guide.
 
 # Contents
 
-[Overview](../wiki/Overview)  
+[Overview](/wiki/Overview)  
 &nbsp;&nbsp;&nbsp;[New Commands](../wiki/New-Commands)  
 &nbsp;&nbsp;&nbsp;[New Functions](../wikiNew-Functions)  
 [Getting Started](../wikiGetting-Started)  
