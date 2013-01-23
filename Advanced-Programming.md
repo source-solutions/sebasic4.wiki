@@ -20,7 +20,7 @@ Although SE BASIC IV does not include an ELSE command, IF ... ELSE can be constr
 # WHILE ... DO
 In this kind of loop the test is carried out first. For example:
 
-<pre>10 IF i =< 100 THEN GOTO 40
+<pre>10 IF i =&lt; 100 THEN GOTO 40
 20 INPUT “Enter a number above 100: “; i
 30 GOTO 10
 40 REM END</pre>
@@ -28,9 +28,9 @@ In this kind of loop the test is carried out first. For example:
 # REPEAT ... UNTIL
 In this kind of loop the commands are carried out first. For example:
 
-10 INPUT “Enter a number above 100: “; i
-20 IF i =< 100 THEN GOTO 10
-30 REM END
+<pre>10 INPUT “Enter a number above 100: “; i
+20 IF i =&lt; 100 THEN GOTO 10
+30 REM END</pre>
 
 # NAMED PROCEDURES
 Although SE BASIC IV does not allow you to create named procedures, you can use definitions to make your programs more readable. For example:
