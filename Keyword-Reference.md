@@ -149,7 +149,7 @@ CLEAR [num-expr]
 _Statement/Command_  
 CLOSE #int-num-expr
 
-**CLS**
+**CLS**  
 _Statement/Command_  
 CLS
 
