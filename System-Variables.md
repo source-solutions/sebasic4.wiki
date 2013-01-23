@@ -1,4 +1,4 @@
-OLDSP       23550   Used by DEF FN.  
+<pre>OLDSP       23550   Used by DEF FN.  
 KSTATE      23552   (8) Keyboard state.  
 LASTK       23560   Shift and key code from last key press.  
 REPDEL      23561   Delay before keys auto-repeat (in 50ths. of a second); normally 25.  
@@ -6,9 +6,7 @@ REPSPD      23562   Delay between key repeats (in 50ths. of a second); normally 
 DEFADD      23563   (2) DEF FN address (offset).  
 KDATA       23565   Used by keyscan.  
 TVDATA      23566   (2) Used in handling control codes and their parameters.  
-STREAMS     23568   (38) For streams -3 to 15, a word gives the displacement  
-                    from the start of the channels area to the assigned channel.  
-                    If the word is zero, the stream is closed.  
+STREAMS     23568   (38) For streams -3 to 15, a word gives the displacement from the start of the channels area to the assigned channel. If the word is zero, the stream is closed.  
 CHARS       23606   (2) Address 256 bytes below start of main character set.  
 ERRSOUND    23608   Length of error sound in 50ths. of a second; normally 60.  
 CLICK       23609   Length of keyboard click (normally zero).  
@@ -40,8 +38,7 @@ STKEND      23653   (2) End of floating point calculator stack.
 BREG        23655   Calculator’s B register.  
 MEM         23656   (2) Start of calculator’s memory area.  
 KLFLAG      23658   8 if caps lock is on, else zero.  
-DFSZ        23659   The number of lines (including one blank line) in the lower
-                    part of the screen.  
+DFSZ        23659   The number of lines (including one blank line) in the lower part of the screen.  
 SDTOP       23660   (2) Line number of top line in an automatic listing.  
 COPPC       23662   (2) Line number that CONTINUE goes to.  
 COSPCC      23664   Statement number that CONTINUE goes to.  
@@ -51,22 +48,18 @@ TADDR       23668   (2) Address of next item in syntax table.
 SEED        23670   (2) Random number seed. Set by RANDOMIZE.  
 FRAMES      23672   (3) Frames since machine was switched on (LSB first).  
 UDG         23675   (2) Address of CHR$ 144.  
-XCOORD      23677   Current graphics position x coordinate, with 0 at the left.  
-                    The range is 0-255.  
-YCOORD      23678   Current graphics position y coordinate, with 175 at the top  
-                    of the screen and 0 at the bottom.  
+XCOORD      23677   Current graphics position x coordinate, with 0 at the left. The range is 0-255.  
+YCOORD      23678   Current graphics position y coordinate, with 175 at the top of the screen and 0 at the bottom.  
 ERRLN       23679   (2) line to go to ON ERROR.  
 ONERRFLAG   23680   FFH=STOP, FEH=CONTINUE, else GOTO.  
-ECHOE       23682   (2) 33 column number and 24 line number (in lower half) of  
-                    end of input buffer.  
+ECHOE       23682   (2) 33 column number and 24 line number (in lower half) of end of input buffer.  
 DFCCU       23684   (2) Address in display file of upper window PRINT position.  
 DFCCL       23686   (2) Address in display file of lower window PRINT position.  
 SPOSNU      23688   (2) Upper window position as column/row.  
 SPOSNL      23690   (2) Lower window position as column/row.  
 SCRCT       23692   (2) Counter used to give “Scroll?” prompt.  
 ATTRP       23693   Attributes used by mode 0.  
-MASKP       23694   Mask used by mode 0. Bits which are 1 make the corresponding  
-                    attribute bit be taken from the screen, not ATTRP.  
+MASKP       23694   Mask used by mode 0. Bits which are 1 make the corresponding attribute bit be taken from the screen, not ATTRP.  
 ATTRT       23695   Temporary version of ATTRP.  
 MASKT       23696   Temporary version of MASKP.  
 WORKSP      23649   (2) workspace start.  
@@ -74,4 +67,4 @@ PFLAG       23697   Bit 4 and 5 are set for paper 9, bit 6 and 7 for pen 9.
 MEMBOT      23698   (30) Calculator’s memory area.  
 NMIADD      23728   (2) Address to jump to when a peripheral activates the NMI.  
 RAMPTOP     23730   (2) Address of last byte of BASIC system area.  
-PRAMT       23732   (2) Address of last byte of physical RAM.  
+PRAMT       23732   (2) Address of last byte of physical RAM.</pre>
