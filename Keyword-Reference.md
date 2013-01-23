@@ -115,7 +115,7 @@ _Function_
 ATTR (num-expr,num-expr)
 
 **BEEP**  
-_Statement/Command_
+_Statement/Command_  
 BEEP num-expr,num-expr
 
 **BIN**  
