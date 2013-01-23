@@ -35,8 +35,8 @@ In this kind of loop the commands are carried out first. For example:
 # NAMED PROCEDURES
 Although SE BASIC IV does not allow you to create named procedures, you can use definitions to make your programs more readable. For example:
 
-<pre>10 LET HISCORE = 1000
-20 GOSUB HISCORE
+<pre>  10 LET HISCORE = 1000
+  20 GOSUB HISCORE
 1000 REM PROC: HISCORE</pre>
 
 **Note**: If you RENUMber your program you will have to manually change your definitions. Therefore you should use the REM statement to label your procedures.
