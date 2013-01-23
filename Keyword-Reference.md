@@ -305,7 +305,7 @@ LOG (num-expr)
 _Command/Statement_  
 LOAD string-expr  
 LOAD string-expr CODE [int-num-expr][,int-num-expr]  
-LOAD string-expr DATA letter[$]()  
+LOAD string-expr DATA letter\[$]()  
 LOAD string-expr SCREEN$
 
 **MERGE**  
