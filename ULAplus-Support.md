@@ -2,9 +2,8 @@ SE BASIC IV sets a default 64-colour mode palette for ULAplus, although this mod
 
 This program tests if ULAplus hardware is present:
 
-<code>
-10 PALETTE 9,0: PAUSE 1: LET i = IN 65339  
-20 IF i = 0 THEN PRINT "ULAplus detected" </code>
+<pre>10 PALETTE 9,0: PAUSE 1: LET i = IN 65339  
+20 IF i = 0 THEN PRINT "ULAplus detected" </pre>
 
 To switch on 64-colour RGB mode:
 <code>PALETTE 64,1</code>
@@ -20,10 +19,9 @@ To switch off 64-colour mode:
 
 The following program will display the default palette.
 
-<code>
-10 FOR i = 0 TO 255  
+<pre>10 FOR i = 0 TO 255  
 20 PRINT COLOR i; CHR$ 131;  
-30 NEXT i</code>
+30 NEXT i</pre>
 
 The palette is designed to work well with existing software, and to be easy to use from BASIC. The fourth CLUT (3) is an approximation of a grey scale and has the same colours for PEN and PAPER enabling you to combine any of the colours in a character cell.
 
