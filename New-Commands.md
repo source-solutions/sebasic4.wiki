@@ -29,7 +29,7 @@ For more information see ULAplus Support.
 
 # Text Commands
 
-**MODE** _&lt;0-1&gt;_  
+**MODE** [0 | 1]  
 Used to switch between normal screen mode (0) and 80x24 text mode (1).
 
 **UDG** [7 | 8]  
