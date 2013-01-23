@@ -55,7 +55,7 @@ Use ON ERROR GOTO n to go to line ‘n’ when an error is trapped. Use ON ERROR
 A command to enable access to the Z80’s LDIR (block copy) instruction. A total of l bytes are copied from the source address s to the destination address d. Use with extreme caution as overwriting the system variables or the BASIC program will probably cause a crash.
 
 **SOUND** _&lt;register,value&gt;_ [;]  
-A command used to produce sound effects and three channel tunes in computers fitted with an AY-3-8912 sound chip. See[Programmable Sound Generator](Programmable Sound Generator).
+A command used to produce sound effects and three channel tunes in computers fitted with an AY-3-8912 sound chip. See [Programmable Sound Generator](Programmable Sound Generator).
 
 # Old Command Equivalents
 BRIGHT 0: FLASH 0: **CLUT 0**  
