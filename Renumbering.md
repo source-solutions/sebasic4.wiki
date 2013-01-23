@@ -6,7 +6,7 @@ This instruction will renumber all your program lines in steps of ten, starting 
 
 <code>RENUM l</code>
 
-makes number ‘l’ the first new line number
+makes number ‘l’ the first new line number.
 
 <code>RENUM l,s</code>
 
