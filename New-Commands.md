@@ -3,21 +3,21 @@ The following commands do not have equivalents in the ZX Spectrum ROM.
 # Editing Commnads
 
 **DELETE** _&lt;first line&gt;,&lt;last line&gt;_  
-You would use this command to delete a block of program lines, where f is the first line number of the block and l is the last. If the value of f is greater than l then the error message “Integer out of range” is displayed on-screen. See The Editor
+You would use this command to delete a block of program lines, where f is the first line number of the block and l is the last. If the value of f is greater than l then the error message “Integer out of range” is displayed on-screen. See [The Editor](The Editor).
 
 **EDIT** _&lt;line number&gt;_  
-Use this command to display line l in the input line and activate the line-editor. If no line number is provided, the last line entered is used. See The Editor.
+Use this command to display line l in the input line and activate the line-editor. If no line number is provided, the last line entered is used. See [The Editor](The Editor).
 
 **RENUM** _&lt;start line&gt;,&lt;step&gt;_  
-A command used to renumber the current program. See RENUMbering.
+A command used to renumber the current program. See [Renumbering](Renumbering).
 
 # Color Commands
 
 **CLUT** _&lt;0-3&gt;_ [;]  
-A command used to set the CLUT. See ULAplus Support.
+A command used to set the CLUT.
 
 **COLOR** _&lt;0-255&gt;_ [;]  
-A command used to set the permanent attribute. See ULAplus Support.
+A command used to set the permanent attribute.
 
 **PALETTE** _&lt;register&gt;,&lt;value&gt;_  
 A command used to set the colours in computers fitted with the ULAplus display chip. 
@@ -25,12 +25,12 @@ A command used to set the colours in computers fitted with the ULAplus display c
 **RESET**  
 Use this command to reset the default palette.
 
-For more information see ULAplus Support.
+For more information see [ULAplus Support](ULAplus Support).
 
 # Text Commands
 
 **MODE** [0 | 1]  
-Used to switch between normal screen mode (0) and 80x24 text mode (1).
+Used to switch between normal screen mode (0) and 80x24 text mode (1). See [Video Modes](Video Modes).
 
 **UDG** [7 | 8]  
 A command used to toggle 8-bit character set support on and off where b is 7 or 8. By default 7-bit character sets are used and characters above 127 are displayed as block graphics, UDGs, and tokens.
@@ -49,13 +49,13 @@ A command used to set the CPU speed to 3.5Mhz on the Chloe 280SE.
 A command used to call a machine code routine without assigning the value returned in BC.
 
 **ON ERROR** [GOTO _&lt;line number&gt;_ | CONTINUE | STOP]  
-Use ON ERROR GOTO n to go to line ‘n’ when an error is trapped. Use ON ERROR CONTINUE to continue the program without displaying the error message. Use ON ERROR STOP to display the error message. See Error Trapping.
+Use ON ERROR GOTO n to go to line ‘n’ when an error is trapped. Use ON ERROR CONTINUE to continue the program without displaying the error message. Use ON ERROR STOP to display the error message. See [Error Trapping](Error Trapping).
 
 **PUT** _&lt;source&gt;,&lt;destination&gt;,&lt;bytes&gt;_  
 A command to enable access to the Z80’s LDIR (block copy) instruction. A total of l bytes are copied from the source address s to the destination address d. Use with extreme caution as overwriting the system variables or the BASIC program will probably cause a crash.
 
 **SOUND** _&lt;register,value&gt;_ [;]  
-A command used to produce sound effects and three channel tunes in computers fitted with an AY-3-8912 sound chip. See Programmable Sound Generator.
+A command used to produce sound effects and three channel tunes in computers fitted with an AY-3-8912 sound chip. See[Programmable Sound Generator](Programmable Sound Generator).
 
 # Old Command Equivalents
 BRIGHT 0: FLASH 0: **CLUT 0**  
