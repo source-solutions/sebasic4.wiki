@@ -24,3 +24,4 @@ If you are going to be typing commands such as ‘DEF FN’ and ‘ON ERROR’, 
 <pre>[S]+Q = LOAD   [S]+W = CODE   [S]+E = RUN    [I]+V = VAL
 [I]+W = LEN    [I]+X = SIN    [I]+Y = COS    [I]+Z = TAN</pre>
 
+![keyboard picture](https://dl.dropbox.com/u/15659782/keyboard.png)
