@@ -1,4 +1,4 @@
-ON ERROR can be used to prevent the user BREAKing into a program, or to trap errors. Note, OK and STOP are not treated as errors, but STOP in INPUT is. The following commands are accepted:
+ON ERROR can be used to prevent the user breaking into a program, or to trap errors. Note, OK and STOP are not treated as errors, but STOP in INPUT is. The following commands are accepted:
 
 <code>ON ERROR GOTO n</code>  
 <code>ON ERROR CONTINUE</code>  
