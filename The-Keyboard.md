@@ -1,4 +1,4 @@
-![keyboard picture](https://dl.dropbox.com/u/15659782/keyboard.png)
+![keyboard](http://cheveron.github.com/sebasic4/images/keyboard.png)
 
 When you switch on your computer you will be greeted by the standard copyright message. Try typing a few characters on the keyboard and you will notice that the keys are not producing their usual keywords; instead you see just single characters. From now on, you will have to type out each command in full rather than use the infamous keywords; a facility which transforms your computer keyboard into something approaching that of a ‘normal’ computer.
 
