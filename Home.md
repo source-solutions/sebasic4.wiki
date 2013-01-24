@@ -2,6 +2,8 @@
 
 This wiki replaces previous versions of the user guide.
 
+![television](http://cheveron.github.com/sebasic4/images/anya.jpg)
+
 ### Contents
 
 **i** [Overview](https://github.com/cheveron/sebasic4/wiki/Overview)  
