@@ -1,4 +1,4 @@
-Welcome to the Fallibly Answered Questions page. This page has the simple aim of correcting some of the misinformation that is trotted out with alarming regularity on the World of Spectrum forums.
+Welcome to the Fallibly Answered Questions page. This page has the simple aim of correcting some of the misinformation that is trotted out with alarming regularity on the Internet.
 
 **Which is the best Spectrum to get?**  
 In terms of build quality the Timex clones are the best, followed by the Amstrad made machines. The Sinclair machines are terrible and the 128K Spectrum is the worst of the bunch.
@@ -9,7 +9,7 @@ If you want the iconic toast rack model you should get a Spanish one that comes 
 
 If you want a decent keyboard and don't want to make any internal modifications you should get a late model grey +2 (with the fixed HAL chip). However, these are not easy to find and there's no way to tell one from the early model grey +2 by looking at it. You can test in software by reading the AY port which will usually crash an early model machine.
 
-If you are handy with a soldering iron you should get the +2B (which is usually labelled as a +2A) and modify it to match the 128Ke specification. This will give you a solid machine that will run almost everything.
+If you are handy with a soldering iron you should get the +2B (almost every machine labelled as a +2A is in fact a +2B) and modify it to match the 128Ke specification. This will give you a solid machine that will run almost everything.
 
 **What is the most compatible ROM to put in a 128K Spectrum?**  
 The answer used to be the ZX Spectrum SE ROM. However, since FUSE now distributes SE Basic IV as the firmware for the ZX Spectrum SE model you'll need to make your own version of the old firmware. In a 32K ROM machine use the original Spectrum ROM (48.rom) as ROM 1 and use the UK editor ROM (128-0.rom) as ROM 0 with the following modifications:
