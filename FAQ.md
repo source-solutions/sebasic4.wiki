@@ -7,7 +7,7 @@ If you want the iconic rubber key model you should get a late-model 16K machine.
 
 If you want the iconic toast rack model you should get a Spanish one that comes with a keypad. The build quality is awful but there are some internal modifications you can make to improve things.
 
-If you want a decent keyboard and don't want to make any internal modifications you should get a late model grey +2 (with the fixed HAL chip). However, these are not easy to find and there's no way to tell one from the early model grey +2 by looking at it. You can test in software by reading the AY port which will usually crash an early model machine.
+If you want a decent keyboard and don't want to make any internal modifications you should get a late model grey +2 (with the fixed HAL chip). However, these are not easy to find and there's no way to tell one from the early model grey +2 by looking at it. You can test in software by reading the AY register port which will usually crash an early model machine.
 
 If you are handy with a soldering iron you should get the +2B (almost every machine labelled as a +2A is in fact a +2B) and modify it to match the 128Ke specification. This will give you a solid machine that will run almost everything.
 
