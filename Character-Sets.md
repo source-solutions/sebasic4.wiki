@@ -12,6 +12,6 @@ In MODE 1 it is possible to load an extended character set into the memory locat
 
 The following code pages are currently available:
 
-* IBM-437 (IBM PC character set)
+* IBM-437 (PC DOS)
 * Windows-1251 (Cyrillic)
 * Windows-1252 (Latin I)
