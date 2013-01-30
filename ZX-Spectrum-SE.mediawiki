@@ -240,22 +240,3 @@ IN: Reads keys (bit 0 to bit 4 inclusive)
  0xfdfe  A, S, D, F, G                0xdffe  P, O, I, U, Y
  0xfbfe  Q, W, E, R, T                0xbffe  ENTER, L, K, J, H
  0xf7fe  1, 2, 3, 4, 5                0x7ffe  SPACE, SYM SHFT, M, N, B
-
-== Software ==
-
-Software consists primarily of emulators. The following machines can be emulated on the SE:
-
-* Acorn BBC B (unfinished)
-* Apple I
-* Commodore VIC-20
-* Compukit UK101
-* Galaksija
-* Jupiter Ace
-* Phillips Videopac G7000
-* Sinclair ZX80
-* Sinclair ZX81
-* Sinclair ZX Spectrum
-* Sinclair ZX Spectrum 128
-* Timex Computer TC2068
-
-It can also emulate IF2 ROM cartridges and the Mikro-Plus cartridge. There is also a version of BBC Basic (Z80) available.
