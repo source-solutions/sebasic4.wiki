@@ -2,6 +2,7 @@ Here is the changelog for versions of SE Basic prior to 4.0.0 for the curious:
 
 3.1.2 - 28 MAY 2012
 * Fixed a bug in DEF FN recursive functions (thanks to Miguel Jodar).
+ - **Note**: _This fix causes problems with logical operators. Rolled back in version 4._
 * New default palette (mostly using code as data to free 64 bytes for the fix).
 * Moved the UDGs next to the palette to create 22 user variables addressable via the IY register.
 * Changed the COPY command to CALL.
