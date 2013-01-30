@@ -166,7 +166,7 @@ Here is the changelog for versions of SE Basic prior to 4.0.0 for the curious:
 * 'C' mode replaced with 'G' mode for entering reserved words.
 
 2.0.4
-* Enter octal with \.
+* Enter octal with \\.
 
 2.0.3
 * Prevented the GO TO token from displaying during LOADing and SAVEing.
