@@ -1,4 +1,4 @@
-The ZX Spectrum SE is a second generation Spectrum clone created by Andrew Owen and Jarek Adamski in the final year of the twentieth century. Although only a single prototype was created, it is supported by a number of emulators on various platforms. It is capable of running SE Basic IV, but does not support ULAplus.
+The ZX Spectrum SE is a second generation Spectrum clone created by Andrew Owen and Jarek Adamski in the final year of the twentieth century. Although only a single prototype was created, it is supported by the emulators FUSE and EightyOne on various platforms. It is capable of running SE Basic IV, but does not support ULAplus.
 
 == Technical Specification ==
 
