@@ -1,4 +1,4 @@
-The Chloe 280SE is a reference specification for a Spectrum clone. It is similar to the [[ZX Spectrum SE]] with the following changes:
+The Chloe 280SE is a reference specification for a Spectrum clone. It is similar to the prototype [[ZX Spectrum SE]] with the following changes:
 
 * T-states are exactly as per the 48K Spectrum.
 * 256K total RAM (no page 8 in the HOME bank, and no 8K serial RAM on the PSG)
