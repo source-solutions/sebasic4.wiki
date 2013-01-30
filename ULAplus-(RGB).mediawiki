@@ -37,12 +37,6 @@ When the mode group is selected, the byte output will be interpreted as follows:
 
 <b>Note</b>: Because of incomplete decoding, both by Sinclair and third-party add-on manufacturers, there are no free I/O ports on the Spectrum. Port [http://zxspectrumio.pak21.user.dev.freebaseapps.com/?port=3b xx3B] was chosen because it clashes with only one item of hardware - the ZX Printer.
 
-===ZX Printer Fix===
-
-The following modification to the ZX Printer circuit prevents it being triggered by access to port xx3B.
-
-[[File:Zxprinterfix.png|400px]]
-
 ==Software==
 
 A rapidly growing collection of software is available including a palette editor, palette files to re-colour existing games, a 6-bit RGB colour extension to CP/M plus, a slideshow of converted Commodore 64 hi-res pictures, and brand new games, all of which can be found at [﻿http://sites.google.com/site/ulaplus/home].
