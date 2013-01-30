@@ -13,7 +13,7 @@ The ZX Spectrum SE is a second generation Spectrum clone created by Andrew Owen 
 
 == Memory ==
 
-The SE combines the RAM paging systems of the [[Timex 2000 series|Timex TS2068]] with the ZX Spectrum 128 and then adds another 16K to that. This means it uses two different systems to access its full 272K of RAM. Jarek installed his 128 compatibility upgrade to take the RAM to 144K and then installed a 128K SRAM connected to the Timex memory management unit.
+The SE combines the RAM paging systems of the Timex TS2068 with the ZX Spectrum 128 and then adds another 16K to that. This means it uses two different systems to access its full 272K of RAM. Jarek installed his 128 compatibility upgrade to take the RAM to 144K and then installed a 128K SRAM connected to the Timex memory management unit.
 
 The Timex Horizontal MMU sees the RAM as three banks of memory; HOME, DOCK, and EX banks.
 
