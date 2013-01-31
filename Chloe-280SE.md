@@ -9,3 +9,5 @@ The Chloe 280SE is a reference specification for a Spectrum clone. It is similar
 * ULAplus support in all video modes.
 * Z84C0020PEG CPU (software switchable between 3.5Mhz and 21Mhz).
 * YM219F PSG (software switchable stereo panning).
+
+If an [[X80 Math Coprocessor]] can be realized this would be added to the specification.
