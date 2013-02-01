@@ -4,7 +4,7 @@ The following versions of BASIC influenced SE Basic IV:
 * FAST
 * SLOW
 
-**Your Spectrum Mega BASIC (1982)**
+**YS Mega BASIC (1982)**
 * CALL
 * MODE
 
