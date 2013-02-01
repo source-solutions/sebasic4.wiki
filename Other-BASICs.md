@@ -20,7 +20,7 @@ The following versions of BASIC influenced SE Basic IV:
 **TK90X BASIC (1985)**
 * UDG
 
-**Sinclair 128 BASIC (1985)**
+**128 BASIC (1985)**
 * EDIT
 * RENUM
 
