@@ -21,5 +21,5 @@ Now software that requires an unmodified version of the BASIC ROM will run and s
 
 In a tape-based 64K ROM machine, duplicate ROM 0 and 1 in ROM 2 and 3 respectively. In a +3 you would lose disk support, so you should use the +3e ROM instead.
 
-**How can I calculate the BBEP pitch from Hz**  
+**How can I calculate the BBEP pitch from Hz?**  
 The thing to remember is that the ROM tone table is calculated for a 3.5MHz machine. So while BEEP 1,9+12*(LN(Hz/440)/LN(2)) will give middle C for Hz=440 on an original machine, it won't on anything with a different speed CPU.
