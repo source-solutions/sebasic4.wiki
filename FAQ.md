@@ -20,3 +20,6 @@ The answer used to be the ZX Spectrum SE ROM. However, since FUSE now distribute
 Now software that requires an unmodified version of the BASIC ROM will run and software that requires a UK editor ROM will run. You can use all the UDGs in 128 BASIC (PLAY and SPECTRUM are displayed as normal in the editor, but as UDGs with LIST or LLIST). The only gotcha is that there is no support for the keypad. But if you have a keypad you should be using the original Spanish 128 ROM in any case.
 
 In a tape-based 64K ROM machine, duplicate ROM 0 and 1 in ROM 2 and 3 respectively. In a +3 you would lose disk support, so you should use the +3e ROM instead.
+
+**How can I calculate the BBEP pitch from Hz**
+The thing to remember is that the ROM tone table is calculated for a 3.5MHz machine. So while BEEP 1,9+12*(LN(Hz/440)/LN(2)) will give middle C for Hz=440 on an original machine, it won't on anything with a different speed CPU.
