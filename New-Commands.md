@@ -32,16 +32,8 @@ For more information see [ULAplus Support](ULAplus Support).
 **MODE** [0 | 1]  
 Used to switch between normal screen mode (0) and 80x24 text mode (1). See [Video Modes](Video Modes).
 
-**UDG** [7 | 8]  
-A command used to toggle 8-bit character set support on and off where b is 7 or 8. By default 7-bit character sets are used and characters above 127 are displayed as block graphics, UDGs, and tokens.
-
-#CPU Commands
-
-**FAST**  
-A command used to enable maximum CPU speed on the Chloe 280SE.
-
-**SLOW**  
-A command used to set the CPU speed to 3.5Mhz on the Chloe 280SE.
+**UDG** [0 | 1]  
+A command used to toggle UDG support on and off (enabling 8-bit character sets) where b is 0 or 1. By default 7-bit character sets are used and characters above 127 are displayed as block graphics, UDGs, and tokens.
 
 #Miscellaneous Commands
 
@@ -54,8 +46,17 @@ Use ON ERROR GOTO n to go to line ‘n’ when an error is trapped. Use ON ERROR
 **PUT** _&lt;source&gt;,&lt;destination&gt;,&lt;bytes&gt;_  
 A command to enable access to the Z80’s LDIR (block copy) instruction. A total of l bytes are copied from the source address s to the destination address d. Use with extreme caution as overwriting the system variables or the BASIC program will probably cause a crash.
 
+**SCROLL** [n]  
+A command used to scroll the display [n] lines (1 by default) and set the cursor to the lower left of the main screen area.
+
 **SOUND** _&lt;register,value&gt;_ [;]  
 A command used to produce sound effects and three channel tunes in computers fitted with an AY-3-8912 sound chip. See [Programmable Sound Generator](Programmable Sound Generator).
+
+**SPEED**  
+A command used to set the CPU speed on the Chloe 280SE.
+
+**TRACE** [0 | 1]
+A command used to help with debugging.
 
 # Old Command Equivalents
 BRIGHT 0: FLASH 0: **CLUT 0**  
