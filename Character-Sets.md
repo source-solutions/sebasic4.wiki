@@ -8,7 +8,7 @@ When the mode is enabled, instead of printing block graphics, UDGs, and tokens, 
 Characters 24-255 are printable but the CHARS system variable (23606-23607) should be set to point to the zero character.
 
 # Terminal Code Page Support
-In MODE 1 it is possible to load an extended character set into the memory location where the screen is stored in MODE 0. If you switch back to MODE 0 the extend character set will be replaced with the contents of the screen. You must set UDG 8 to display the full character set.
+In MODE 1 it is possible to load an extended character set into the memory location where the screen is stored in MODE 0. If you switch back to MODE 0 the extend character set will be replaced with the contents of the screen. You must set UDG 0 to display the full character set.
 
 The following code pages are currently available:
 
