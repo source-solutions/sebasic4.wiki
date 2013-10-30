@@ -17,6 +17,6 @@ PR.INT		RA.NDOMIZE	R.EM		REN.UM		RET.URN
 SA.VE		SCRE.EN$	SC.ROLL		S.OUND		SP.EED
 ST.OP		TH.EN		T.RACE		U.DG		V.AL</pre>
 
-If you are going to be typing commands such as ‘DEF FN’ and ‘ON ERROR’, you do not have to remember to insert the spaces. The commonly used keywords LOAD, CODE, and RUN are available as Alternate and ‘Q’, ‘W’, and ‘E’.
+If you are going to be typing commands such as ‘DEF FN’ and ‘ON ERROR’, you do not have to remember to insert the spaces. The commonly used keywords LOAD, CODE, and RUN are available as Symbol Shift and ‘Q’, ‘W’, and ‘E’.
 
 <pre>[S]+Q = LOAD   [S]+W = CODE   [S]+E = RUN</pre>
