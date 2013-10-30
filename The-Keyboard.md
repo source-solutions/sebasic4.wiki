@@ -21,7 +21,6 @@ COL.OR         L.EN           PR.INT         U.SR
 CON.TINUE      LI.NE          RA.NDOMIZE     V.AL$
 DA.TA          ME.RGE         REN.UM         VE.RIFY</pre>
 
-If you are going to be typing commands such as ‘DEF FN’ and ‘ON ERROR’, you do not have to remember to insert the spaces. The commonly used keywords LOAD, CODE, and RUN are available as Alternate and ‘Q’, ‘W’, and ‘E’. The functions VAL, LEN, SIN, COS, and TAN are available as Insert and 'V', 'W', 'X', 'Y', and 'Z'.
+If you are going to be typing commands such as ‘DEF FN’ and ‘ON ERROR’, you do not have to remember to insert the spaces. The commonly used keywords LOAD, CODE, and RUN are available as Alternate and ‘Q’, ‘W’, and ‘E’.
 
-<pre>[S]+Q = LOAD   [S]+W = CODE   [S]+E = RUN    [I]+V = VAL
-[I]+W = LEN    [I]+X = SIN    [I]+Y = COS    [I]+Z = TAN</pre>
+<pre>[S]+Q = LOAD   [S]+W = CODE   [S]+E = RUN</pre>
