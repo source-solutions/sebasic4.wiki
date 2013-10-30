@@ -11,12 +11,9 @@ Mode 0 is the same as a normal ZX Spectrum, and this is the default mode. Mode 1
 * ATTR (x,y)
 * CIRCLE
 * DRAW
-* POINT (x,y)
 * PLOT
 * SCREEN$ (x,y)
 
 Although these commands are of no practical use in mode 1, it is still useful to be able to edit programs that will run in mode 0 using an 80-column display.
 
-In mode 1, the foreground colour must be the opposite of the background colour so the following commands will set both the PEN and PAPER:
-* PAPER
-* PEN
+In MODE 1, the foreground colour must be the opposite of the background colour so the BORDER command will set both the PEN and PAPER.
