@@ -183,7 +183,6 @@ _Statement_
 DATA num-expr[,num-expr][,string-expr]  
 DATA string-expr[,num-expr][,string-expr]
 
-
 **DEF FN**  
 DEFine FuNction  
 _Statement_  
@@ -218,10 +217,6 @@ _Function_
 EXP num-const  
 EXP num-var  
 EXP (num-expr)
-
-**FAST**  
-_Statement/Command_  
-FAST
 
 **FN**  
 FuNction  
@@ -449,6 +444,10 @@ SCREEN (string)
 _Function_  
 SCREEN$ (int-num-expr,int-num-expr)
 
+**SCROLL**  
+_Statement/Command_  
+SCROLL [int-num-expr]
+
 **SGN**  
 SiGN  
 _Function_  
@@ -459,13 +458,13 @@ SINe
 _Function_  
 SIN num-const SIN num-var SIN (num-expr)
 
-**SLOW**  
-_Statement/Command_  
-SLOW
-
 **SOUND**  
 _Statement/Command_  
 SOUND int-num-expr,int-num-expr[;int-num-expr,int-num-expr]
+
+**SPEED**  
+_Statement/Command_  
+SPEED int-num-expr
 
 **SQR**  
 SQuare Root  
@@ -507,6 +506,10 @@ _Function_
 string-const ([num-expr] TO [num-expr])  
 string-var ([num-expr] TO [num-expr])  
 (string-expr)([num-expr] TO [num-expr])
+
+**TRACE**  
+_Statement/Command_  
+TRACE int-num-expr
 
 **UDG**  
 User Defined Graphics  
