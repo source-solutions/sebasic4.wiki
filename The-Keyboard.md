@@ -4,7 +4,7 @@ When you switch on your computer you will be greeted by the standard copyright m
 
 Although removing the keyword system has many advantages, the change does have a drawback. Certain commands such as ‘PRINT’ could be typed in just by pressing the ‘P’ key, whereas now you will have to type out ‘P’, ‘R’, ‘I’, ‘N’, and ‘T’; for that reason, SE BASIC IV allows you to abbreviate many of the keywords.
 
-Here follows a complete list of keywords and their new abbreviations; you can assume that keywords omitted from the list cannot be abbreviated and therefore must be typed out in full. Also note that an abbreviated keyword must finish with a full stop; for example, the abbreviation for ‘CONTINUE’ is ‘CON.’.
+Here follows a complete list of keywords and their new abbreviations; you can assume that keywords omitted from the list cannot be abbreviated and therefore must be typed out in full. Also note that an abbreviated keyword must finish with a full stop; for example, the abbreviation for ‘CONTINUE’ is ‘CO.’.
 
 <pre>AC.OS 		 A.ND 		 AS.IN 		 BE.EP 		 B.ORDER
 C.ALL		CH.R$		CI.RCLE		CL.EAR		CLO.SE #
