@@ -67,4 +67,4 @@ BRIGHT 8: FLASH 8: **CLUT 8**
 LLIST: **LIST #3**  
 LPRINT: **PRINT #3**
 
-**Note** The Microdrive commands have been replaced with new commands but the old syntax will still work with the new commands if an Interface 1 is connected. There is no equivalent for the VERIFY command.
+**Note**: The Microdrive commands have been replaced with new commands but the old syntax will still work with the new commands if an Interface 1 is connected. There is no equivalent for the VERIFY command.
