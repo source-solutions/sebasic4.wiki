@@ -2,7 +2,7 @@
 
 This wiki replaces previous versions of the user guide.
 
-![television](http://cheveron.github.com/sebasic4/images/anya.jpg)
+![television](http://cheveron.github.com/sebasic4/images/buffy.jpg)
 
 ### Contents
 
