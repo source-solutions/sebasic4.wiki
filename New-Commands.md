@@ -52,10 +52,10 @@ A command used to scroll the display [n] lines (1 by default) and set the cursor
 **SOUND** _&lt;register,value&gt;_ [;]  
 A command used to produce sound effects and three channel tunes in computers fitted with an AY-3-8912 sound chip. See [Programmable Sound Generator](Programmable Sound Generator).
 
-**SPEED**  
+**SPEED** [n]  
 A command used to set the CPU speed on the Chloe 280SE.
 
-**TRACE** [0 | 1]
+**TRACE** [0 | 1]  
 A command used to help with debugging.
 
 # Old Command Equivalents
