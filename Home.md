@@ -1,3 +1,5 @@
+# Warning: This information relates to the previous versions of SE Basic IV
+
 **Welcome to the SE Basic IV wiki**
 
 This wiki replaces previous versions of the user guide.
