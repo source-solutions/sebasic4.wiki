@@ -33,4 +33,4 @@ This reference card list all the SE Basic commands with their correct syntax. Pa
 
 #### Trigonometric functions
 
-##### Other commands
+#### Other commands
