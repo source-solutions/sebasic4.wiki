@@ -11,5 +11,5 @@ This is the documentation for **SE Basic 4.2.0** beta _200612_.
 * [Language reference](Language-reference), comprehensive reference to BASIC.
 * [Technical reference](Technical-reference), file formats and internals.
 * [Developer's guide](Developer's-guide), building SE basic IV from source.
-* [Acknowledgments](Acknowledgements)
+* [Acknowledgments](Acknowledgments)
 * [License](License)
