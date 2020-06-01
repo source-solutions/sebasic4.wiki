@@ -1,4 +1,4 @@
-# SE Basic IV interpreter
+## SE Basic IV interpreter
 
 __Copyright © 1981-2020 Source Solutions, Inc.__
 
@@ -12,7 +12,7 @@ You should have received a copy of the GNU General Public License along with thi
 
 This program is derived in part from __T/S1000 BASIC__ by John Grant and Steven Vickers and __SAM BASIC__ by Andy Wright.
 
-# SE Basic IV documentation
+## SE Basic IV documentation
 
 __Copyright © 2014-2019 Rob Hagemans.__
 
