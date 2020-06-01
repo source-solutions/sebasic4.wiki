@@ -12,7 +12,7 @@ SE Basic IV is provided with the [Chloe virtual machine](https://sourcesolutions
 If you are using SE Basic IV with a Sinclair Spectrum, you must flash the 32K ROM file onto a 32K EEPROM.
 
 ## User environment
-The firmware presents the user with a command line interface to the BASIC language interpreter. The syntax is very similar to Microsoft BASIC. File commands are provided directly from BASIC and there is no separate OS shell. The OS is contained entirely in the firmware and does not require any additional files to be loaded from disk. After the system is initialized, the BASIC ROM is paged out only when calls are made to the OS. BASIC supports two video modes: 40 columns with 16 colors or 80 columns with two colors.
+SE Basic presents you with a command line interface to the BASIC language interpreter. The syntax is very similar to Microsoft BASIC. File commands are provided directly from BASIC and there is no separate OS shell. The OS is contained entirely in the firmware and does not require any additional files to be loaded from disk. After the system is initialized, the BASIC ROM is paged out only when calls are made to the OS. BASIC supports two video modes: 80 columns with two colors or 40 columns with 16 colors.
 
 ## BASIC survival kit
 SE Basic IV has a 1980s-style interface operated by executing typed commands. There is no menu, nor are there any of the visual clues that we've come to expect of modern software.
