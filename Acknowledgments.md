@@ -15,7 +15,6 @@ Chloe 280SE project sponsors:
 * __Igmar Palsenberg__
 * __John Cook__
 * __Matt Myers__
-* __Matthew Butch__
 * __Nikolay Ivanchev__
 * __Paul Becker__
 * __Robsoft__
