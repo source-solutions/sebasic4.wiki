@@ -10,7 +10,7 @@ This program is distributed in the hope that it will be useful, but WITHOUT ANY 
 
 You should have received a copy of the GNU General Public License along with this program; if not, write to the Free Software Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301 USA.
 
-This program is derived in part from T/S1000 BASIC by John Grant and Steven Vickers and SAM BASIC by Andy Wright.
+This program is derived in part from __T/S1000 BASIC__ by John Grant and Steven Vickers and __SAM BASIC__ by Andy Wright.
 
 # SE Basic IV documentation
 
