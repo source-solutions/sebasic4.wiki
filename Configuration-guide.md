@@ -1,6 +1,6 @@
 SE Basic IV can be configured using an optional `CONFIG.SYS` file in the `/SYSTEM/` folder. This file accepts line endings in Macintosh (`CR`), UNIX (`LF`) and Windows (`CRLF`) line endings.
 
-### Example: French language / Western European code page enabled
+#### Example: French language / Western European code page enabled
 ```
 ### language (number = required code page)
 
