@@ -1,6 +1,3 @@
-# SE Basic IV 4.2 Cordelia
-## Basic reference card
-
 This reference card list all the SE Basic commands with their correct syntax. Parameters placed insde square brackets are optional and can be omitted.
 
 #### Variable and string commands
