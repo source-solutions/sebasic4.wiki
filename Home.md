@@ -5,7 +5,7 @@ SE Basic IV is a free open-source Z80 interpreter for Microsoft BASIC. Although 
 This is the documentation for **SE Basic 4.2.0** beta _200612_.
 
 * [Quick start guide](Quick-start-guide)
-* [User's guide](User's-guide_
+* [User's guide](User's-guide)
 * [Configuration guide](Configuration-guide)
 * [Language guide](Language-guide)
 * [Language reference](Language-reference)
