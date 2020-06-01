@@ -2,24 +2,23 @@ These individual bits of certain system variables are flags as follows:
 
 **FLAGS**  
 0 - Set to prevent leading space.  
-2 - Set if last character detokenized was control code (temporary).  
-3 - Set if 8-bit character set in use.  
-5 - Set if a key is pressed.  
 6 - Set if numeric result.  
 7 - Reset if checking syntax.  
 
-**DFLAG**  
+**VDU-FLAG**  
 0 - Set when lower screen in use.  
-3 - Set if EDIT pressed (deprecated).  
 4 - Set if automatic listing required.  
 5 - Set to clear lower screen.  
 
-**KLFLAG**  
+**FLAGS2**  
 0 - Set to clear main screen.  
-3 - Set to enable caps lock.  
+1 - Set if software defined screen in use.
+2 - Set if a ':' is within quotes.
+3 - Set if caps lock on.
 4 - Set if K channel in use.  
+7 - Set if trace enabled.
 
-**FLAGE**  
+**FLAGX**  
 0 - Set if string.  
 1 - Set if variable.  
 5 - Set if INPUT mode.  
