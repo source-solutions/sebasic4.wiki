@@ -4,4 +4,37 @@ If you find bugs, [open an issue on GitHub](https://github.com/cheveron/sebasic4
 
 # Installation
 
+SE Basic IV is available as a 32K ROM file (_se.rom_) or a firmware update (_firmwa~1.bin_) for the [Chloe 280SE](Chloe-280SE).
+
+To update your Chloe 280SE, copy the firmware update to the root of your SD card and power cycle the computer.
+
+SE Basic IV is provided with the [Chloe virtual machine](https://sourcesolutions.itch.io/chloevm) for macOS and Windows. You can update to the latest version by replacing the 32K ROM file in the package.
+
+If you are using SE Basic IV with a Sinclair Spectrum, you must flash the 32K ROM file onto a 32K EEPROM.
+
 # BASIC survival kit
+
+SE Basic IV has a 1980s-style interface operated by executing typed commands. There is no menu, nor are there any of the visual clues that we've come to expect of modern software.
+
+A few essential commands to help you get around:
+
+Command | Effect
+--- | ---
+`LOAD "PROGRAM.BAS"` | Loads the program file named `PROGRAM.BAS` into memory.
+`LIST` | Displays the BASIC code of the current program.
+`RUN` | Starts the current program.
+`SAVE "PROGRAM.BAS"` | Saves the current program to a file named `PROGRAM.BAS`.
+`NEW` | Immediately deletes the current program from memory.
+
+Use `ESC` to interrupt a running program.
+
+# Program location
+
+On real hardware, SE Basic IV looks for programs in the current folder.
+
+* On Windows, this is `ChloeVM.app/Contents/Resources/chloehd/`
+* On macOS, right click the **ChloeVM** application and select **Show Package Contents** and navigate to `\Contents\Resources\chloehd\`
+
+# External resources
+
+See the [collection of GW-BASIC programs and tutorials](https://github.com/robhagemans/hoard-of-gwbasic).
