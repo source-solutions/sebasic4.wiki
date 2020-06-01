@@ -11,5 +11,5 @@ This is the documentation for **SE Basic 4.2.0** beta _200612_.
 * [Language reference](Language-reference)
 * [Technical reference](Technical-reference)
 * [Developer's guide](Developer's-guide)
-
-This documentation is derived in part from the documentation for Rob Hagemans' [PC-BASIC](http://robhagemans.github.io/pcbasic/doc/2.0/).
+* [Acknowledgements](Acknowledgements)
+* [License](License)
