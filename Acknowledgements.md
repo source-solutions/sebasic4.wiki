@@ -1,4 +1,4 @@
-# Contributors
+## Contributors
 SE Basic IV would not exist without those contributing code, reporting bugs, sending in patches and documenting Microsoft BASIC's behavior.
 
 Development is led by:
@@ -23,14 +23,14 @@ Chloe 280SE project sponsors:
 * __Thomas Jager__
 * __Tom Wilson__
 
-# Shoulders of giants
+## Shoulders of giants
 SE Basic IV incorporates code derived from other projects, in particular:
 
 * __John Grant__'s _Sinclair Integer BASIC_
 * __Steve Vickers__' _T/S1000 BASIC_
 * __Andy Wright__'s _SAM BASIC_
 
-# Technical documentation
+## Technical documentation
 Building SE Basic IV would have been impossible without the immense amounts of technical documentation that has been made available online. It has proven not to be feasible to compile a complete list of the documentation used. Many thanks to all those who make technical information freely available, and apologies to those whose contribution we have failed to acknowledge here.
 
 ### FPGA hardware
@@ -44,13 +44,13 @@ Building SE Basic IV would have been impossible without the immense amounts of t
 ### Video hardware
 * __Chris Smith__'s [How to Design a Microcomputer](https://www.amazon.com/ZX-Spectrum-Ula-Microcomputer-Computer/dp/0956507107/)
 
-# Development tools
+## Development tools
 * [Git](https://git-scm.com/)
 * [Perl](https://www.perl.org/)
 * [RASM](https://www.cpcwiki.eu/forum/programming/rasm-z80-assembler-in-beta/)
 * [Visual Studio Code](https://code.visualstudio.com/)
 * [ZCL](https://desdes.com/products/oldfiles/index.htm)
 
-# Emulators
+## Emulators
 * [RVM](https://www.retrovirtualmachine.org/en/)
 * [ZEsarUX](https://github.com/chernandezba/zesarux)
