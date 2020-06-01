@@ -2,6 +2,29 @@
 
 ## Microsoft Binary Format (extended)
 
+MBF extended precision numbers consist of an 8-bit base-2 exponent with a bias of 128, so that exponents −127…−1 are represented by x = 1…127 ($01…$7F), exponents 0…127 are represented by x = 128…255 ($80…$FF), with a special case for x = 0 ($00) representing the whole number being zero, a sign bit (positive mantissa: s = 0; negative mantissa: s = 1) and a  31-bit mantissa of the significand. There is always a 1-bit implied to the left of the explicit mantissa, and the radix point is located before this assumed bit. Unlike IEEE floating point, MBF doesn't support denormal numbers, infinities or NaNs.
+
+#### MBF extended-precision format (40 bits)
+
+Exponent | Sign | Significand
+--- | --- | ---
+8 bits, bit 39–32 | 1 bit, bit 31 | 31 bits, bit 30–0
+xxxxxxxx | s | mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm
+
+#### Examples
+* __10__: $84, $20, $00, $00, $00
+* __1__: $81, $00, $00, $00, $00
+* __0__: $00, $00, $00, $00, $00
+* __0.5__: $80, $00, $00, $00, $00
+* __0.25__: $7F, $00, $00, $00, $00
+* __-0.5__: $80, $80, $00, $00, $00
+* __sqrt(0.5)__: $80, $35, $04, $F3, $34
+* __sqrt(2)__: $81, $35, $04, $F3, $34
+*__ln(2)__: $80, $31, $72, $17, $F8
+* __log2(e)__: $81, $38, $AA, $3B, $29
+* __pi/2"__: $81, $49, $0F, $DA, $A2
+* __2*pi__: $83, $49, $0F, $DA, $A2
+
 ## Font file format
 
 ## Character codes
