@@ -20,9 +20,9 @@ _`italic`_: Replace with appropriate metavariable.
 ## Literals
 
 ## Variables
-SE Basic IV recognizes three variable types. Strings are indicated with a `$` suffix. Whole numbers in the range -65536 to 65535 are stored as integers. All other numbers are stored as extended-precision floating-point.
 
 ### Types
+SE Basic IV recognizes three variable types. Strings are indicated with a `$` suffix. Whole numbers in the range -65536 to 65535 are stored as integers. All other numbers are stored as extended-precision floating-point.
 
 ### Arrays
 
