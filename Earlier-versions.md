@@ -1,4 +1,6 @@
-Here is the changelog for versions of SE Basic prior to 4.0.0 for the curious:
+SE Basic IV was forked from the [OpenSE BASIC](https://sourceforge.net/projects/sebasic/) project. Version 4.0 (Anya) introduced 80 column mode. Version 4.1 (Buffy) was an unsusccessful attempt to refactor the code. Version 4.2 (Cordelia) was rebuilt from the ground up for the [Chloe 280SE](https://github.com/cheveron/sebasic4/wiki/Chloe-280SE) hardware. Earlier versions used the Sinclair BASIC dialect, but this has been deprecated in favor of the Microsoft BASIC dialect.
+
+Here is the changelog for OpenSE BASIC the curious:
 
 3.1.2 - 28 MAY 2012
 * Fixed a bug in DEF FN recursive functions (thanks to Miguel Jodar).
