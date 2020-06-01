@@ -24,13 +24,7 @@ These individual bits of certain system variables are flags as follows:
 5 - Set if INPUT mode.  
 7 - Set if INPUT line.  
 
-**ONERRFLAG**  
+**ONERR-H**  
 0-7 = Set to STOP.  
 1-6 = Set to CONTINUE.  
 6-7 = Reset to GOTO.  
-
-**PFLAG**  
-4 - Set if PEN 9.  
-5 - Set if PEN 9.  
-6 - Set if PAPER 9.  
-7 - Set if PAPER 9.  
