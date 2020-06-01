@@ -6,10 +6,10 @@ This is the documentation for **SE Basic 4.2.0** beta _200612_.
 
 * [Quick start guide](Quick-start-guide), the essentials needed to get started.
 * [User's guide](User's-guide), in-depth guide to using BASIC.
-* [Configuration guide](Configuration-guide) settings and options.
-* [Language guide](Language-guide) overview of the BASIC language by topic.
-* [Language reference](Language-reference) comprehensive reference to BASIC.
-* [Technical reference](Technical-reference) file formats and internals.
+* [Configuration guide](Configuration-guide), settings and options.
+* [Language guide](Language-guide), overview of the BASIC language by topic.
+* [Language reference](Language-reference), comprehensive reference to BASIC.
+* [Technical reference](Technical-reference), file formats and internals.
 * [Developer's guide](Developer's-guide) building SE basic IV from source.
 * [Acknowledgements](Acknowledgements)
 * [License](License)
