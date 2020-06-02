@@ -1,0 +1,559 @@
+### -: Scroll?
+language | message
+--- | --- 
+Dutch | 
+Finnish | 
+French | 
+German | 
+Greek | 
+Hebrew | 
+Hungarian | 
+Italian | 
+Japanese | 
+Lithuanian | Slinkite?
+Portuguese | 
+Russian | 
+Spanish | 
+Turkish | 
+Ukranian | 
+Vietnamese | Cuộn?
+
+### -: _error_ in _#_
+language | message
+--- | --- 
+Dutch | 
+Finnish | 
+French | 
+German | 
+Greek | 
+Hebrew | 
+Hungarian | 
+Italian | 
+Japanese | 
+Lithuanian | :
+Portuguese | 
+Russian | 
+Spanish | 
+Turkish | 
+Ukranian | 
+Vietnamese | trong
+
+### -: Ready
+language | message
+--- | --- 
+Dutch | 
+Finnish | 
+French | 
+German | 
+Greek | 
+Hebrew | 
+Hungarian | 
+Italian | 
+Japanese | 
+Lithuanian | Parengta
+Portuguese | 
+Russian | 
+Spanish | 
+Turkish | 
+Ukranian | 
+Vietnamese | Sẵn sàng
+
+### 255: Ok
+language | message
+--- | --- 
+Dutch | 
+Finnish | 
+French | 
+German | 
+Greek | 
+Hebrew | 
+Hungarian | 
+Italian | 
+Japanese | 
+Lithuanian | Gerai
+Portuguese | 
+Russian | 
+Spanish | 
+Turkish | 
+Ukranian | 
+Vietnamese | Đồng ý
+
+### 0: Break
+language | message
+--- | --- 
+Dutch | 
+Finnish | 
+French | 
+German | 
+Greek | 
+Hebrew | 
+Hungarian | 
+Italian | 
+Japanese | 
+Lithuanian | Pertrauka
+Portuguese | 
+Russian | 
+Spanish | 
+Turkish | 
+Ukranian | 
+Vietnamese | Phá vỡ
+
+### 1: NEXT without FOR
+language | message
+--- | --- 
+Dutch | 
+Finnish | 
+French | 
+German | 
+Greek | 
+Hebrew | 
+Hungarian | 
+Italian | 
+Japanese | 
+Lithuanian | NEXT be FOR
+Portuguese | 
+Russian | 
+Spanish | 
+Turkish | 
+Ukranian | 
+Vietnamese | NEXT không có FOR
+
+### 2: Syntax error
+language | message
+--- | --- 
+Dutch | 
+Finnish | 
+French | 
+German | 
+Greek | 
+Hebrew | 
+Hungarian | 
+Italian | 
+Japanese | 
+Lithuanian | Sintaksės klaida
+Portuguese | 
+Russian | 
+Spanish | 
+Turkish | 
+Ukranian | 
+Vietnamese | Lỗi cú pháp
+
+### 3: RETURN without GOSUB
+language | message
+--- | --- 
+Dutch | 
+Finnish | 
+French | 
+German | 
+Greek | 
+Hebrew | 
+Hungarian | 
+Italian | 
+Japanese | 
+Lithuanian | RETURN be GOSUB
+Portuguese | 
+Russian | 
+Spanish | 
+Turkish | 
+Ukranian | 
+Vietnamese | RETURN không có GOSUB
+
+### 4: Out of DATA
+language | message
+--- | --- 
+Dutch | 
+Finnish | 
+French | 
+German | 
+Greek | 
+Hebrew | 
+Hungarian | 
+Italian | 
+Japanese | 
+Lithuanian | Neturima DATA
+Portuguese | 
+Russian | 
+Spanish | 
+Turkish | 
+Ukranian | 
+Vietnamese | Hết DATA
+
+### 5: Illegal function call
+language | message
+--- | --- 
+Dutch | 
+Finnish | 
+French | 
+German | 
+Greek | 
+Hebrew | 
+Hungarian | 
+Italian | 
+Japanese | 
+Lithuanian | Neteisėta skambučio funkcija
+Portuguese | 
+Russian | 
+Spanish | 
+Turkish | 
+Ukranian | 
+Vietnamese | Chức năng gọi bất hợp pháp
+
+### 6: Overflow
+language | message
+--- | --- 
+Dutch | 
+Finnish | 
+French | 
+German | 
+Greek | 
+Hebrew | 
+Hungarian | 
+Italian | 
+Japanese | 
+Lithuanian | Perpildymas
+Portuguese | 
+Russian | 
+Spanish | 
+Turkish | 
+Ukranian | 
+Vietnamese | Toán tràn
+
+### 7: Out of memory
+language | message
+--- | --- 
+Dutch | 
+Finnish | 
+French | 
+German | 
+Greek | 
+Hebrew | 
+Hungarian | 
+Italian | 
+Japanese | 
+Lithuanian | Nepakanka atminties
+Portuguese | 
+Russian | 
+Spanish | 
+Turkish | 
+Ukranian | 
+Vietnamese | Hết bộ nhớ
+
+### 8: Undefined line number
+language | message
+--- | --- 
+Dutch | 
+Finnish | 
+French | 
+German | 
+Greek | 
+Hebrew | 
+Hungarian | 
+Italian | 
+Japanese | 
+Lithuanian | Neapibrėžtas eilutės numeris
+Portuguese | 
+Russian | 
+Spanish | 
+Turkish | 
+Ukranian | 
+Vietnamese | Số dòng không xác định
+
+### 9: Subscript out of range
+language | message
+--- | --- 
+Dutch | 
+Finnish | 
+French | 
+German | 
+Greek | 
+Hebrew | 
+Hungarian | 
+Italian | 
+Japanese | 
+Lithuanian | Prenumerata už diapazono ribų
+Portuguese | 
+Russian | 
+Spanish | 
+Turkish | 
+Ukranian | 
+Vietnamese | Đăng ký ngoài phạm vi
+
+### 10: Undefined variable
+language | message
+--- | --- 
+Dutch | 
+Finnish | 
+French | 
+German | 
+Greek | 
+Hebrew | 
+Hungarian | 
+Italian | 
+Japanese | 
+Lithuanian | Nenurodytas kintamasis
+Portuguese | 
+Russian | 
+Spanish | 
+Turkish | 
+Ukranian | 
+Vietnamese | Biến không xác định
+
+### 11: Address out of range
+language | message
+--- | --- 
+Dutch | 
+Finnish | 
+French | 
+German | 
+Greek | 
+Hebrew | 
+Hungarian | 
+Italian | 
+Japanese | 
+Lithuanian | Adresas už diapazono ribų
+Portuguese | 
+Russian | 
+Spanish | 
+Turkish | 
+Ukranian | 
+Vietnamese | Địa chỉ ngoài phạm vi
+
+### 12: Statement missing
+language | message
+--- | --- 
+Dutch | 
+Finnish | 
+French | 
+German | 
+Greek | 
+Hebrew | 
+Hungarian | 
+Italian | 
+Japanese | 
+Lithuanian | Trūksta pareiškimo
+Portuguese | 
+Russian | 
+Spanish | 
+Turkish | 
+Ukranian | 
+Vietnamese | Tuyên bố bị thiếu
+
+### 13: Type mismatch
+language | message
+--- | --- 
+Dutch | 
+Finnish | 
+French | 
+German | 
+Greek | 
+Hebrew | 
+Hungarian | 
+Italian | 
+Japanese | 
+Lithuanian | Tipo neatitikimas
+Portuguese | 
+Russian | 
+Spanish | 
+Turkish | 
+Ukranian | 
+Vietnamese | Loại không phù hợp
+
+### 14: Out of screen
+language | message
+--- | --- 
+Dutch | 
+Finnish | 
+French | 
+German | 
+Greek | 
+Hebrew | 
+Hungarian | 
+Italian | 
+Japanese | 
+Lithuanian | Už ekrano
+Portuguese | 
+Russian | 
+Spanish | 
+Turkish | 
+Ukranian | 
+Vietnamese | Bên ngoài màn hình
+
+### 15: Bad I/O device
+language | message
+--- | --- 
+Dutch | 
+Finnish | 
+French | 
+German | 
+Greek | 
+Hebrew | 
+Hungarian | 
+Italian | 
+Japanese | 
+Lithuanian | Netinkamas I/O įrenginys
+Portuguese | 
+Russian | 
+Spanish | 
+Turkish | 
+Ukranian | 
+Vietnamese | Thiết bị I/O xấu
+
+### 16: Undefined stream
+language | message
+--- | --- 
+Dutch | 
+Finnish | 
+French | 
+German | 
+Greek | 
+Hebrew | 
+Hungarian | 
+Italian | 
+Japanese | 
+Lithuanian | Neapibrėžtas srautas
+Portuguese | 
+Russian | 
+Spanish | 
+Turkish | 
+Ukranian | 
+Vietnamese | Luồng không xác định
+
+### 17: Undefined channel
+language | message
+--- | --- 
+Dutch | 
+Finnish | 
+French | 
+German | 
+Greek | 
+Hebrew | 
+Hungarian | 
+Italian | 
+Japanese | 
+Lithuanian | Nežinomas kanalas
+Portuguese | 
+Russian | 
+Spanish | 
+Turkish | 
+Ukranian | 
+Vietnamese | Kênh không xác định
+
+### 18: Undefined user function
+language | message
+--- | --- 
+Dutch | 
+Finnish | 
+French | 
+German | 
+Greek | 
+Hebrew | 
+Hungarian | 
+Italian | 
+Japanese | 
+Lithuanian | Nežinoma vartotojo funkcija
+Portuguese | 
+Russian | 
+Spanish | 
+Turkish | 
+Ukranian | 
+Vietnamese | Chức năng người dùng không xác định
+
+### 19: Line buffer overflow
+language | message
+--- | --- 
+Dutch | 
+Finnish | 
+French | 
+German | 
+Greek | 
+Hebrew | 
+Hungarian | 
+Italian | 
+Japanese | 
+Lithuanian | Eilutės buferio perpildymas
+Portuguese | 
+Russian | 
+Spanish | 
+Turkish | 
+Ukranian | 
+Vietnamese | Dòng đệm tràn
+
+### 20: FOR without NEXT
+language | message
+--- | --- 
+Dutch | 
+Finnish | 
+French | 
+German | 
+Greek | 
+Hebrew | 
+Hungarian | 
+Italian | 
+Japanese | 
+Lithuanian | FOR be NEXT
+Portuguese | 
+Russian | 
+Spanish | 
+Turkish | 
+Ukranian | 
+Vietnamese | FOR không có NEXT
+
+### 21: File not found
+language | message
+--- | --- 
+Dutch | 
+Finnish | 
+French | 
+German | 
+Greek | 
+Hebrew | 
+Hungarian | 
+Italian | 
+Japanese | 
+Lithuanian | Failas nerastas
+Portuguese | 
+Russian | 
+Spanish | 
+Turkish | 
+Ukranian | 
+Vietnamese | Không tìm thấy tệp
+
+### 22: Input past end
+language | message
+--- | --- 
+Dutch | 
+Finnish | 
+French | 
+German | 
+Greek | 
+Hebrew | 
+Hungarian | 
+Italian | 
+Japanese | 
+Lithuanian | Pabaiga pasiekta
+Portuguese | 
+Russian | 
+Spanish | 
+Turkish | 
+Ukranian | 
+Vietnamese | Đầu vào quá khứ
+
+### 23: Path not found
+language | message
+--- | --- 
+Dutch | 
+Finnish | 
+French | 
+German | 
+Greek | 
+Hebrew | 
+Hungarian | 
+Italian | 
+Japanese | 
+Lithuanian | Kelias nerastas
+Portuguese | 
+Russian | 
+Spanish | 
+Turkish | 
+Ukranian | 
+Vietnamese | Không tìm thấy đường
