@@ -9,7 +9,7 @@ Greek |
 Hebrew | 
 Hungarian | 
 Italian | 
-Japanese | 
+Japanese | スクロール?
 Lithuanian | Slinkite?
 Portuguese | 
 Russian | 
@@ -29,7 +29,7 @@ Greek |
 Hebrew | 
 Hungarian | 
 Italian | 
-Japanese |  
+Japanese | : 
 Lithuanian | :
 Portuguese | 
 Russian | 
@@ -49,7 +49,7 @@ Greek |
 Hebrew | 
 Hungarian | 
 Italian | 
-Japanese | バポミ
+Japanese | ジュンビガデキテ
 Lithuanian | Parengta
 Portuguese | 
 Russian | 
@@ -69,7 +69,7 @@ Greek |
 Hebrew | 
 Hungarian | 
 Italian | 
-Japanese | 
+Japanese | ハイ
 Lithuanian | Gerai
 Portuguese | 
 Russian | 
@@ -89,7 +89,7 @@ Greek |
 Hebrew | 
 Hungarian | 
 Italian | 
-Japanese | 
+Japanese | ブレーク
 Lithuanian | Pertrauka
 Portuguese | 
 Russian | 
@@ -109,7 +109,7 @@ Greek |
 Hebrew | 
 Hungarian | 
 Italian | 
-Japanese | 
+Japanese | FOR ナシノ NEXT
 Lithuanian | NEXT be FOR
 Portuguese | 
 Russian | 
@@ -129,7 +129,7 @@ Greek |
 Hebrew | 
 Hungarian | 
 Italian | 
-Japanese | 
+Japanese | コウブンエラー
 Lithuanian | Sintaksės klaida
 Portuguese | 
 Russian | 
@@ -149,7 +149,7 @@ Greek |
 Hebrew | 
 Hungarian | 
 Italian | 
-Japanese | 
+Japanese | GOSUB ナシノ RETURN
 Lithuanian | RETURN be GOSUB
 Portuguese | 
 Russian | 
@@ -169,7 +169,7 @@ Greek |
 Hebrew | 
 Hungarian | 
 Italian | 
-Japanese | 
+Japanese | データフソク
 Lithuanian | Neturima DATA
 Portuguese | 
 Russian | 
@@ -189,7 +189,7 @@ Greek |
 Hebrew | 
 Hungarian | 
 Italian | 
-Japanese | 
+Japanese | フセイナカンスウヨビダシ
 Lithuanian | Neteisėta skambučio funkcija
 Portuguese | 
 Russian | 
@@ -209,7 +209,7 @@ Greek |
 Hebrew | 
 Hungarian | 
 Italian | 
-Japanese | 
+Japanese | オーバーフロー
 Lithuanian | Perpildymas
 Portuguese | 
 Russian | 
@@ -229,7 +229,7 @@ Greek |
 Hebrew | 
 Hungarian | 
 Italian | 
-Japanese | 
+Japanese | メモリフソク
 Lithuanian | Nepakanka atminties
 Portuguese | 
 Russian | 
@@ -249,7 +249,7 @@ Greek |
 Hebrew | 
 Hungarian | 
 Italian | 
-Japanese | 
+Japanese | ミテイギノクダリバンゴウ
 Lithuanian | Neapibrėžtas eilutės numeris
 Portuguese | 
 Russian | 
@@ -269,7 +269,7 @@ Greek |
 Hebrew | 
 Hungarian | 
 Italian | 
-Japanese | 
+Japanese | シタツキモジガハンイガイデス
 Lithuanian | Prenumerata už diapazono ribų
 Portuguese | 
 Russian | 
@@ -289,7 +289,7 @@ Greek |
 Hebrew | 
 Hungarian | 
 Italian | 
-Japanese | 
+Japanese | ミテイギノヘンスウ
 Lithuanian | Nenurodytas kintamasis
 Portuguese | 
 Russian | 
@@ -309,7 +309,7 @@ Greek |
 Hebrew | 
 Hungarian | 
 Italian | 
-Japanese | 
+Japanese | ハンイガイノアドレス
 Lithuanian | Adresas už diapazono ribų
 Portuguese | 
 Russian | 
@@ -329,7 +329,7 @@ Greek |
 Hebrew | 
 Hungarian | 
 Italian | 
-Japanese | 
+Japanese | ステートメントガアリマセン
 Lithuanian | Trūksta pareiškimo
 Portuguese | 
 Russian | 
@@ -349,7 +349,7 @@ Greek |
 Hebrew | 
 Hungarian | 
 Italian | 
-Japanese | 
+Japanese | カタノフイッチ
 Lithuanian | Tipo neatitikimas
 Portuguese | 
 Russian | 
@@ -369,7 +369,7 @@ Greek |
 Hebrew | 
 Hungarian | 
 Italian | 
-Japanese | 
+Japanese | ガメンガイ
 Lithuanian | Už ekrano
 Portuguese | 
 Russian | 
@@ -389,7 +389,7 @@ Greek |
 Hebrew | 
 Hungarian | 
 Italian | 
-Japanese | 
+Japanese | フリョウ I/O デバイス
 Lithuanian | Netinkamas I/O įrenginys
 Portuguese | 
 Russian | 
@@ -409,7 +409,7 @@ Greek |
 Hebrew | 
 Hungarian | 
 Italian | 
-Japanese | 
+Japanese | ミテイギノストリーム
 Lithuanian | Neapibrėžtas srautas
 Portuguese | 
 Russian | 
@@ -429,7 +429,7 @@ Greek |
 Hebrew | 
 Hungarian | 
 Italian | 
-Japanese | 
+Japanese | ミテイギノチャネル
 Lithuanian | Nežinomas kanalas
 Portuguese | 
 Russian | 
@@ -449,7 +449,7 @@ Greek |
 Hebrew | 
 Hungarian | 
 Italian | 
-Japanese | 
+Japanese | ミテイギノユーザーカンスウ
 Lithuanian | Nežinoma vartotojo funkcija
 Portuguese | 
 Russian | 
@@ -469,7 +469,7 @@ Greek |
 Hebrew | 
 Hungarian | 
 Italian | 
-Japanese | 
+Japanese | ラインバッファオーバーフロー
 Lithuanian | Eilutės buferio perpildymas
 Portuguese | 
 Russian | 
@@ -489,7 +489,7 @@ Greek |
 Hebrew | 
 Hungarian | 
 Italian | 
-Japanese | 
+Japanese | NEXT ナシノ FOR
 Lithuanian | FOR be NEXT
 Portuguese | 
 Russian | 
@@ -509,7 +509,7 @@ Greek |
 Hebrew | 
 Hungarian | 
 Italian | 
-Japanese | 
+Japanese | ファイルガミツカリマセン
 Lithuanian | Failas nerastas
 Portuguese | 
 Russian | 
@@ -529,7 +529,7 @@ Greek |
 Hebrew | 
 Hungarian | 
 Italian | 
-Japanese | 
+Japanese | カコノニュウリョク
 Lithuanian | Pabaiga pasiekta
 Portuguese | 
 Russian | 
@@ -549,7 +549,7 @@ Greek |
 Hebrew | 
 Hungarian | 
 Italian | 
-Japanese | 
+Japanese | パスガミツカリマセン
 Lithuanian | Kelias nerastas
 Portuguese | 
 Russian | 
