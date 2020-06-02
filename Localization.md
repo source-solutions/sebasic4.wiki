@@ -29,7 +29,7 @@ Greek |
 Hebrew | 
 Hungarian | 
 Italian | 
-Japanese | 
+Japanese | : 
 Lithuanian | :
 Portuguese | 
 Russian | 
