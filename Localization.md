@@ -3,7 +3,7 @@ The following languages have been machine translated using https://translate.goo
 * Japanese
 * Vietnamese
 
-The Japanese was converted to Katakana using https://nihongodera.com/tools/convert.
+The Japanese was converted from Kanji to Katakana using https://nihongodera.com/tools/kana-converter. It was then converted from full-width to half-width Katakana with: https://en.calc-site.com/letters/convert_full_half
 
 The other languages are human translated.
 
