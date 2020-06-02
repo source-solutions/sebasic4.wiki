@@ -21,7 +21,7 @@ Vietnamese | Cuộn?
 ### -: _error_ in _#_
 language | message
 --- | --- 
-Dutch | 
+Dutch | in
 Finnish | 
 French | 
 German | 
@@ -41,7 +41,7 @@ Vietnamese | trong
 ### -: Ready
 language | message
 --- | --- 
-Dutch | 
+Dutch | Klaar
 Finnish | 
 French | 
 German | 
@@ -61,7 +61,7 @@ Vietnamese | Sẵn sàng
 ### 255: Ok
 language | message
 --- | --- 
-Dutch | 
+Dutch | Ok
 Finnish | 
 French | 
 German | 
@@ -81,7 +81,7 @@ Vietnamese | Đồng ý
 ### 0: Break
 language | message
 --- | --- 
-Dutch | 
+Dutch | Onderbreken
 Finnish | 
 French | 
 German | 
@@ -101,7 +101,7 @@ Vietnamese | Phá vỡ
 ### 1: NEXT without FOR
 language | message
 --- | --- 
-Dutch | 
+Dutch | NEXT zonder FOR
 Finnish | 
 French | 
 German | 
@@ -121,7 +121,7 @@ Vietnamese | NEXT không có FOR
 ### 2: Syntax error
 language | message
 --- | --- 
-Dutch | 
+Dutch | Syntaxis fout
 Finnish | 
 French | 
 German | 
@@ -141,7 +141,7 @@ Vietnamese | Lỗi cú pháp
 ### 3: RETURN without GOSUB
 language | message
 --- | --- 
-Dutch | 
+Dutch | RETURN zonder GOSUB
 Finnish | 
 French | 
 German | 
@@ -161,7 +161,7 @@ Vietnamese | RETURN không có GOSUB
 ### 4: Out of DATA
 language | message
 --- | --- 
-Dutch | 
+Dutch | Niet genoeg DATA
 Finnish | 
 French | 
 German | 
@@ -181,7 +181,7 @@ Vietnamese | Hết DATA
 ### 5: Illegal function call
 language | message
 --- | --- 
-Dutch | 
+Dutch | Ongeldige functie aanroep
 Finnish | 
 French | 
 German | 
@@ -201,7 +201,7 @@ Vietnamese | Chức năng gọi bất hợp pháp
 ### 6: Overflow
 language | message
 --- | --- 
-Dutch | 
+Dutch | Overloop
 Finnish | 
 French | 
 German | 
@@ -221,7 +221,7 @@ Vietnamese | Toán tràn
 ### 7: Out of memory
 language | message
 --- | --- 
-Dutch | 
+Dutch | Niet genoeg geheugen
 Finnish | 
 French | 
 German | 
@@ -241,7 +241,7 @@ Vietnamese | Hết bộ nhớ
 ### 8: Undefined line number
 language | message
 --- | --- 
-Dutch | 
+Dutch | Ongeldig regelnummer
 Finnish | 
 French | 
 German | 
@@ -261,7 +261,7 @@ Vietnamese | Số dòng không xác định
 ### 9: Subscript out of range
 language | message
 --- | --- 
-Dutch | 
+Dutch | Subscript niet in bereik
 Finnish | 
 French | 
 German | 
@@ -281,7 +281,7 @@ Vietnamese | Đăng ký ngoài phạm vi
 ### 10: Undefined variable
 language | message
 --- | --- 
-Dutch | 
+Dutch | Niet-gedefinieerde variable
 Finnish | 
 French | 
 German | 
@@ -301,7 +301,7 @@ Vietnamese | Biến không xác định
 ### 11: Address out of range
 language | message
 --- | --- 
-Dutch | 
+Dutch | Adres buiten bereik
 Finnish | 
 French | 
 German | 
@@ -321,7 +321,7 @@ Vietnamese | Địa chỉ ngoài phạm vi
 ### 12: Statement missing
 language | message
 --- | --- 
-Dutch | 
+Dutch | Opdracht ontbreekt
 Finnish | 
 French | 
 German | 
@@ -341,7 +341,7 @@ Vietnamese | Tuyên bố bị thiếu
 ### 13: Type mismatch
 language | message
 --- | --- 
-Dutch | 
+Dutch | Type komt niet overeen
 Finnish | 
 French | 
 German | 
@@ -361,7 +361,7 @@ Vietnamese | Loại không phù hợp
 ### 14: Out of screen
 language | message
 --- | --- 
-Dutch | 
+Dutch | Buiten het scherm
 Finnish | 
 French | 
 German | 
@@ -381,7 +381,7 @@ Vietnamese | Bên ngoài màn hình
 ### 15: Bad I/O device
 language | message
 --- | --- 
-Dutch | 
+Dutch | Slecht I/O apparaat
 Finnish | 
 French | 
 German | 
@@ -401,7 +401,7 @@ Vietnamese | Thiết bị I/O xấu
 ### 16: Undefined stream
 language | message
 --- | --- 
-Dutch | 
+Dutch | Ongedefinieerde stroom
 Finnish | 
 French | 
 German | 
@@ -421,7 +421,7 @@ Vietnamese | Luồng không xác định
 ### 17: Undefined channel
 language | message
 --- | --- 
-Dutch | 
+Dutch | Ongedefinieerd kanaal
 Finnish | 
 French | 
 German | 
@@ -441,7 +441,7 @@ Vietnamese | Kênh không xác định
 ### 18: Undefined user function
 language | message
 --- | --- 
-Dutch | 
+Dutch | Ongedefinieerde gebruikersfunctie
 Finnish | 
 French | 
 German | 
@@ -461,7 +461,7 @@ Vietnamese | Chức năng người dùng không xác định
 ### 19: Line buffer overflow
 language | message
 --- | --- 
-Dutch | 
+Dutch | Regel buffer overloop
 Finnish | 
 French | 
 German | 
@@ -481,7 +481,7 @@ Vietnamese | Dòng đệm tràn
 ### 20: FOR without NEXT
 language | message
 --- | --- 
-Dutch | 
+Dutch | For zonder NEXT
 Finnish | 
 French | 
 German | 
@@ -501,7 +501,7 @@ Vietnamese | FOR không có NEXT
 ### 21: File not found
 language | message
 --- | --- 
-Dutch | 
+Dutch | Bestand niet gevonden
 Finnish | 
 French | 
 German | 
@@ -521,7 +521,7 @@ Vietnamese | Không tìm thấy tệp
 ### 22: Input past end
 language | message
 --- | --- 
-Dutch | 
+Dutch | Input voorbij einde
 Finnish | 
 French | 
 German | 
@@ -541,7 +541,7 @@ Vietnamese | Đầu vào quá khứ
 ### 23: Path not found
 language | message
 --- | --- 
-Dutch | 
+Dutch | Pad niet gevonden
 Finnish | 
 French | 
 German | 
