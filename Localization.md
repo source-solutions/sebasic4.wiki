@@ -1,3 +1,12 @@
+The following languages have been machine translated using https://translate.google.com:
+* Lithuanian
+* Japanese
+* Vietnamese
+
+The Japanese was converted to Katakana using https://nihongodera.com/tools/convert.
+
+The other languages are human translated.
+
 ### -: Scroll?
 language | message
 --- | --- 
