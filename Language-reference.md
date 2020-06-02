@@ -102,7 +102,7 @@ Returns the absolute value of `x` if `x` is a number and the value of `x` if `x`
 #### Parameters
 * `x` is an expression.
 
-### ACOS 
+### `ACOS`
 ***
 #### Parameters
 * 
@@ -111,7 +111,7 @@ Returns the absolute value of `x` if `x` is a number and the value of `x` if `x`
 #### Errors
 * 
 
-### ASC
+### `ASC`
 ***
 #### Parameters
 * 
@@ -120,7 +120,7 @@ Returns the absolute value of `x` if `x` is a number and the value of `x` if `x`
 #### Errors
 * 
 
-### ASIN
+### `ASIN`
 ***
 #### Parameters
 * 
@@ -129,7 +129,7 @@ Returns the absolute value of `x` if `x` is a number and the value of `x` if `x`
 #### Errors
 * 
 
-### ATAN
+### `ATAN`
 ***
 #### Parameters
 * 
@@ -137,7 +137,7 @@ Returns the absolute value of `x` if `x` is a number and the value of `x` if `x`
 * This function is called `ATN` in Microsoft BASIC.
 #### Errors
 * 
-### CHR$
+### `CHR$`
 ***
 #### Parameters
 * 
@@ -146,7 +146,7 @@ Returns the absolute value of `x` if `x` is a number and the value of `x` if `x`
 #### Errors
 * 
 
-### COS
+### `COS`
 ***
 #### Parameters
 * 
@@ -155,7 +155,7 @@ Returns the absolute value of `x` if `x` is a number and the value of `x` if `x`
 #### Errors
 * 
 
-### EXP
+### `EXP`
 ***
 #### Parameters
 * 
@@ -164,7 +164,7 @@ Returns the absolute value of `x` if `x` is a number and the value of `x` if `x`
 #### Errors
 * 
 
-### FN
+### `FN`
 ***
 #### Parameters
 * 
@@ -173,7 +173,7 @@ Returns the absolute value of `x` if `x` is a number and the value of `x` if `x`
 #### Errors
 * 
 
-### HEX$
+### `HEX$`
 ***
 #### Parameters
 * 
@@ -182,7 +182,7 @@ Returns the absolute value of `x` if `x` is a number and the value of `x` if `x`
 #### Errors
 * 
 
-### INKEY$
+### `INKEY$`
 ***
 #### Parameters
 * 
@@ -191,7 +191,7 @@ Returns the absolute value of `x` if `x` is a number and the value of `x` if `x`
 #### Errors
 * 
 
-### INP
+### `INP`
 ***
 #### Parameters
 * 
@@ -200,7 +200,7 @@ Returns the absolute value of `x` if `x` is a number and the value of `x` if `x`
 #### Errors
 * 
 
-### LEN
+### `LEN`
 ***
 #### Parameters
 * 
@@ -209,7 +209,7 @@ Returns the absolute value of `x` if `x` is a number and the value of `x` if `x`
 #### Errors
 * 
 
-### LOG
+### `LOG`
 ***
 #### Parameters
 * 
@@ -218,7 +218,7 @@ Returns the absolute value of `x` if `x` is a number and the value of `x` if `x`
 #### Errors
 * 
 
-### PEEK
+### `PEEK`
 ***
 #### Parameters
 * 
@@ -227,7 +227,7 @@ Returns the absolute value of `x` if `x` is a number and the value of `x` if `x`
 #### Errors
 * 
 
-### RND
+### `RND`
 ***
 #### Parameters
 * 
@@ -236,7 +236,7 @@ Returns the absolute value of `x` if `x` is a number and the value of `x` if `x`
 #### Errors
 * 
 
-### SGN
+### `SGN`
 ***
 #### Parameters
 * 
@@ -245,7 +245,7 @@ Returns the absolute value of `x` if `x` is a number and the value of `x` if `x`
 #### Errors
 * 
 
-### SIN
+### `SIN`
 ***
 #### Parameters
 * 
@@ -254,7 +254,7 @@ Returns the absolute value of `x` if `x` is a number and the value of `x` if `x`
 #### Errors
 * 
 
-### SQR
+### `SQR`
 ***
 #### Parameters
 * 
@@ -263,7 +263,7 @@ Returns the absolute value of `x` if `x` is a number and the value of `x` if `x`
 #### Errors
 * 
 
-### STR$
+### `STR$`
 ***
 #### Parameters
 * 
@@ -272,7 +272,7 @@ Returns the absolute value of `x` if `x` is a number and the value of `x` if `x`
 #### Errors
 * 
 
-### TAN
+### `TAN`
 ***
 #### Parameters
 * 
@@ -281,7 +281,7 @@ Returns the absolute value of `x` if `x` is a number and the value of `x` if `x`
 #### Errors
 * 
 
-### USR
+### `USR`
 ***
 #### Parameters
 * 
@@ -290,7 +290,7 @@ Returns the absolute value of `x` if `x` is a number and the value of `x` if `x`
 #### Errors
 * 
 
-### VAL
+### `VAL`
 ***
 #### Parameters
 * 
@@ -299,7 +299,7 @@ Returns the absolute value of `x` if `x` is a number and the value of `x` if `x`
 #### Errors
 * 
 
-### VAL$
+### `VAL$`
 ***
 #### Parameters
 * 
@@ -309,6 +309,473 @@ Returns the absolute value of `x` if `x` is a number and the value of `x` if `x`
 * 
 
 ## Statements
+### `BLOAD`
+***
+#### Parameters
+* 
+#### Notes
+* 
+#### Errors
+* 
+
+### `BSAVE`
+***
+#### Parameters
+* 
+#### Notes
+* 
+#### Errors
+* 
+
+### `CALL`
+***
+#### Parameters
+* 
+#### Notes
+* 
+#### Errors
+* 
+
+### `CLEAR`
+***
+#### Parameters
+* 
+#### Notes
+* 
+#### Errors
+* 
+
+### `CLOSE`
+***
+#### Parameters
+* 
+#### Notes
+* 
+#### Errors
+* 
+
+### `CLS`
+***
+#### Parameters
+* 
+#### Notes
+* 
+#### Errors
+* 
+
+### `COLOR`
+***
+#### Parameters
+* 
+#### Notes
+* 
+#### Errors
+* 
+
+### `CONT`
+***
+#### Parameters
+* 
+#### Notes
+* 
+#### Errors
+* 
+
+### `COPY`
+***
+#### Parameters
+* 
+#### Notes
+* 
+#### Errors
+* 
+
+### `DATA`
+***
+#### Parameters
+* 
+#### Notes
+* 
+#### Errors
+* 
+
+### `DEF FN`
+***
+#### Parameters
+* 
+#### Notes
+* 
+#### Errors
+* 
+
+### `DELETE`
+***
+#### Parameters
+* 
+#### Notes
+* 
+#### Errors
+* 
+
+### `DIM`
+***
+#### Parameters
+* 
+#### Notes
+* 
+#### Errors
+* 
+
+### `EDIT`
+***
+#### Parameters
+* 
+#### Notes
+* 
+#### Errors
+* 
+
+### `END`
+***
+#### Parameters
+* 
+#### Notes
+* 
+#### Errors
+* 
+
+### `ERROR`
+***
+#### Parameters
+* 
+#### Notes
+* 
+#### Errors
+* 
+
+### `FILES`
+***
+#### Parameters
+* 
+#### Notes
+* 
+#### Errors
+* 
+
+### `FOR`
+***
+#### Parameters
+* 
+#### Notes
+* 
+#### Errors
+* 
+
+### `GOSUB`
+***
+#### Parameters
+* 
+#### Notes
+* 
+#### Errors
+* 
+
+### `GOTO`
+***
+#### Parameters
+* 
+#### Notes
+* 
+#### Errors
+* 
+
+### `IF`
+***
+#### Parameters
+* 
+#### Notes
+* 
+#### Errors
+* 
+
+### `INPUT` (console)
+***
+#### Parameters
+* 
+#### Notes
+* 
+#### Errors
+* 
+
+### `KILL`
+***
+#### Parameters
+* 
+#### Notes
+* 
+#### Errors
+* 
+
+### `LET`
+***
+#### Parameters
+* 
+#### Notes
+* 
+#### Errors
+* 
+
+### `LINE`
+***
+#### Parameters
+* 
+#### Notes
+* 
+#### Errors
+* 
+
+### `LIST`
+***
+#### Parameters
+* 
+#### Notes
+* 
+#### Errors
+* 
+
+### `LOAD`
+***
+#### Parameters
+* 
+#### Notes
+* 
+#### Errors
+* 
+
+### `LOCATE`
+***
+#### Parameters
+* 
+#### Notes
+* 
+#### Errors
+* 
+
+### `MKDIR`
+***
+#### Parameters
+* 
+#### Notes
+* 
+#### Errors
+* 
+
+### `NAME`
+***
+#### Parameters
+* 
+#### Notes
+* 
+#### Errors
+* 
+
+### `NEW`
+***
+#### Parameters
+* 
+#### Notes
+* 
+#### Errors
+* 
+
+### `NEXT`
+***
+#### Parameters
+* 
+#### Notes
+* 
+#### Errors
+* 
+
+### `ON ERROR`
+***
+#### Parameters
+* 
+#### Notes
+* 
+#### Errors
+* 
+
+### `OPEN`
+***
+#### Parameters
+* 
+#### Notes
+* 
+#### Errors
+* 
+
+### `OUT`
+***
+#### Parameters
+* 
+#### Notes
+* 
+#### Errors
+* 
+
+### `PALETTE`
+***
+#### Parameters
+* 
+#### Notes
+* 
+#### Errors
+* 
+
+### `POKE`
+***
+#### Parameters
+* 
+#### Notes
+* 
+#### Errors
+* 
+
+### `PRINT`
+***
+#### Parameters
+* 
+#### Notes
+* 
+#### Errors
+* 
+
+### `RANDOMIZE`
+***
+#### Parameters
+* 
+#### Notes
+* 
+#### Errors
+* 
+
+### `READ`
+***
+#### Parameters
+* 
+#### Notes
+* 
+#### Errors
+* 
+
+### `REM`
+***
+#### Parameters
+* 
+#### Notes
+* 
+#### Errors
+* 
+
+### `RENUM`
+***
+#### Parameters
+* 
+#### Notes
+* 
+#### Errors
+* 
+
+### `RETURN`
+***
+#### Parameters
+* 
+#### Notes
+* 
+#### Errors
+* 
+
+### `RMDIR`
+***
+#### Parameters
+* 
+#### Notes
+* 
+#### Errors
+* 
+
+### `RUN` (application)
+***
+#### Parameters
+* 
+#### Notes
+* 
+#### Errors
+* 
+
+### `RUN` (BASIC)
+***
+#### Parameters
+* 
+#### Notes
+* 
+#### Errors
+* 
+
+### `SAVE`
+***
+#### Parameters
+* 
+#### Notes
+* 
+#### Errors
+* 
+
+### `SCREEN`
+***
+#### Parameters
+* 
+#### Notes
+* 
+#### Errors
+* 
+
+### `SOUND`
+***
+#### Parameters
+* 
+#### Notes
+* 
+#### Errors
+* 
+
+### `STOP`
+***
+#### Parameters
+* 
+#### Notes
+* 
+#### Errors
+* 
+
+### `TRON` and `TROFF`
+***
+#### Parameters
+* 
+#### Notes
+* 
+#### Errors
+* 
+
+### `WAIT`
+***
+#### Parameters
+* 
+#### Notes
+* 
+#### Errors
+* 
 
 ## Errors and messages
 
