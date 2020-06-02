@@ -97,75 +97,216 @@ In Microsoft BASIC, the input of a function must be contained in parentheses. In
 ***
 _`y`_`=`**`ABS`**`(x)`
 
+Returns the absolute value of `x` if `x` is a number and the value of `x` if `x` is a string.
+
+#### Parameters
+* `x` is an expression.
+
 ### ACOS 
 ***
-Note, this function is not present in Microsoft BASIC.
+#### Parameters
+* 
+#### Notes
+* This function is not present in Microsoft BASIC.
+#### Errors
+* 
 
 ### ASC
 ***
+#### Parameters
+* 
+#### Notes
+* 
+#### Errors
+* 
 
 ### ASIN
 ***
+#### Parameters
+* 
+#### Notes
+* This function is not present in Microsoft BASIC.
+#### Errors
+* 
 
 ### ATAN
 ***
-
+#### Parameters
+* 
+#### Notes
+* This function is called `ATN` in Microsoft BASIC.
+#### Errors
+* 
 ### CHR$
 ***
+#### Parameters
+* 
+#### Notes
+* 
+#### Errors
+* 
 
 ### COS
 ***
+#### Parameters
+* 
+#### Notes
+* 
+#### Errors
+* 
 
 ### EXP
 ***
+#### Parameters
+* 
+#### Notes
+* 
+#### Errors
+* 
 
 ### FN
 ***
+#### Parameters
+* 
+#### Notes
+* 
+#### Errors
+* 
 
 ### HEX$
 ***
+#### Parameters
+* 
+#### Notes
+* 
+#### Errors
+* 
 
 ### INKEY$
 ***
+#### Parameters
+* 
+#### Notes
+* 
+#### Errors
+* 
 
 ### INP
 ***
+#### Parameters
+* 
+#### Notes
+* 
+#### Errors
+* 
 
 ### LEN
 ***
+#### Parameters
+* 
+#### Notes
+* 
+#### Errors
+* 
 
 ### LOG
 ***
+#### Parameters
+* 
+#### Notes
+* 
+#### Errors
+* 
 
 ### PEEK
 ***
+#### Parameters
+* 
+#### Notes
+* 
+#### Errors
+* 
 
 ### RND
 ***
+#### Parameters
+* 
+#### Notes
+* 
+#### Errors
+* 
 
 ### SGN
 ***
+#### Parameters
+* 
+#### Notes
+* 
+#### Errors
+* 
 
 ### SIN
 ***
+#### Parameters
+* 
+#### Notes
+* 
+#### Errors
+* 
 
 ### SQR
 ***
+#### Parameters
+* 
+#### Notes
+* 
+#### Errors
+* 
 
 ### STR$
 ***
+#### Parameters
+* 
+#### Notes
+* 
+#### Errors
+* 
 
 ### TAN
 ***
+#### Parameters
+* 
+#### Notes
+* 
+#### Errors
+* 
 
 ### USR
 ***
+#### Parameters
+* 
+#### Notes
+* 
+#### Errors
+* 
 
 ### VAL
 ***
+#### Parameters
+* 
+#### Notes
+* 
+#### Errors
+* 
 
 ### VAL$
 ***
+#### Parameters
+* 
+#### Notes
+* 
+#### Errors
+* 
 
 ## Statements
 
