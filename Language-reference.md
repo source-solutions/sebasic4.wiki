@@ -22,7 +22,7 @@ A _program line_ consists of a line number followed by a compound statement. Pro
 
 A _line number_ is a whole number in the range `[1 to 16383]`. Note that Microsoft BASIC supports line numbers in the range [0 to 65529]. 
 
-A _compound statement_ consists of [statements](#statements) separated by colons:
+A _compound statement_ consists of [statements](#Statements) separated by colons:
 
 `statement [: statement] ...`
 
