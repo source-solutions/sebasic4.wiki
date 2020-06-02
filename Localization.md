@@ -29,7 +29,7 @@ Greek |
 Hebrew | 
 Hungarian | 
 Italian | 
-Japanese | : 
+Japanese |  
 Lithuanian | :
 Portuguese | 
 Russian | 
@@ -49,7 +49,7 @@ Greek |
 Hebrew | 
 Hungarian | 
 Italian | 
-Japanese | 
+Japanese | バポミ
 Lithuanian | Parengta
 Portuguese | 
 Russian | 
