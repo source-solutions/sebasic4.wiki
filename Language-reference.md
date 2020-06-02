@@ -87,6 +87,85 @@ SE Basic IV recognizes three variable types. Strings are indicated with a `$` su
 ## Operators
 
 ## Functions
+_Functions_ can only be used as part of an expression within a statement; they may take input values between parentheses and produce a return value. For example, in `PRINT ABS(-1)` the `ABS` function is used in an expression within a `PRINT` statement; in `Y = SQR(X) + 2` the `SQR` function is used in an expression within a `LET` statement.
+
+Some reference works also use terms such as system variable for functions that do not take an input, presumably since in the Microsoft BASIC syntax such functions have no parentheses, in contrast to the languages in the C family (and indeed some modern BASICs). However, this is simply the Microsoft BASIC syntax for functions without inputs. For example, one can do `DEF FN A=1: PRINT FN A` in which no parentheses are allowed.
+
+In Microsoft BASIC, the input of a function must be contained in parentheses. In SE Basic IV the parentheses are usually optional.
+
+### ABS
+***
+_`y`_`=`**`ABS`**`(x)`
+
+### ACOS 
+***
+Note, this function is not present in Microsoft BASIC.
+
+### ASC
+***
+
+### ASIN
+***
+
+### ATAN
+***
+
+### CHR$
+***
+
+### COS
+***
+
+### EXP
+***
+
+### FN
+***
+
+### HEX$
+***
+
+### INKEY$
+***
+
+### INP
+***
+
+### LEN
+***
+
+### LOG
+***
+
+### PEEK
+***
+
+### RND
+***
+
+### SGN
+***
+
+### SIN
+***
+
+### SQR
+***
+
+### STR$
+***
+
+### TAN
+***
+
+### USR
+***
+
+### VAL
+***
+
+### VAL$
+***
 
 ## Statements
 
