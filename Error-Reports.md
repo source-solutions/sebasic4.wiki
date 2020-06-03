@@ -131,7 +131,7 @@
 
 31-49. `Unprintable error`
 
-    No error message is available for the existing error condition. This is usually caused by an error with an undefined error code.
+    `No error message is available for the existing error condition. This is usually caused by an error with an undefined error code.
 
 50. `FIELD overflow`
 
@@ -171,7 +171,7 @@
 
 59-60. `Unprintable error`
 
-    No error message is available for the existing error condition. This is usually caused by an error with an undefined error code.
+    `No error message is available for the existing error condition. This is usually caused by an error with an undefined error code.
 
 61. `Disk full`
 
