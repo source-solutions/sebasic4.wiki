@@ -1,85 +1,235 @@
-Codes refer to the equivalent SAM BASIC error report.
+# GW-BASIC error codes and messages
 
-**0: OK**  
-No problems, successful completion, everything is OK.
+1. `NEXT without FOR`
 
-**1: Out of memory**  
-There is not enough room in the computer's memory for what you want to do.
+   NEXT statement does not have a corresponding FOR statement. Check variable at FOR statement for a match with the NEXT statement variable.
 
-**2: Undefined variable**  
-The computer cannot find a variable, either because it has not yet been loaded, not been assigned or set up, or you have not set its dimensions.
+2. `Syntax error`
 
-**3: End of DATA**
-You are trying to READ past the end of the existing DATA listing.
+   A line is encountered that contains an incorrect sequence of characters (such as unmatched parentheses, a misspelled command or statement, incorrect punctuation). This error causes GW-BASIC to display the incorrect line in edit mode.
 
-**4: Bad subscript**  
-Either the number of subscripts is wrong or the subscript is outside the dimensions of the array.
+3. `RETURN without GOSUB`
 
-**5: NEXT without FOR**  
-Even though there is an ordinary variable with the same name, the control variable has not yet been set up by a FOR statement.
+   A RETURN statement is encountered for which there is no previous GOSUB statement.
 
-**6: FOR without NEXT**  
-Even though there is a FOR loop waiting to run, there is no NEXT statement to go with it.
+4. `Out of DATA`
+   A READ statement is executed when there are no DATA statements with unread data remaining in the program.
 
-**7: Undefined FN**  
-A user-defined function is missing.
+5. `Illegal function call`
 
-**8: RETURN without GOSUB**  
-There is a RETURN statement without a GOSUB to welcome it back.
+   An out-of-range parameter is passed to a math or string function. An illegal function call error may also occur as the result of:
+   * a negative or unreasonably large subscript
+   * a negative or zero argument with LOG
+   * a negative argument to SQR
+   * a negative mantissa with a noninteger power
+   * a call to a USR function for which the starting address has not yet been given
+   * an improper argument to MID$, LEFT$, RIGHT$, INP, OUT, WAIT, PEEK, POKE, TAB, SPC, STRING$, SPACE$, INSTR, or ON...GOTO
 
-**14: BREAK into program**  
-BREAK has been hit in between two statements, and the line and statement number that are shown refer to the statement before BREAK was used. When you CONTINUE, the program goes to the statement that follows and allows for any program jumps that you have made.
+6. `Overflow`
 
-**15: BREAK, CONTINUE repeats**  
-BREAK has been hit while a peripheral operation was taking place, so when you CONTINUE the last statement is repeated.
+   The result of a calculation is too large to be represented in GW-BASIC's number format. If underflow occurs, the result is zero, and execution continues without an error.
 
-**16: STOP statement**  
-When you want to CONTINUE after this, the program will start again at the next statement.
+7. `Out of memory`
 
-**17: STOP in INPUT**  
-When you want to CONTINUE after this, the program will start again by repeating the last INPUT statement.
+   A program is too large, has too many FOR loops, GOSUBs, variables, or expressions that are too complicated. Use the CLEAR statement to set aside more stack space or memory area.
 
-**18: Bad filename**  
-You are trying to SAVE a file but have forgotten to give it a name, or the name is longer than 10 characters.
+8. `Undefined line number`
 
-**19: Loading error**  
-The file you want to LOAD has been found but there is something wrong with it and it refuses to LOAD properly or fails to VERIFY. Check your cables, volume level, cassette tape and dirty play-back heads of the cassette player.
+   A line reference in a GOTO, GOSUB, IF-THEN...ELSE, or DELETE is a nonexistent line.
 
-**20: Bad device**  
-You are trying to SAVE or LOAD data, but you are using the wrong thing for input/output (such as a disk drive instead of a cassette recorder), or have forgotten to plug it in.
+9. `Subscript out of range`
 
-**21: Bad stream**  
-You are trying to use a stream number that is inappropriate. Streams 0 to 165 are the paths to the various channels, e.g. 47 "K", "S", "R"; or you are trying to use a stream number that is closed.
+   An array element is referenced either with a subscript that is outside the dimensions of the array, or with the wrong number of subscripts.
 
-**22: End of file**  
-The end of a file has been reached, usually a disk file.
+10. `Duplicate Definition`
 
-**23: Bad color**  
-You have tried to specify a color with a number that is not appropriate.
+    Two DIM statements are given for the same array, or a DIM statement is given for an array after the default dimension of 10 has been established for that array.
 
-**26: Parameter error**  
-Either you have used the wrong number of arguments, or the wrong type of argument, like a number instead of a string.
+11. `Division by zero`
 
-**27: Bad argument**  
-You are using an argument that is not suitable for the function you want.
+    A division by zero is encountered in an expression, or the operation of involution results in zero being raised to a negative power. Machine infinity with the sign of the numerator is supplied as the result of the division, or positive machine infinity is supplied as the result of the involution, and execution continues.
 
-**28: Number too large**  
-Your calculations have resulted in a number that is too enormous for the computer to handle.
+12. `Illegal direct`
 
-**29: Syntax error**  
-The computer is confused by your (mis)use of BASIC.
+    A statement that is illegal in direct mode is entered as a direct mode command.
 
-**30: Integer out of range**  
-A whole number (called an integer) is required, but the argument you are using has been rounded to an integer that is outside of a suitable range.
+13. `Type mismatch`
 
-**31: Missing statement**  
-The computer can't make a decision or obey an instruction without the necessary statements. For example, you may have deleted statements after a GOSUB and then RETURNed.
+    A string variable name is assigned a numeric value or vice versa; a function that expects a numeric argument is given a string argument or vice versa.
 
-**32: Off screen**  
-The graphic requirements that you have asked for cannot fit on the screen.
+14. `Out of string space`
 
-**33: No room for line**  
-There is not enough room in the available memory for the line you are trying to insert, or the line numbering requested in a RENUM is impossible.
+    String variables have caused GW-BASIC to exceed the amount of free memory remaining. GW-BASIC allocates string space dynamically until it runs out of memory.
 
-**48: Bad CLEAR address**  
-You are trying to CLEAR with a number beyond the limits of memory allocated to BASIC.
+15. `String too long`
+
+    An attempt is made to create a string more than 255 characters long.
+
+16. `String formula too complex`
+
+    A string expression is too long or too complex. Break the expression into smaller expressions.
+
+17. `Can't continue`
+
+    An attempt is made to continue a program that
+    * Has halted because of an error
+    * Has been modified during a break in execution
+    * Does not exist
+
+18. `Undefined user function`
+
+    A USR function is called before the function definition (DEF statement) is given.
+
+19. `No RESUME`
+
+    An error-trapping routine is entered but contains no RESUME statement.
+
+20. `RESUME without error`
+
+    A RESUME statement is encountered before an error-trapping routine is entered.
+
+21. `Unprintable error`
+
+    No error message is available for the existing error condition. This is usually caused by an error with an undefined error code.
+
+22. `Missing operand`
+
+    An expression contains an operator with no operand following it.
+
+23. `Line buffer overflow`
+
+    An attempt is made to input a line that has too many characters.
+
+24. `Device Timeout`
+
+    GW-BASIC did not receive information from an I/O device within a predetermined amount of time.
+
+25. `Device Fault`
+
+    Indicates a hardware error in the printer or interface card.
+
+26. `FOR Without NEXT`
+
+    A FOR was encountered without a matching NEXT.
+
+27. `Out of Paper`
+
+    The printer is out of paper; or, a printer fault.
+
+28. `Unprintable error`
+
+    No error message is available for the existing error condition. This is usually caused by an error with an undefined error code.
+
+29. `WHILE without WEND`
+
+    A WHILE statement does not have a matching WEND.
+
+30. `WEND without WHILE`
+
+    A WEND was encountered without a matching WHILE.
+
+31-49. `Unprintable error`
+
+    No error message is available for the existing error condition. This is usually caused by an error with an undefined error code.
+
+50. `FIELD overflow`
+    A FIELD statement is attempting to allocate more bytes than were specified for the record length of a random file.
+
+51. `Internal error`
+    An internal malfunction has occurred in GW-BASIC. Report to your dealer the conditions under which the message appeared.
+
+52. `Bad file number`
+    A statement or command references a file with a file number that is not open or is out of range of file numbers specified at initialization.
+
+53. `File not found`
+    A LOAD, KILL, NAME, FILES, or OPEN statement references a file that does not exist on the current diskette.
+
+54. `Bad file mode`
+    An attempt is made to use PUT, GET, or LOF with a sequential file, to LOAD a random file, or to execute an OPEN with a file mode other than I, O, A, or R.
+
+55. `File already open`
+    A sequential output mode OPEN is issued for a file that is already open, or a KILL is given for a file that is open.
+
+56. `Unprintable error`
+    An error message is not available for the error condition which exists. This is usually caused by an error with an undefined error code.
+
+57. `Device I/O Error`
+    Usually a disk I/O error, but generalized to include all I/O devices. It is a fatal error; that is, the operating system cannot recover from the error.
+
+58. `File already exists`
+
+    The filename specified in a NAME statement is identical to a filename already in use on the diskette.
+
+59-60. `Unprintable error`
+
+    No error message is available for the existing error condition. This is usually caused by an error with an undefined error code.
+
+61. `Disk full`
+
+    All disk storage space is in use.
+
+62. `Input past end`
+
+    An INPUT statement is executed after all the data in the file has been input, or for a null (empty) file. To avoid this error, use the EOF function to detect the end of file.
+
+63. `Bad record number`
+
+    In a PUT or GET statement, the record number is either greater than the maximum allowed (16,777,215) or equal to zero.
+
+64. `Bad filename`
+
+    An illegal form is used for the filename with LOAD, SAVE, KILL, or OPEN; for example, a filename with too many characters.
+
+65. `Unprintable error`
+
+    No error message is available for the existing error condition. This is usually caused by an error with an undefined error code.
+
+66. `Direct statement in file`
+
+    A direct statement is encountered while loading a ASCII-format file. The LOAD is terminated.
+
+67. `Too many files`
+
+    An attempt is made to create a new file (using SAVE or OPEN) when all directory entries are full or the file specifications are invalid.
+
+68. `Device Unavailable`
+
+    An attempt is made to open a file to a nonexistent device. It may be that hardware does not exist to support the device, such as lpt2: or lpt3:, or is disabled by the user. This occurs if an OPEN "COM1: statement is executed but the user disables RS-232 support with the /c: switch directive on the command line.
+
+69. `Communication buffer overflow`
+
+    Occurs when a communications input statement is executed, but the input queue is already full. Use an ON ERROR GOTO statement to retry the input when this condition occurs. Subsequent inputs attempt to clear this fault unless characters continue to be received faster than the program can process them. In this case several options are available:
+    * Increase the size of the COM receive buffer with the /c: switch.
+    * Implement a hand-shaking protocol with the host/satellite (such as: XON/XOFF, as demonstrated in the TTY programming example) to turn transmit off long enough to catch up.
+    * Use a lower baud rate for transmit and receive.
+
+70. `Permission Denied`
+
+    This is one of three hard disk errors returned from the diskette controller.
+    * An attempt has been made to write onto a diskette that is write protected.
+    * Another process has attempted to access a file already in use.
+    * The UNLOCK range specified does not match the preceding LOCK statement.
+
+71. `Disk not Ready`
+
+    Occurs when the diskette drive door is open or a diskette is not in the drive. Use an ON ERROR GOTO statement to recover.
+
+72. `Disk media error`
+
+    Occurs when the diskette controller detects a hardware or media fault. This usually indicates damaged media. Copy any existing files to a new diskette, and reformat the damaged diskette. FORMAT maps the bad tracks in the file allocation table. The remainder of the diskette is now usable.
+
+73. `Advanced Feature`
+
+    An attempt was made to use a reserved word that is not available in this version of GW-BASIC.
+
+74. `Rename across disks`
+
+    Occurs when an attempt is made to rename a file to a new name declared to be on a disk other than the disk specified for the old name. The naming operation is not performed.
+
+75. `Path/File Access Error`
+
+    During an OPEN, MKDIR, CHDIR, or RMDIR operation, MS-DOS is unable to make a correct path-to-filename connection. The operation is not completed.
+
+76. `Path not found`
+
+    During an OPEN, MKDIR, CHDIR, or RMDIR operation, MS-DOS is unable to find the path specified. The operation is not completed.
