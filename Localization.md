@@ -5,6 +5,8 @@ The following languages have been machine translated using https://translate.goo
 
 The Japanese was converted from Kanji to Katakana using https://nihongodera.com/tools/kana-converter. It was then converted from full-width to half-width Katakana with: https://en.calc-site.com/letters/convert_full_half
 
+Vietnamese uses a compound character set. While the system can display it (because it uses a bitmap display rather than a character display), the message printing system does not currently support it. This is planned for a future release.
+
 The other languages are human translated.
 
 ### -: Scroll?
