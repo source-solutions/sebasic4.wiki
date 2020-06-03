@@ -23,11 +23,11 @@ REAL	    	RAM		SEG	OFFSET
 
 Default SEG = 4000
 ```
-Until the DMA is done only the following SEG values will be supported (to address the top 16K of RAM):
+Until the DMA is done only the following SEG values will be supported:
 
 `SEG` | `OFFSET RANGE` | `NOTES`
 --- | --- | ---
-`4000` | `4000-FFFF` | `DOCK-2 to 7`
+`4000` | `0000-FFFF` | `DOCK-0 to 7`
 `5000` | `C000-FFFF` | `EX-6-7`
 `6000` | `C000-FFFF` | `HOME-0`
 `6400` | `C000-FFFF` | `HOME-2`
