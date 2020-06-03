@@ -13,6 +13,7 @@
    A RETURN statement is encountered for which there is no previous GOSUB statement.
 
 4. `Out of DATA`
+
    A READ statement is executed when there are no DATA statements with unread data remaining in the program.
 
 5. `Illegal function call`
@@ -133,27 +134,35 @@
     No error message is available for the existing error condition. This is usually caused by an error with an undefined error code.
 
 50. `FIELD overflow`
+
     A FIELD statement is attempting to allocate more bytes than were specified for the record length of a random file.
 
 51. `Internal error`
+
     An internal malfunction has occurred in GW-BASIC. Report to your dealer the conditions under which the message appeared.
 
 52. `Bad file number`
+
     A statement or command references a file with a file number that is not open or is out of range of file numbers specified at initialization.
 
 53. `File not found`
+
     A LOAD, KILL, NAME, FILES, or OPEN statement references a file that does not exist on the current diskette.
 
 54. `Bad file mode`
+
     An attempt is made to use PUT, GET, or LOF with a sequential file, to LOAD a random file, or to execute an OPEN with a file mode other than I, O, A, or R.
 
 55. `File already open`
+
     A sequential output mode OPEN is issued for a file that is already open, or a KILL is given for a file that is open.
 
 56. `Unprintable error`
+
     An error message is not available for the error condition which exists. This is usually caused by an error with an undefined error code.
 
 57. `Device I/O Error`
+
     Usually a disk I/O error, but generalized to include all I/O devices. It is a fatal error; that is, the operating system cannot recover from the error.
 
 58. `File already exists`
