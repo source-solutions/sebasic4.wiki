@@ -7,6 +7,20 @@ Development is led by:
 Bug fixes and guidance by:
 * __Daniel Nagy__
 
+Localization
+* Dutch: __Mike van der Lee__
+* Finnish: __Johanna Behm__
+* French: __François Lionet__
+* German: __Sebastian Braunert__
+* Greek: __Anestis Koutsoudis__
+* Hungarian: __Daniel Nagy__
+* Italian: __Davide Guida__
+* Portuguese: __João Diogo Ramos__
+* Russian: __Alex Semenov__
+* Spanish: __Miguel Angel Rodríguez Jódar__
+* Turkish: __Arda Erdikmen__
+* Ukranian: __Nazar Grymnak__
+
 Chloe 280SE project sponsors:
 * __Andrew Stephen__
 * __APBDeveloper__
