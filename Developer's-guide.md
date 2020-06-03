@@ -18,11 +18,11 @@ The emulator is _ZEsarUX_.
 
 1. Install _HomeBrew_ (https://brew.sh/):
 
-   `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
+   `/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install.sh)"`
 
 2. After _HomeBrew_ is installed, install _Wine_:
 
-   `brew install wine`
+   `brew cask install wine-stable`
 
 ### Windows
 
