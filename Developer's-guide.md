@@ -16,6 +16,8 @@ The emulator is _ZEsarUX_.
 
 ### macOS (not Catalina or later)
 
+If you are already on Catalina, you can install a Mojave VM on VirtualBox. You still can get the [image](https://apps.apple.com/gb/app/macos-mojave/id1398502828?mt=12) from the App store by clicking the link.
+
 1. Install _HomeBrew_ (https://brew.sh/):
 
    `/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install.sh)"`
