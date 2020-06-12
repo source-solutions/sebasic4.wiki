@@ -4,29 +4,19 @@ _This guide is intended for Z80 developers who want to build SE Basic IV from so
 
 The preferred IDE is _Visual Studio Code_ (https://code.visualstudio.com/) with Maziac's _Z80 Debugger_ extension (install from the app).
 
-The compiler is the _Zeus Command Line_ assembler.
+The compiler is _RASM_, although Windows also requires the _Zeus Command Line_ assembler. The emulator is _ZEsarUX_. Binaries are included in the repository.
 
-The emulator is _ZEsarUX_.
+These steps are valid for Linux, macOS and Windows:
 
-### Linux
+* Install [Visual Studio Code](https://code.visualstudio.com/#alt-downloads).
+* Install [Git](https://git-scm.com/downloads).
+* Clone the repository: `git clone https://github.com/cheveron/sebasic4.git`
 
-* Install _Wine_: `sudo apt-get install wine`
-* Build the emulator: https://github.com/chernandezba/zesarux
-* Modify the `task.json` file in the `.vscode` folder to 
+You can now use the build scripts within Visual Studio Code to build the project.
 
-### macOS (not Catalina or later)
+# Windows 
 
-If you are already on Catalina, you can install a Mojave VM on VirtualBox. You still can get the [image](https://apps.apple.com/gb/app/macos-mojave/id1398502828?mt=12) from the App store by clicking the link.
-
-1. Install _HomeBrew_ (https://brew.sh/):
-
-   `/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install.sh)"`
-
-2. After _HomeBrew_ is installed, install _Wine_:
-
-   `brew cask install wine-stable`
-
-### Windows
+The API reference requires Perl, which is not included with Windows:
 
 1. Create a subfolder called `perl`in the `asmdoc` folder.
 2. Install the portable version of Strawberry Perl: http://strawberryperl.com/releases.html.
@@ -69,5 +59,3 @@ From a cold start:
 * ROM-__2__ is selected.
   1. BASIC system variables and editor are initialized.
   2. Copyright message is displayed and the user is prompted for input.
-
-
