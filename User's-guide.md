@@ -99,7 +99,7 @@ __Note__: Where a bitmap display is in use, it is possible to manually combine c
 
 The following codepages are available. SE Basic IV uses the Microsoft OEM codepage number where this is unambiguous. For unofficial codepages and those with conflicting numbering, codepage names are used instead of numbers.
 
-Codepage ID | Codepage | Languages | Notes
+ID | Codepage | Languages | Notes
 --- | --- | --- | --- 
 437 | DOS Latin USA | English | 
 932 | Shift-JIS (variant) | Japanese | MSX2+ compatible
