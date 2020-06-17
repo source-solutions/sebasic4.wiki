@@ -312,9 +312,9 @@ Aside from Windows, which has gone back to using numbers, most operating systems
 
 SE Basic IV has a release cycle of nine betas a year. They have an incept date and a codename based on replicants from Blade Runner. Codenames are reused with updated incept dates. The release schedule is:
   
-* 201402 [Pris](https://bladerunner.fandom.com/wiki/Pris)
-* 201402 [Leon](https://bladerunner.fandom.com/wiki/Leon_Kowalski)
-* 201402 [Rachael](https://bladerunner.fandom.com/wiki/Rachael)
+* 200214 [Pris](https://bladerunner.fandom.com/wiki/Pris)
+* 200410 [Leon](https://bladerunner.fandom.com/wiki/Leon_Kowalski)
+* 200523 [Rachael](https://bladerunner.fandom.com/wiki/Rachael)
 * 200612 [Zhora](https://bladerunner.fandom.com/wiki/Zhora)
 * 200715 [Morton](https://bladerunner.fandom.com/wiki/Sapper_Morton)
 * 200930 [Iggy](https://bladerunner.fandom.com/wiki/Iggy_Cygnus)
