@@ -1,3 +1,8 @@
+* [SE Basic IV interpreter](#SE Basic-IV-interpreter)
+* [SE Basic IV documentation](#SE-Basic-IV-documentation)
+
+***
+
 ## SE Basic IV interpreter
 
 __Copyright © 1981-2020 Source Solutions, Inc.__
