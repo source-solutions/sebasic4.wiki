@@ -69,8 +69,49 @@ The function key shortcuts can be redefined with the `KEY` statement.
 
 ### Keyword abbreviations
 
+__Note__: This will change when tokens are reassigned in a forthcoming update
+
+The following keywords can be abbreviated with a period (`.`) omitting the remaining characters:
+
+`A.UTO` `B.SAVE` `C.OLOR` `D.ELETE` `E.DIT` `F.OR` `G.OSUB` `H.EX$` `K.ILL` `L.ET`
+
+`M.KDIR` `N.EXT` `P.RINT` `R.EM` `S.CREEN` `T.ROFF` `U.SR` `V.AL` `W.AIT` `X.OR`
+
+
 ## Programs and files
 
 ## Connecting to peripherals
 
 ## Changing the interface
+
+### Codepages
+SE Basic IV supports a large number of legacy codepages that were common at the time Microsoft BASIC was popular, excluding double-byte character set codepages used for Chinese, Japanese and Korean. You can select your codepage by using the `cp=<option>` in the `CONFIG.SYS` file. Codepages are stored in the `/SYSTEM/FONTS` folder and loaded when the computer restarts. SE Basic IV will load and save all program files as if encoded in the codepage you select.
+
+Note that SE Basic IV does not implement the following features relevant to some of these codepages:
+
+#### Bidirectional text
+All text is printed left-to-right independent of the codepage selected. To write strings in a language that is written right-to-left, the logical character sequence must be inverted so that the order appears correct visually. While this is inconvenient, it is in line with the behaviour of Microsoft BASIC. This affects code pages marked with B in the table.
+
+#### Combining characters
+SE Basic IV recognizes single-byte code points (where each glyph shows on a single cell on the screen) and double-byte code points (where a single glyph takes up two cells on the screen). Combining characters (such as the combining diacritics of codepages 874 and 1258) are therefore not shown correctly: instead of being combined with their preceding base character as a single combined glyph, such combinations will be shown as separate glyphs. Where available, alternative codepages with precomposed characters will give better results. This affects code pages marked with C in the table.
+
+__Note__: Where a bitmap display is in use, it is possible to manually combine characters by over-priting the diacritics.
+
+The following codepages are available. SE Basic IV uses the Microsoft OEM codepage number where this is unambiguous. For unofficial codepages and those with conflicting numbering, codepage names are used instead of numbers.
+
+Codepage ID | Codepage | Languages | Notes
+--- | --- | --- | --- 
+437 | DOS Latin USA | English | 
+932 | Shift-JIS (variant) | Japanese | MSX2+ compatible
+1250 | Central European | Central European languages
+1251 | Cyrillic | Cyrillic languages
+1252 | Western European | Western European languages
+1253 | Greek  | Greek  
+1254 | Turkish | Turkish
+1255 | Hebrew | Hebrew | B
+1257 | Baltic | Baltic languages
+1258 | Vietnamese| Vietnamese | C
+ATARI-ST | x | English, Hebrew | B (Hebrew)
+ATASCII | x | English  | Atari 8=bit
+HELP  | x  | English  | Roman, Bold, Oblique
+PETSCII  | x  | English  | Commodore 8-bit
