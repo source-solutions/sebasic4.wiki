@@ -46,6 +46,26 @@ Key | Description
 ### Keyboard shortcuts
 The function keys can be used as keyboard shortcuts for some keywords. The default values for the function keys are:
 
+Function key | Command
+--- | ---
+`F0` | `NMI`
+`F1` | `LIST`
+`F2` | `RUN` `Return`
+`F3` | `LOAD"`
+`F4` | `SAVE"`
+`F5` | `CONT` `Return`
+`F6` | `COLOR 7,1` `Return`
+`F7` | `TRON` `Return`
+`F8` | `TROFF` `Return`
+`F9` | `EDIT`
+`F10` | `SCREEN`
+`F11` | `BLOAD"`
+`F12` | `BSAVE"`
+`F13` | `AUTO`
+`F14` | `GOTO`
+`F15` | `KEY`
+
+The function key shortcuts can be redefined with the `KEY` statement.
 
 ### Keyword abbreviations
 
