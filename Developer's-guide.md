@@ -1,3 +1,14 @@
+* [Building applications](#Building-applications)
+* [Building SE Basic IV from source](#Building-SE-Basic-IV-from-source)
+  * [Build prerequisites](#Build-prerequisites)
+    * [Windows](#Windows)
+    * [iOS](#iOS)
+  * [Components](#Components)
+  * [Binary structure](#Binary structure)
+  * [Boot sequence](#Boot sequence)
+
+***
+
 # Building applications
 
 Applications are stored as a collection of files and folders within a folder in a top-level folder called `PROGRAMS`. Application names can be any length and contain any valid FAT32 filename character (including space). In SE Basic IV 4.2, applications are launched with `RUN "MY APP NAME"`. The application name is truncated to derive the folder and binary filenames and spaces are converted to underscores.
@@ -31,7 +42,7 @@ These steps are valid for Linux, macOS and Windows:
 
 You can now use the build scripts within Visual Studio Code to build the project.
 
-# Windows 
+### Windows 
 
 The API reference requires Perl, which is not included with Windows:
 
