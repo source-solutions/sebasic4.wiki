@@ -111,10 +111,16 @@ ID | Codepage | Languages | Notes
 1255 | Hebrew | Hebrew | B
 1257 | Baltic | Baltic languages
 1258 | Vietnamese| Vietnamese | C
-ATARI-ST | x | English, Hebrew | B (Hebrew)
-ATASCII | x | English  | Atari 8=bit
-HELP  | x  | English  | Roman, Bold, Oblique
-PETSCII  | x  | English  | Commodore 8-bit
 
 ### Fonts
 In SE Basiv IV, codepages and fonts are equivalent. A font is a 2KB file containing a raster definition for each of the 256 characters. Characters are six pixels wide by eight characters tall. They are encoded in eight bytes using only the middle six bits of each byte. Fonts are stored in the `/SYSTEM/FONTS` folder.
+
+The following fonts available to display text created on other systems:
+
+ID | System | Notes
+--- | --- | --- 
+ATARI-ST | Atari ST | English, Hebrew
+ATASCII | Atari 8=bit
+PETSCII  | Commodore 8-bit
+
+A special `HELP` font is also included for use in English help systems that includes `Roman`, _`Italic`_ and __`Bold`__ definitions in a single font.
