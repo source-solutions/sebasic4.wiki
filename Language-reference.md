@@ -8,7 +8,7 @@
   * [Arrays](#Arrays)
 * [Operators](#Operators)
 * [Functions](#Functions)
-  * [ABS](#ABS), [ACOS](#ACOS), [ASC](#ASC), [ASIN](#ASIN), [ATAN](#ATAN), [CHR$](#CHR), [COS](#COS), [EXP](#EXP), [FN](#FN), [HEX$](#HEX), [INKEY$](#INKEY), [INP](#INP), [LEN](#LEN), [LOG](#LOG), [PEEK](#PEEK), [RND](#RND), [SGN](#SGN), [SIN](#SIN), [SQR](#SQR), [STR$](#STR$), [TAN](#TAN), [USR](#USR), [VAL](#VAL), [VAL$](#VAL), 
+  * [ABS](#ABS), [ACOS](#ACOS), [ASC](#ASC), [ASIN](#ASIN), [ATAN](#ATAN), [CHR$](#CHR), [COS](#COS), [EXP](#EXP), [FN](#FN), [HEX$](#HEX), [INKEY$](#INKEY), [INP](#INP), [LEN](#LEN), [LOG](#LOG), [PEEK](#PEEK), [RND](#RND), [SGN](#SGN), [SIN](#SIN), [SQR](#SQR), [STR$](#STR$), [TAN](#TAN), [USR](#USR), [VAL](#VAL), [VAL$](#VAL)
 * [Statements](#Statements)
 * [Errors and messages](#Errors-and-messages)
   * [Errors](#Errors)
