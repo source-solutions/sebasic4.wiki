@@ -101,7 +101,7 @@ The following codepages are available. SE Basic IV uses the Microsoft OEM codepa
 
 ID | Codepage | Languages | Notes
 --- | --- | --- | --- 
-437 | DOS Latin USA | English | 
+437 | DOS Latin USA | English | IBM default
 932 | Shift-JIS (variant) | Japanese | MSX2+ compatible
 1250 | Central European | Central European languages
 1251 | Cyrillic | Cyrillic languages
@@ -115,3 +115,6 @@ ATARI-ST | x | English, Hebrew | B (Hebrew)
 ATASCII | x | English  | Atari 8=bit
 HELP  | x  | English  | Roman, Bold, Oblique
 PETSCII  | x  | English  | Commodore 8-bit
+
+### Fonts
+In SE Basiv IV, codepages and fonts are equivalent. A font is a 2KB file containing a raster definition for each of the 256 characters. Characters are six pixels wide by eight characters tall. The are encoded in eight bytes using only the middle six bits of each byte. Fonts are stored in the `/SYSTEM/FONTS` folder.
