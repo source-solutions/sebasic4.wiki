@@ -6,7 +6,7 @@ The Chloe 280SE is a personal color computer implemented as an FPGA core for a b
 * RAM: 512K
   * 128K pageable in 16K chunks at the top of RAM.
   * Two exclusive banks of 64K, pageable in 8K chunks across the address space. 
-* BASIC: SE Basic IV 4.2  Cordelia (23K, MS-BASIC compatible, extensible)
+* BASIC: SE Basic IV 4.2  Cordelia (23K, Microsoft BASIC compatible, extensible)
 * OS: UnoDOS 3 (ROM-based, FAT32 compatible, API compatible with esxDOS 0.8.5)
 * Video:
   * NTSC / 60FPS.
