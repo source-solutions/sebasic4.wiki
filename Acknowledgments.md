@@ -1,4 +1,8 @@
 * [Contributors](#Contributors)
+  * [Development led by](#Development-led-by)
+  * [Bug fixes and guidance](#Bug-fixes-and-guidance)
+  * [Localization](#Localization)
+  * [Chloe 280SE project sponsors](#Chloe-280SE-project-sponsors)
 * [Shoulders of giants](#Shoulders-of-giants)
 * [Technical documentation](#Technical-documentation)
   * [FPGA hardware](#FPGA-hardware)
@@ -12,13 +16,13 @@
 ## Contributors
 SE Basic IV would not exist without those contributing code, reporting bugs, sending in patches and documenting Microsoft BASIC's behavior.
 
-Development is led by:
+### Development led by
 * __Source Solutions, Inc.__
 
-Bug fixes and guidance by:
+### Bug fixes and guidance
 * __Daniel Nagy__
 
-Localization
+### Localization
 * Dutch: __Mike van der Lee__
 * Finnish: __Johanna Behm__
 * French: __François Lionet__
@@ -32,7 +36,7 @@ Localization
 * Turkish: __Arda Erdikmen__
 * Ukranian: __Nazar Grymnak__
 
-Chloe 280SE project sponsors:
+### Chloe 280SE project sponsors
 * __Andrew Stephen__
 * __APBDeveloper__
 * __Bruno Silva__
