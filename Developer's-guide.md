@@ -4,8 +4,8 @@
     * [Windows](#Windows)
     * [iOS](#iOS)
   * [Components](#Components)
-  * [Binary structure](#Binary structure)
-  * [Boot sequence](#Boot sequence)
+  * [Binary structure](#Binary-structure)
+  * [Boot sequence](#Boot-sequence)
 
 ***
 
