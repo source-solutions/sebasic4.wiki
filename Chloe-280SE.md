@@ -31,5 +31,5 @@ The Chloe 280SE is a personal color computer implemented as an FPGA core for a b
   * Mono audio in (3.5mm)
   * Keyboard (PS/2)
   * Mouse (PS/2)
-  * Joystick x 2 (Atari D-type, configurable)
-  * MMC (WiFi SDHC card with file upload included)
+  * Joystick x 1 (Atari D-type, configurable)
+  * MMC (SDHC card)
