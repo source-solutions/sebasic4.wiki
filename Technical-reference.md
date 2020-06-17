@@ -9,8 +9,8 @@
   * [Framebuffer](#Framebuffer)
 * [System variables](#System-variables)
   * [Flags](#Flags)
-* [Releases](#)
-  * [Beta releases](#)
+* [Releases](#Releases)
+  * [Beta releases](#Beta-releases)
 
 ## Keyword tokens
 
