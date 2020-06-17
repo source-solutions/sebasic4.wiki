@@ -10,6 +10,7 @@
 * [Functions](#Functions)
   * [ABS](#ABS), [ACOS](#ACOS), [ASC](#ASC), [ASIN](#ASIN), [ATAN](#ATAN), [CHR$](#CHR), [COS](#COS), [EXP](#EXP), [FN](#FN), [HEX$](#HEX), [INKEY$](#INKEY), [INP](#INP), [LEN](#LEN), [LOG](#LOG), [PEEK](#PEEK), [RND](#RND), [SGN](#SGN), [SIN](#SIN), [SQR](#SQR), [STR$](#STR$), [TAN](#TAN), [USR](#USR), [VAL](#VAL), [VAL$](#VAL)
 * [Statements](#Statements)
+  * [BLOAD](#BLOAD), [BSAVE](#BSAVE), [CALL](#CALL), [CLEAR](#CLEAR), [CLOSE](#CLOSE), [CLS](#CLS), [COLOR](#COLOR), [CONT](#CONT), [COPY](#COPY), [DATA](#DATA), [DEF FN](#DEF-FN), [DELETE](#DELETE), [DIM](#DIM), [EDIT](#EDIT), [END](#END), [ERROR](#ERROR), [FILES](#FILES), [FOR](#FOR), [GOSUB](#GOSUB), [GOTO](#GOTO), [IF](#IF), [INPUT](#INPUT), [KILL](#KILL), [LET](#LET), [LINE](#LINE), [LIST](#LIST), [LOAD](#LOAD), [LOCATE](#LOCATE), [MKDIR](#MKDIR), [NAME](#NAME), [NEW](#NEW), [NEXT](#NEXT), [ON ERROR](#ON-ERROR), [OPEN](#OPEN), [OUT](#OUT), [PALETTE](#PALETTE), [POKE](#POKE), PRINT](#PRINT), [RANDOMIZE](#RANDOMIZE), [READ](#READ), [REM](#REM), [RENUM](#RENUM), [RMDIR](#RMDIR), [RUN](#RUN), [SAVE](#SAVE), [SCREEN](#SCREEN), [SOUND](#SOUND), [STOP](#STOP), [TRON](#TRON), [WAIT](#WAIT) 
 * [Errors and messages](#Errors-and-messages)
   * [Errors](#Errors)
   * [Other messages](#Other-messages)
