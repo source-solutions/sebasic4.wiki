@@ -261,7 +261,7 @@ These individual bits of certain system variables are flags as follows:
 `FLAGS2`  
 `0`: Set if main screen to be cleared.  
 `1`: Set if software defined screen in use.  
-`2`: Set if a ':' is within quotes.  
+`2`: Set if a `:` is within quotes.  
 `3`: Set if caps lock on.  
 `4`: Set if K channel in use.  
 `7`: Set if trace enabled.
