@@ -245,7 +245,7 @@ RAMPTOP     23730   (2) Address of last byte of BASIC system area.
 P-RAMT      23732   (2) Address of last byte of physical RAM.
 ```
 ### Flags
-These individual bits of certain system variables are flags as follows:
+The individual bits of certain system variables are flags as follows:
 
 `FLAGS`  
 `0`: Set to suppress a leading space.  
