@@ -1,3 +1,20 @@
+* [Metasyntax](#Metasyntax)
+* [Definitions](#Definitions)
+* [Literals](#Literals)
+  * [String literals](#String-literals)
+  * [Numeric literals](#Numeric-literals)
+* [Variables](#Variables)
+  * [Types](#Types)
+  * [Arrays](#Arrays)
+* [Operators](#Operators)
+* [Functions](#Functions)
+* [Statements](#Statements)
+* [Errors and messages](#Errors-and-messages)
+  * [Errors](#Errors)
+  * [Other messages](#)
+
+***
+
 This documentation describes the SE Basic IV language. Differences with Microsoft BASIC do arise, and where this is the case they are documented.
 
 Note that Microsoft's official documentation is rather hit-and-miss; it leaves several features undocumented and incorrectly describes others. To avoid making the same errors, the present documentation was written from scratch with reference to the actual behavior. The errors in this document are therefore all our own. Contact us if you encounter them.
