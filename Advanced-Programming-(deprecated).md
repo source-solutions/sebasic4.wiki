@@ -1,4 +1,4 @@
-Programs written in SE BASIC IV will run on the original unmodified ROM providing you restrict yourself to the original commands, although you can safely use line numbers beyond 9999. However, you may want to determine if SE BASIC is present, either to branch or to inform the user that their ROM is not supported. The following program determines if SE BASIC is present:
+The following program determines if SE BASIC is present:
 
 <pre>10 LET r$ = CHR$ (PEEK 43) + CHR$ (PEEK 44)
 20 IF r$ = “SE” THEN PRINT “SE BASIC detected”</pre>
