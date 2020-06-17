@@ -1,8 +1,8 @@
-1. [Installation](Installation)
-2. [User environment](User-environment)
-3. [BASIC survival kit](BASIC-survival-kit)
-4. [Program location](Program-location)
-5. [External resources](External-resources)
+1. [Installation](#Installation)
+2. [User environment](#User-environment)
+3. [BASIC survival kit](#BASIC-survival-kit)
+4. [Program location](#Program-location)
+5. [External resources](#External-resources)
 
 ***
 
