@@ -244,3 +244,35 @@ DOSVAR      23728   (2) Used by the operating system.
 RAMPTOP     23730   (2) Address of last byte of BASIC system area.  
 P-RAMT      23732   (2) Address of last byte of physical RAM.
 ```
+### Flags
+These individual bits of certain system variables are flags as follows:
+
+`FLAGS`  
+`0`: Set to suppress a leading space.  
+`6`: Set if scanning result is numeric.  
+`7`: Reset if checking syntax.
+
+`VDU-FLAG`  
+`0`: Set if lower screen in use.  
+`3`: Set if editing a line.  
+`4`: Set if an automatic listing.  
+`5`: Set if lower screen to be cleared.
+
+`FLAGS2`  
+`0`: Set if main screen to be cleared.  
+`1`: Set if software defined screen in use.  
+`2`: Set if a ':' is within quotes.  
+`3`: Set if caps lock on.  
+`4`: Set if K channel in use.  
+`7`: Set if trace enabled.
+
+`FLAGX`  
+`0`:- Set if handling a simple string.  
+`1`: Set if handling a new variable.  
+`5`: Set if in input mode.  
+`7`: Set if handling INPUT LINE.
+
+`ONERR-H`  
+`0-7`: Set to STOP.  
+`1-6`: Set to CONTINUE.  
+`6-7`: Reset to GOTO.
