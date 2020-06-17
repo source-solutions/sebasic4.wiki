@@ -172,7 +172,7 @@ $C000 +---------------+ 49152
 ```
 In 40 column mode the bitmap is stored in the `even columns` area and the attribute map is stored in the `odd columns` area.
 
-# System variables
+## System variables
 ```
 K-HEAD      23550   Points to head of keyboard buffer.
 K-TAIL      23551   Points to tail of keyboard buffer.
