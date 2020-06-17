@@ -1,4 +1,4 @@
-* [SE Basic IV interpreter](#SE Basic-IV-interpreter)
+* [SE Basic IV interpreter](#SE-Basic-IV-interpreter)
 * [SE Basic IV documentation](#SE-Basic-IV-documentation)
 
 ***
