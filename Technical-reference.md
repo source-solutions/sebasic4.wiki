@@ -1,6 +1,16 @@
+* [Keyword tokens](#Keyword-tokens)
+* [Microsoft Binary Format](#Microsoft-Binary-Format)
+* [Character codes](#Character-codes)
+  * [ASCII](#ASCII)
+  * [Codepage 437](#Codepage-437)
+* [Keycodes](#Keycodes)
+  * [Scancodes](#Scancodes)
+* [Memory model](#Memory-model)
+  * [Framebuffer](#Framebuffer)
+
 ## Keyword tokens
 
-## Microsoft Binary Format (extended)
+## Microsoft Binary Format
 
 MBF extended precision numbers consist of an 8-bit base-2 exponent with a bias of 128, so that exponents −127…−1 are represented by x = 1…127 ($01…$7F), exponents 0…127 are represented by x = 128…255 ($80…$FF), with a special case for x = 0 ($00) representing the whole number being zero, a sign bit (positive mantissa: s = 0; negative mantissa: s = 1) and a  31-bit mantissa of the significand. There is always a 1-bit implied to the left of the explicit mantissa, and the radix point is located before this assumed bit. Unlike IEEE floating point, MBF doesn't support denormal numbers, infinities or NaNs.
 
@@ -24,8 +34,6 @@ xxxxxxxx | s | mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm
 * __log2(e)__: $81, $38, $AA, $3B, $29
 * __pi/2"__: $81, $49, $0F, $DA, $A2
 * __2*pi__: $83, $49, $0F, $DA, $A2
-
-## Font file format
 
 ## Character codes
 Depending on context, SE Basic IV will treat a code point in the control characters range as a control character or as a glyph defined by the active code page which by default is code page 437. Depending on context, code points of $80 or higher are interpreted as a token or a code page glyph.
