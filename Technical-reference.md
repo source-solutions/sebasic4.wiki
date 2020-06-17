@@ -307,3 +307,17 @@ Aside from Windows, which has gone back to using numbers, most operating systems
 * `6.3` [Xin](https://buffy.fandom.com/wiki/Xin_Rong)
 * `6.4` [Yuki](https://buffy.fandom.com/wiki/Yuki_Makimura)
 * `6.5` [Zoe](https://buffy.fandom.com/wiki/Zo%C3%AB_Kuryakin)
+
+### Beta releases
+
+SE Basic IV has a release cycle of nine betas a year. They have an incept date and a codename based on replicants from Blade Runner. Codenames are reused with updated incept dates. The release schedule is:
+  
+* 201402 [Pris](https://bladerunner.fandom.com/wiki/Pris)
+* 201402 [Leon](https://bladerunner.fandom.com/wiki/Leon_Kowalski)
+* 201402 [Rachael](https://bladerunner.fandom.com/wiki/Rachael)
+* 200612 [Zhora](https://bladerunner.fandom.com/wiki/Zhora)
+* 200715 [Morton](https://bladerunner.fandom.com/wiki/Sapper_Morton)
+* 200930 [Iggy](https://bladerunner.fandom.com/wiki/Iggy_Cygnus)
+* 201120 [Rick](https://bladerunner.fandom.com/wiki/Rick_Deckard)
+* 201221 [Freysa](https://bladerunner.fandom.com/wiki/Freysa_Sadeghpour)
+* 210107 [Roy](https://bladerunner.fandom.com/wiki/Roy_Batty)
