@@ -1,3 +1,17 @@
+* [The working environment](The-working-environment)
+  * [Special keys](Special-keys)
+  * [Keyboard shortcuts](Keyboard-shortcuts)
+  * [Keyword abbreviations](Keyword-abbreviations)
+* [Programs and files](Programs-and-files)
+* [Connecting to peripherals](Connecting-to-peripherals)
+* [Changing the interface](Changing-the-interface)
+  * [Codepages](Codepages)
+    * [Bidirectional text](Bidirectional-text)
+    * [Combining characters](Combining-characters)
+  * [Fonts](Fonts)
+
+***
+
 ## The working environment
 
 The first thing you'll see when starting SE Basic IV is the working environment. Like Microsoft BASIC, but unlike practically all modern compilers and interpreters, SE Basic IV's working environment serves both as a development environment and as a canvas on which to execute BASIC commands directly. With a few exceptions, practically all commands that can be run in the working environment can be used in a program, and vice versa.
