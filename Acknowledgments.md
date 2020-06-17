@@ -1,3 +1,14 @@
+* [Contributors](#Contributors)
+* [Shoulders of giants](#Shoulders-of-giants)
+* [Technical documentation](#Technical-documentation)
+  * [FPGA hardware](#FPGA-hardware)
+  * [ROM documentation](#ROM-documentation)
+  * [Video hardware](#Video-hardware)
+* [Development tools](#Development-tools)
+* [Emulators](#Emulators)
+
+***
+
 ## Contributors
 SE Basic IV would not exist without those contributing code, reporting bugs, sending in patches and documenting Microsoft BASIC's behavior.
 
@@ -60,10 +71,10 @@ Building SE Basic IV would have been impossible without the immense amounts of t
 ## Development tools
 * [Git](https://git-scm.com/)
 * [Perl](https://www.perl.org/)
-* [RASM](https://www.cpcwiki.eu/forum/programming/rasm-z80-assembler-in-beta/)
+* __Édouard Bergé__'s [RASM](https://www.cpcwiki.eu/forum/programming/rasm-z80-assembler-in-beta/)
 * [Visual Studio Code](https://code.visualstudio.com/)
-* [ZCL](https://desdes.com/products/oldfiles/index.htm)
+* __Simon Brattel__'s [ZCL](https://desdes.com/products/oldfiles/index.htm)
 
 ## Emulators
-* [RVM](https://www.retrovirtualmachine.org/en/)
-* [ZEsarUX](https://github.com/chernandezba/zesarux)
+* __Juan Carlos González Amestoy__'s [RVM](https://www.retrovirtualmachine.org/en/)
+* __César Hernández Bañó__'s [ZEsarUX](https://github.com/chernandezba/zesarux)
