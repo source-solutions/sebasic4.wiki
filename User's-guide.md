@@ -26,7 +26,7 @@ Key | Description
 `Page Up` | Move backward through the automatic listing.
 `Page Down` | Move forward through the automatic listing.
 `Control` | Sets bit `7` and clears bits `6` and `5` on the next character entered. Enables entering characters `128` to `159`.
-`Alternate` | Sets bit `7 on next character entered. Enables entering characters `160` to `255`. 
+`Alternate` | Sets bit `7` on next character entered. Enables entering characters `160` to `255`. 
 `Help` | Reserved
 `Ins` | Reserved
 `Compose` | Reserved
