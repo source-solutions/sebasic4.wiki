@@ -7,6 +7,10 @@
   * [Scancodes](#Scancodes)
 * [Memory model](#Memory-model)
   * [Framebuffer](#Framebuffer)
+* [System variables](#System-variables)
+  * [Flags](#Flags)
+* [Releases](#)
+  * [Beta releases](#)
 
 ## Keyword tokens
 
@@ -285,7 +289,7 @@ The individual bits of certain system variables are flags as follows:
 `1-6`: Set to CONTINUE.  
 `6-7`: Reset to GOTO.
 
-## Codenames
+## Releases
 
 Aside from Windows, which has gone back to using numbers, most operating systems now have some kind of naming convention. For example, Debian is named after characters from _Toy Story_ while Ubuntu is named after animals in alphabetical order. Because of the usenet:comp.sys.sinclair obsession with _Buffy the Vampire Slayer_, it seemed appropriate to name future releases of SE Basic after female characters from the Buffyverse. It seems unlikely that SE Basic will ever get as far as a 6.5 release, but just in case here is the canonical list of version names:
 
