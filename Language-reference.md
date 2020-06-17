@@ -783,7 +783,7 @@ Returns the absolute value of `x` if `x` is a number and the value of `x` if `x`
 
 1. `NEXT without FOR`
 
-   A NEXT statement has been encountered for which no matching FOR can be found.
+   A `NEXT` statement has been encountered for which no matching `FOR` can be found.
 
 2. `Syntax error`
 
@@ -791,11 +791,11 @@ Returns the absolute value of `x` if `x` is a number and the value of `x` if `x`
 
 3. `RETURN without GOSUB`
 
-   A RETURN statement has been encountered for which no GOSUB call has been made.
+   A `RETURN` statement has been encountered for which no `GOSUB` call has been made.
 
 4. `Out of DATA`
 
-   A READ statement is attempting to read more data entries than can be found from the current DATA location onward.
+   A READ statement is attempting to read more data entries than can be found from the current `DATA` location onward.
 
 5. `Illegal function call`
 
@@ -823,7 +823,7 @@ Returns the absolute value of `x` if `x` is a number and the value of `x` if `x`
 
 11. `Address out of range`
 
-    The value specified in a CLEAR statement is either too big or too small.
+    The value specified in a `CLEAR` statement is either too big or too small.
 
 12. `Statement missing`
 
@@ -871,7 +871,7 @@ Returns the absolute value of `x` if `x` is a number and the value of `x` if `x`
 
 23. `Path not found`
 
-    An OPEN, MKDIR, RMDIR, or CHDIR statement is executed referring to a (parent) path that does not exist on the disk device.
+    An `OPEN`, `MKDIR`, `RMDIR`, or `CHDIR` statement is executed referring to a (parent) path that does not exist on the disk device.
 
 ### Other messages
 
