@@ -37,7 +37,7 @@ The Language Guide covers the language topic by topic, thematically grouping lan
 
 Statement | Description
 --- | ---
-AUTO | Enter automatic line numbering mode
+[AUTO](Language-reference#auto) | Enter automatic line numbering mode
 CHAIN | Load a new program and run it, preserving common variables
 DELETE | Delete lines from the program
 EDIT | Print a program line to the screen for editing
