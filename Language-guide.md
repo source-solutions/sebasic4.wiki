@@ -37,30 +37,76 @@ The Language Guide covers the language topic by topic, thematically grouping lan
 
 Statement | Description
 --- | ---
-[DELETE](Language-reference#DELETE) | Delete lines from the program
-[EDIT](Language-reference#EDIT) | Print a program line to the screen for editing
-[LIST](Language-reference#LIST) | Print program lines to the screen
-[LOAD](Language-reference#LOAD) | Read a new program from file
-[NEW](Language-reference#NEW) | Clear the current program from memory
-[RENUM](Language-reference#RENUM) | Replace the program's line numbers
-[RUN](Language-reference#RUN) | Start the current program
-[SAVE](Language-reference#SAVE) | Store the current program to file
-[TRON](Language-reference#TRON) | Enable line number tracing
-[TROFF](Language-reference#TROFF) | Disable line number tracing
+AUTO | Enter automatic line numbering mode.
+CHAIN | Load a new program and run it, preserving common variables.
+[DELETE](Language-reference#DELETE) | Delete lines from the program.
+[EDIT](Language-reference#EDIT) | Print a program line to the screen for editing.
+[LIST](Language-reference#LIST) | Print program lines to the screen.
+[LIST #](Language-reference#LIST-1) | Print program lines to another device.
+[LOAD](Language-reference#LOAD) | Read a new program from file.
+MERGE | Overlay a program file onto the current program
+[NEW](Language-reference#NEW) | Clear the current program from memory.
+OLD | Restore the previously cleared program to memory.
+[RENUM](Language-reference#RENUM) | Replace the program's line numbers.
+[RUN](Language-reference#RUN) | Start the current program.
+[SAVE](Language-reference#SAVE) | Store the current program to file.
+[TRON](Language-reference#TRON) | Enable line number tracing.
+[TROFF](Language-reference#TROFF) | Disable line number tracing.
 
 ## Control flow
+
+A program is normally executed starting with its lowest line number (or the line number called by `RUN`). Statements on a line are executed from left to right. When all statements on a line are finished, execution moves to the next lowest line number, and so on until no line numbers are left. Control flow statements can be used to modify this normal flow of executon.
+
+The `END` and `STOP` statements serve in a program to stop its execution and return to direct mode. When `STOP` is used, a `Break` message is printed. From direct mode, `CONT` can be executed to resume the program where it was stopped. While `END` seems intended to terminate the program, it does not preclude the user from resuming it with `CONT`.
+
+Unconditional jumps can be made with `GOTO`. The program flow will continue at the line number indicated in the `GOTO` statement. Due to the SE Basic IV language's lack of sophisticated looping, branching and breaking constructs, unconditional jumps are essential and used frequently.
+
+The `GOSUB` statement jumps to a subroutine. Similar to `GOTO`, this is an unconditional jump; however, the location of the call is stored and the program will continue its flow there after the subroutine terminates with a `RETURN` statement. Subroutines are somewhat like procedures in that they allow chunks of code that perform a given task to be separated from the main body of the program, but they do not have separate scope since all variables in SE Basic IV are global. They do not have return values. It is even possible to jump out of a subroutine to anywhere in the program by supplying the RETURN statement with a line number.
+
+The `ON` statement provides an alternative branching construct. An integer value is used to selects one of a list of line numbers, and execution is continued from there. It can be used with a `GOTO` jump as wellas with a `GOSUB` subroutine call.
+
+`ON`, `GOTO` and `GOSUB` can also be used from direct mode to start a program or subroutine without resetting variables.
+
+The `IF–THEN–ELSE` construct tests for a condition and execute different code branches based on its truth value. This is not a block construct; all code in the `THEN` and `ELSE` branches must fit on one line. For this reason, branching is often used in combination with `GOTO` jumps. For example:
+
+```
+10 INPUT "How old are you"; AGE
+20 IF AGE > 30 THEN 100
+30 IF AGE < 30 THEN 200 ELSE PRINT "You are 30 years old."
+40 END
+100 PRINT "You are over 30."
+110 END
+200 PRINT "You are not yet 30."
+210 END
+```
+The `WHILE–WEND` looping construct repeats the block of code between `WHILE` and `WEND` as long as a given condition remains true.
+
+The `FOR–NEXT` construct repeats a block of code while a counter remains in a given range. The counter is set to a starting value at the first pass of the FOR statement and incremented by the `STEP` value at each pass of `NEXT`. For example:
+
+```
+10 FOR I=1 TO 10
+20 PRINT STRING$(I, "*"); USING " [##]"; I
+30 NEXT I
+```
+Looping constructs may be nested.
+
+Control flow is also affected by [event](#Event-handling) and [error](#Error-handling) trapping.
 
 Statement | Description
 --- | ---
 [CONT](Language-reference#CONT) | Continue interrupted program
+ELSE | Ignore the remainder of the line (standalone `ELSE`)
 [END](Language-reference#END) | Stop execution of the program
 [FOR](Language-reference#FOR) | Start a for-loop
 [GOSUB](Language-reference#GOSUB) | Call a subroutine
 [GOTO](Language-reference#GOTO) | Jump to another location in the program
 [IF](Language-reference#IF) | Branch on a condition
 [NEXT](Language-reference#NEXT) | Iterate a for-loop
+ON | Calculated jump or subroutine call
 [RETURN](Language-reference#RETURN) | Return from subroutine
 [STOP](Language-reference#STOP) | Interrupt program execution
+WEND | Iterate a while-loop
+WHILE |Enter a while-loop
 
 ## Arrays and variables
 
