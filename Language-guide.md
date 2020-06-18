@@ -37,146 +37,132 @@ The Language Guide covers the language topic by topic, thematically grouping lan
 
 Statement | Description
 --- | ---
-[AUTO](Language-reference#auto) | Enter automatic line numbering mode
-CHAIN | Load a new program and run it, preserving common variables
-DELETE | Delete lines from the program
-EDIT | Print a program line to the screen for editing
-LIST | Print program lines to the screen
-LOAD | Read a new program from file
-MERGE | Overlay a program file onto the current program
-NEW | Clear the current program from memory
-RENUM | Replace the program's line numbers
-RUN | Start the current program
-SAVE | Store the current program to file
-TRON | Enable line number tracing
-TROFF | Disable line number tracing
+[DELETE](Language-reference#DELETE) | Delete lines from the program
+[EDIT](Language-reference#EDIT) | Print a program line to the screen for editing
+[LIST](Language-reference#LIST) | Print program lines to the screen
+[LOAD](Language-reference#LOAD) | Read a new program from file
+[NEW](Language-reference#NEW) | Clear the current program from memory
+[RENUM](Language-reference#RENUM) | Replace the program's line numbers
+[RUN](Language-reference#RUN) | Start the current program
+[SAVE](Language-reference#SAVE) | Store the current program to file
+[TRON](Language-reference#TRON) | Enable line number tracing
+[TROFF](Language-reference#TROFF) | Disable line number tracing
 
 ## Control flow
 
 Statement | Description
 --- | ---
-CONT | Continue interrupted program
-ELSE | Ignore the remainder of the line (standalone ELSE)
-END | Stop execution of the program
-FOR | Start a for-loop
-GOSUB | Call a subroutine
-GOTO | Jump to another location in the program
-IF | Branch on a condition
-NEXT | Iterate a for-loop
-ON | Calculated jump or subroutine call
-RETURN | Return from subroutine
-STOP | Interrupt program execution
-WEND | Iterate a while-loop
-WHILE | Enter a while-loop
+[CONT](Language-reference#CONT) | Continue interrupted program
+[END](Language-reference#END) | Stop execution of the program
+[FOR](Language-reference#FOR) | Start a for-loop
+[GOSUB](Language-reference#GOSUB) | Call a subroutine
+[GOTO](Language-reference#GOTO) | Jump to another location in the program
+[IF](Language-reference#IF) | Branch on a condition
+[NEXT](Language-reference#NEXT) | Iterate a for-loop
+[RETURN](Language-reference#RETURN) | Return from subroutine
+[STOP](Language-reference#STOP) | Interrupt program execution
 
 ## Arrays and variables
 
 Statement | Description
 --- | ---
-DIM | Allocate an array
-ERASE| Deallocate an array
-SWAP | Swap two variables
+[DIM](Language-reference#DIM) | Allocate an array
 
 ## Type conversion
 
 Function| Description
 --- | ---
-ASC | Character to ordinal value
-CHR$ | Ordinal value to character
-HEX$ | Integer to hexadecimal string representation
-OCT$ | Integer to octal string representation
-STR$ | Numeric value to decimal string representation
-VAL | String representation to numeric value
+[ASC](Language-reference#ASC) | Character to ordinal value
+[CHR$](Language-reference#CHR) | Ordinal value to character
+[HEX$](Language-reference#HEX) | Integer to hexadecimal string representation
+[VAL](Language-reference#VAL) | String representation to numeric value
+[VAL$]](Language-reference#VAL-1) | String representation to string value.
 
 ## String operations
 
 Function | Description
 --- | ---
-LEN | String length
+[LEN](Language-reference#LEN) | String length
 
 ## Text and the screen
 
 Statement | Description
 --- | ---
-CLS | Clear the screen
-COLOR | Set colour and palette values
-LOCATE | Set the position and shape of the text screen cursor
-PALETTE | Assign a colour to an attribute
-PALETTE USING | Assign an array of colours to attributes
-PRINT | Print expressions to the screen
+[CLS](Language-reference#CLS) | Clear the screen
+[COLOR](Language-reference#COLOR) | Set colour and palette values
+[LOCATE](Language-reference#LOCATE) | Set the position and shape of the text screen cursor
+[PALETTE](Language-reference#PALETTE) | Assign a colour to an attribute
+[PRINT](Language-reference#PRINT) | Print expressions to the screen
 
 Function | Description
 --- | ---
-SCREEN | Character or attribute at given location
+[SCREEN](Language-reference#SCREEN) | Character or attribute at given location
 
 ## The printer
 
 Statement | Description
 --- | ---
-PRINT # | Print expressions to the printer
+[PRINT](Language-reference#PRINT) | Print expressions to the printer
 
 ## Keyboard input
 
 Statement | Description
 --- | ---
-INPUT | Retrieve user input on the console
-LINE INPUT | Retrieve a line of user input on the console
+[INPUT](Language-reference#INPU) | Retrieve user input on the console
 
 Function | Description
 --- | ---
-INKEY$ | Nonblocking read from keyboard
-INPUT$ | Blocking read from keyboard
+[INKEY$](Language-reference#INKEY) | Nonblocking read from keyboard
+[INPUT$](Language-reference#INPUT) | Blocking read from keyboard
 
 ## Function-key macros
 
 Statement | Description
 --- | ---
-KEY | Define a function-key macro
+[KEY](Language-reference#KEY) | Define a function-key macro
 
 ## Calculations and maths
 ### Mathematical functions
 
 Function | Description
 --- | ---
-ABS | Absolute value
-ATAN | Arctangent
-ACOS | Arccosine
-ASIN | Arcsine
-COS | Cosine
-EXP | Exponential
-FIX | Truncation
-INT | Floor
-LOG | Natural logarithm
-SIN | Sine
-SGN | Sign
-SQR | Square root
-TAN | Tangent
+[ABS](Language-reference#ABS) | Absolute value
+[ATAN](Language-reference#ATAN) | Arctangent
+[ACOS](Language-reference#ACOS) | Arccosine
+[ASIN](Language-reference#ASIN) | Arcsine
+[COS](Language-reference#COS) | Cosine
+[EXP](Language-reference#EXP) | Exponential
+[INT](Language-reference#INT) | Floor
+[LOG](Language-reference#LOG) | Natural logarithm
+[SIN](Language-reference#SIN) | Sine
+[SGN](Language-reference#SGN) | Sign
+[SQR](Language-reference#SQR) | Square root
+[TAN](Language-reference#TAN) | Tangent
 
 ### Random numbers
 
 Statement | Description
 --- | ---
-RANDOMIZE | Seed the random number generator
+[RANDOMIZE](Language-reference#RANDOMIZE) | Seed the random number generator
 
 Function | Description
 --- | ---
-RND | Pseudorandom number
+[RND](Language-reference#RND) | Pseudorandom number
 
 ## Devices and files
 ### File operations
 
 Statement | Description
 --- | ---
-CLOSE | Close a file
-INPUT | Read a variable from a file
-OPEN | Open a data file
+[CLOSE](Language-reference#CLOSE) | Close a file
+[INPUT](Language-reference#INPU) | Read a variable from a file
+[OPEN](Language-reference#OPEN) | Open a data file
 
 Function | Description
 --- | ---
 EOF | End of file
 LOC | Location in file
 LOF | Length of file
-INPUT$ | Read a string from a file
 
 ### Devices
 SE Basic IV handles devices differently than Microsoft BASIC. A device is connected to a specific channel and one or more I/O streams can be connected to that channel. For example, the display is connected to channel `S` and by default stream `#2` is connected to that channel `S`.
