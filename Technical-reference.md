@@ -10,6 +10,7 @@
 * [System variables](#System-variables)
   * [Flags](#Flags)
 * [Programmable sound generator](#Programmable-sound-generator)
+* [Chloe 280SE specification](#Chloe-280SE-specification)
 * [Releases](#Releases)
   * [Beta releases](#Beta-releases)
 
