@@ -28,6 +28,8 @@ This approach has a number of advantages over the single executable file method.
 
 # Building SE Basic IV from source
 
+SE Basic IV is developed using [Git](https://git-scm.com/) source control and the [VScode]() text editor on [Debian](https://www.debian.org/), [macOS](https://www.apple.com/macos/) and [Windows](https://www.microsoft.com/windows/) and hosted on [GitHub](https://github.com/). Documentation depends on [Markdown](https://pypi.python.org/pypi/Markdown).
+
 ## Build prerequisites
 
 The preferred IDE is _Visual Studio Code_ (https://code.visualstudio.com/) with Maziac's _Z80 Debugger_ extension (install from the app).
