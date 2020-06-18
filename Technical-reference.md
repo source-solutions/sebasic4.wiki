@@ -13,6 +13,7 @@
   * [Beta releases](#Beta-releases)
 
 ## Keyword tokens
+The final code points of the tokens have not yet been determined.
 
 ## Microsoft Binary Format
 
