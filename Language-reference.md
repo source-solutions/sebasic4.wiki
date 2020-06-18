@@ -141,21 +141,39 @@ Returns the absolute value of `x` if `x` is a number and the value of `x` if `x`
 
 ### `ASIN`
 ***
+_`y`_`=`**`ASIN`**`(`_`angle`_`)`
+
+Returns the inverse sine of _`angle`_.
+
+#### Parameters
+* _`angle`_ is a numeric expression giving the angle in radians.
+#### Notes
+* This function is not present in Microsoft BASIC.
+#### Errors
+* _`angle`_ has a string value: `Type mismatch`.
+
+
+
+
 #### Parameters
 * 
 #### Notes
-* This function is not present in Microsoft BASIC.
 #### Errors
 * 
 
 ### `ATAN`
 ***
+_`y`_`=`**`ATAN`**`(x)`
+
+Returns the inverse tangent of`x`.
+
 #### Parameters
-* 
+* `x` is a numeric expression that gives the angle in radians.
 #### Notes
 * This function is called `ATN` in Microsoft BASIC.
 #### Errors
-* 
+* _`x`_ has a string value: `Type mismatch`.
+
 ### `CHR$`
 ***
 #### Parameters
