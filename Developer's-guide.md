@@ -92,7 +92,7 @@ From a cold start:
 
 # X80 pseudo op-codes
 
-`X80` is an unofficial name for the virtual floating-point unit originally implemented in T/S1000 BASIC and subsequently used in SE Basic IV.
+X80 is an unofficial name for the virtual floating-point unit originally implemented in T/S1000 BASIC and subsequently used in SE Basic IV.
 
 Because the original names of the calculator op-codes are unknown, the X80 specification defines its own, based loosely on those used by the Intel 8087 and the Motorola 68881. All X80 instructions start with an `F`. You can add the instructions to assemblers that support macros, for example:
 
