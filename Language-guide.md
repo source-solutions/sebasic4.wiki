@@ -355,7 +355,7 @@ Normally, any error will interrupt program execution and print a message on the 
 Statement | Description
 --- | ---
 [ERROR](Language-reference#ERROR) | Raise an error.
-[ON ERROR]Language-reference#ON-ERROR) | Define an error handler.
+[ON ERROR](Language-reference#ON-ERROR) | Define an error handler.
 RESUME | End error handler and return to normal execution.
 
 Function | Description
