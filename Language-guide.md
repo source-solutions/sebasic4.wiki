@@ -128,7 +128,7 @@ Function| Description
 OCT$ | Integer to octal string representation.
 STR$ | Numeric value to decimal string representation.
 [VAL](Language-reference#VAL) | String representation to numeric value.
-[VAL$]](Language-reference#VAL-1) | String representation to string value.
+[VAL$](Language-reference#VAL-1) | String representation to string value.
 
 ## String operations
 
