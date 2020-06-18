@@ -517,7 +517,7 @@ Returns the absolute value of `x` if `x` is a number and the value of `x` if `x`
 #### Errors
 * 
 
-### `INPUT` (console)
+### `INPUT`
 ***
 #### Parameters
 * 
