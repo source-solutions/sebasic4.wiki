@@ -8,6 +8,9 @@
   * [Boot sequence](#Boot-sequence)
 * [X80 pseudo op-codes](#X80-pseudo-op-codes)
   * [Instruction set](#Instruction-set)
+* [Chloe 280SE specification](#Chloe-280SE-specification)
+* [Releases](#Releases)
+  * [Beta releases](#Beta-releases)
 
 ***
 
@@ -307,7 +310,7 @@ SE Basic IV has a release cycle of nine betas a year. They have an incept date a
 * 210107 [Roy](https://bladerunner.fandom.com/wiki/Roy_Batty)
 
 ### Earlier releases
-SE Basic IV was forked from the [OpenSE BASIC](https://sourceforge.net/projects/sebasic/) project. Version 4.0 (Anya) introduced 80 column mode. Version 4.1 (Buffy) was an unsusccessful attempt to refactor the code. Version 4.2 (Cordelia) was rebuilt from the ground up for the [Chloe 280SE](https://github.com/cheveron/sebasic4/wiki/Chloe-280SE) hardware. Earlier versions used the Sinclair BASIC dialect, but this has been deprecated in favor of the Microsoft BASIC dialect.
+SE Basic IV was forked from the [OpenSE BASIC](https://sourceforge.net/projects/sebasic/) project. Version 4.0 (Anya) introduced 80 column mode. Version 4.1 (Buffy) was an unsusccessful attempt to refactor the code. Version 4.2 (Cordelia) was rebuilt from the ground up for the [Chloe 280SE](#Chloe-280SE-specification) hardware. Earlier versions used the Sinclair BASIC dialect, but this has been deprecated in favor of the Microsoft BASIC dialect.
 
 Here is the changelog for OpenSE BASIC the curious:
 
