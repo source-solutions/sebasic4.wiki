@@ -6,6 +6,8 @@
   * [Components](#Components)
   * [Binary structure](#Binary-structure)
   * [Boot sequence](#Boot-sequence)
+* [X80 pseudo op-codes](#X80-pseudo-op-codes)
+  * [Instruction set](#Instruction-set)
 
 ***
 
