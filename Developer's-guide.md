@@ -9,8 +9,10 @@
 * [X80 pseudo op-codes](#X80-pseudo-op-codes)
   * [Instruction set](#Instruction-set)
 * [Chloe 280SE specification](#Chloe-280SE-specification)
+  * [Comparison chart](#Comparison-chart))
 * [Releases](#Releases)
   * [Beta releases](#Beta-releases)
+  * [Earlier releases](#Earlier-releases)
 
 ***
 
