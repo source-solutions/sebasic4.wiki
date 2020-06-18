@@ -255,7 +255,7 @@ PEEK | Byte at memory address
 
 ## Features not yet implemented
 
-Some documented features are not yet implemented. They may be added in a future release.
+Features that are planned but not yet implemented are missing links to the language reference.
 
 ## Unsupported features
 
