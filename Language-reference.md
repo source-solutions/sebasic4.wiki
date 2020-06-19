@@ -450,464 +450,876 @@ The string value assigned to `a$` should be an expression using `x$`. For exampl
 This function is not present in Microsoft BASIC. It is seldom used and may be removed in a future release.
 
 ## Statements
-### `BLOAD`
+### BLOAD
 ***
-#### Parameters
-* 
-#### Notes
-* 
-#### Errors
-* 
+<code><b>BLOAD</b> <var>file_spec</var> [<b>,</b> <var>offset</var>]</code>
 
-### `BSAVE`
-***
-#### Parameters
-* 
-#### Notes
-* 
-#### Errors
-* 
+Loads a memory image file into memory.
 
-### `CALL`
-***
 #### Parameters
-* 
-#### Notes
-* 
-#### Errors
-* 
+* The string expression <code><var>file_spec</var></code> is a valid [file specification](#file-specification) indicating the file to read the memory image from.
+* <code><var>offset</var></code> is a numeric expression in the range `[-32768 to 65535]`. It indicates an offset in the current  [DEF SEG](#DEF-SEG) segment where the file is to be stored. If not specified, the offset stored in the  [BSAVE](#BSAVE) file will be used. If negative, its two's complement will be used.
 
-### `CLEAR`
-***
-#### Parameters
-* 
-#### Notes
-* 
 #### Errors
-* 
+* The loaded file is not in <code>BSAVE</code> format: <samp>Bad file mode</samp>.
+* <code><var>file_spec</var></code> contains disallowed characters: <samp>Bad file number</samp> (on <code>CAS1:</code>); <samp>Bad file name</samp> (on disk devices).
+* <code><var>file_spec</var></code> has a numeric value: <samp>Type mismatch</samp>.
+* <code><var>offset</var></code> is not in the range `[-32768 to 65535]`: <samp>Overflow</samp>.
 
-### `CLOSE`
+### BSAVE
 ***
-#### Parameters
-* 
-#### Notes
-* 
-#### Errors
-* 
+<code><b>BSAVE</b> <var>file_spec</var><b>,</b> <var>offset</var><b>,</b> <var>length</var></code>
 
-### `CLS`
-***
-#### Parameters
-* 
-#### Notes
-* 
-#### Errors
-* 
+Saves a region of memory to an image file.
 
-### `COLOR`
-***
 #### Parameters
-* 
-#### Notes
-* 
-#### Errors
-* 
+* The string expression <code><var>file_spec</var></code> is a valid [file specification](#file-specification) indicating the file to write to.
+* <code><var>offset</var></code> is a numeric expression in the range `[-32768 to 65535]` indicating the offset into the current [DEF SEG](#DEF-SEG"> segment from where to start reading.
+* <code><var>length</var></code> is a numeric expression in the range `[-32768 to 65535]` indicating the number of bytes to read.
+* If <code><var>offset</var></code> or <code><var>length</var></code> are negative, their two's complement will be used.
 
-### `CONT`
-***
-#### Parameters
-* 
-#### Notes
-* 
 #### Errors
-* 
+* <code><var>file_spec</var></code> has a numeric value: <samp>Type mismatch</samp>.
+* <code><var>file_spec</var></code> contains disallowed characters: <samp>Bad file number</samp> (on <code>CAS1:</code>); <samp>Bad file name</samp> (on disk devices).
+* <code><var>offset</var></code> is not in the range `[-32768 to 65535]`: <samp>Overflow</samp>.
+* <code><var>length</var></code> is not in the range `[-32768 to 65535]`: <samp>Overflow</samp>.
 
-### `COPY`
+### CALL
 ***
-#### Parameters
-* 
-#### Notes
-* 
-#### Errors
-* 
+<code><b>CALL</b> <var>address_var</var> [<b>(</b> <var>p0</var> [<b>,</b> <var>p1</var>] ... <b>)</b>]</code>
 
-### `DATA`
-***
-#### Parameters
-* 
-#### Notes
-* 
-#### Errors
-* 
+Executes a machine language subroutine.
 
-### `DEF FN`
-***
 #### Parameters
-* 
-#### Notes
-* 
-#### Errors
-* 
+* <code><var>address_var</var></code> is a numeric variable.
+* <code><var>p0</var>, <var>p1</var>, ...</code> are variables.
 
-### `DELETE`
-***
-#### Parameters
-* 
-#### Notes
-* 
 #### Errors
-* 
+* <code><var>address_var</var></code> is a string variable: <samp>Type mismatch</samp>.
+* <code><var>address_var</var></code> is a literal: <samp>Syntax error</samp>.
+    </ul>
+### CHDIR
+***
+<code><b>CHDIR</b> <var>dir_spec</var></code>
 
-### `DIM`
-***
-#### Parameters
-* 
-#### Notes
-* 
-#### Errors
-* 
+Change the current folder on a disk device to <code><var>dir_spec</var></code>. Each disk device has its own current folder.
 
-### `EDIT`
-***
 #### Parameters
-* 
-#### Notes
-* 
-#### Errors
-* 
+* The string expression <code><var>dir_spec</var></code> is a valid [file specification](#file-specification) indicating an existing folder on a disk device.
 
-### `END`
-***
-#### Parameters
-* 
-#### Notes
-* 
 #### Errors
-* 
+* No matching path is found: <samp>Path not found</samp>.
+* <code><var>dir_spec</var></code> has a numeric value: <samp>Type mismatch</samp>.
+* <code><var>dir_spec</var></code> is empty: <samp>Bad file name</samp>.
 
-### `ERROR`
+### CLEAR
 ***
-#### Parameters
-* 
-#### Notes
-* 
-#### Errors
-* 
+<code><b>CLEAR</b> [<var>mem_limit</var>]</code>
 
-### `FILES`
-***
-#### Parameters
-* 
-#### Notes
-* 
-#### Errors
-* 
+Clears all variables, arrays, [DEF FN](#DEF-FN) user functions. Closes all files. Turns off all sound. Resets [PLAU](#PLAY) state and sets music to foreground. Clears all [ON ERROR](#ON-ERROR) traps. Resets [ERR](#ERR) and [ERL](#ERL) to zero. Switches off all events. Turns [MOUSE](#MOUSE) and [STRIG](#STRIG) off. Resets the random number generator. Clears the loop stack. Resets the [DRAM](#DRAW) state and the current graphics position.
 
-### `FOR`
-***
 #### Parameters
-* 
-#### Notes
-* 
-#### Errors
-* 
+<code><var>mem_limit</var></code> specifies the upper limit of usable memory. Default is previous memory size. Default memory size is 65535.
 
-### `GOSUB`
-***
-#### Parameters
-* 
 #### Notes
-* 
-#### Errors
-* 
+* If called inside a [FOR](#FOR) to [NEXT](#NEXT) or [WHILE](#WHILE) to [WEND](#WEND) loop, an error will be raised at the `NEXT` or `WEND` statement, since the loop stacks have been cleared.
 
-### `GOTO`
-***
-#### Parameters
-* 
-#### Notes
-* 
 #### Errors
-* 
+* Any of the arguments has a string value: <samp>Type mismatch</samp>.
+* <code><var>mem_limit</var></code>, <code><var>stack_size</var></code> are not in `[-32768 to 65535]`: <samp>Overflow</samp>.
+* <code><var>mem_limit</var></code> or <code><var>stack_size</var></code> equal <code>0</code>: <samp>Illegal function call</samp>.
+* <code><var>mem_limit</var></code> equals <code>-1</code> or <code>65535</code>: <samp>Out of memory</samp>.
+* <code><var>mem_limit</var></code> or <code><var>expr</var></code> are too low: <samp>Out of memory</samp>.
 
-### `IF`
+### CLOSE
 ***
-#### Parameters
-* 
-#### Notes
-* 
-#### Errors
-* 
+<code><b>CLOSE</b> [[<b>#</b>] <var>file_0</var> [<b>,</b> [<b>#</b>] <var>file_1</var>] ...]</code>
 
-### `INPUT`
-***
-#### Parameters
-* 
-#### Notes
-* 
-#### Errors
-* 
+Closes files. If no file numbers are specified, all open files are closed. The hash (`#`) is optional and has no effect.
 
-### `KILL`
-***
 #### Parameters
-* 
-#### Notes
-* 
-#### Errors
-* 
+* <code><var>file_1</var>, <var>file_2</var>, ...</code> are numeric expressions yielding file numbers.
 
-### `LET`
-***
-#### Parameters
-* 
 #### Notes
-* 
-#### Errors
-* 
+* No error is raised if the specified file numbers were not open.
 
-### `LINE`
-***
-#### Parameters
-* 
-#### Notes
-* 
 #### Errors
-* 
+* <code><var>file_1</var>, <var>file_2</var>, ...</code> are not in <code>[-32768 to 32767]</code>: <samp>Overflow</samp>.
+* <code><var>file_1</var>, <var>file_2</var>, ...</code> are not in <code>[0 to 255]</code>: <samp>Illegal function call</samp>.
+* <code><var>file_1</var>, <var>file_2</var>, ...</code> have a string value: <samp>Type mismatch</samp>.
+* The statement ends in a comma, <samp>Missing operand</samp>.
+* If an error occurs, only the files before the erratic value are closed.
 
-### `LIST`
+### CLS
 ***
-#### Parameters
-* 
-#### Notes
-* 
-#### Errors
-* 
+<code><b>CLS</b> [<var>x</var>]</code>
 
-### `LOAD`
-***
-#### Parameters
-* 
-#### Notes
-* 
-#### Errors
-* 
+Clears the screen or part of it. If <code><var>x</var></code> is not specified, in SCREEN 0 the text view region is cleared; in other screens, the graphics view region is cleared. The comma is optional and has no effect.
 
-### `LOCATE`
-***
 #### Parameters
-* 
-#### Notes
-* 
-#### Errors
-* 
+<code><var>x</var></code> is a numeric valued expression that determines what is cleared:
+* If <code><var>x</var> = 0</code>, the whole screen is cleared.
+* If <code><var>x</var> = 1</code>, the graphics view region is cleared.
+* If <code><var>x</var> = 2</code>, the text view region is cleared.
 
-### `MKDIR`
-***
-#### Parameters
-* 
-#### Notes
-* 
 #### Errors
-* 
+* <code><var>x</var></code> is has a string value: <samp>Type mismatch</samp>.
+* <code><var>x</var></code> is not in <code>[-32768 to 32767]</code>: <samp>Overflow</samp> .
+* <code><var>x</var></code> is not in <code>[0, 1, 2]</code>: <samp>Illegal function call</samp>.
+* If an error occurs, the screen is not cleared.
 
-### `NAME`
+### COLOR
 ***
-#### Parameters
-* 
-#### Notes
-* 
-#### Errors
-* 
+<code><b>COLOR</b> [<var>foreground</var>] [<b>,</b> [<var>background</var>] [<b>,</b> <var>border</var>]]</code>
 
-### `NEW`
-***
-#### Parameters
-* 
-#### Notes
-* 
-#### Errors
-* 
+Changes the current foreground and background attributes. All new characters printed will take the newly set attributes. Existing characters on the screen are not affected.
 
-### `NEXT`
-***
 #### Parameters
-* 
-#### Notes
-* 
-#### Errors
-* 
+* <code><var>foreground</var></code> is a numeric expression in `[0 to 15]`. This specifies the new foreground attribute.
+* <code><var>background</var></code> is a numeric expression in `0 to 15`. This specifies the new background attribute.
+* <code><var>border</var></code> is a numeric expression in `[0 to 15]` specifying the border attribute.  It is taken `MOD 8`: Values `8 to 15` produce the same colour as `0 to 7`.
 
-### `ON ERROR`
-***
-#### Parameters
-* 
-#### Notes
-* 
-#### Errors
-* 
+#### Textmode attributes
+<table> <tr><th rowspan="2" colspan="2"></th><th colspan="8">Background attribute</th></tr> <tr> <th>0</th> <th>1</th> <th>2</th> <th>3</th> <th>4</th> <th>5</th> <th>6</th> <th>7</th> </tr> <tr><th rowspan="32">FG</th>  <th>0</th> <td><code>00</code> <b><span style="color: #000000; background-color:#000000;">X</span><span style="color: #000000; background-color:#000000;">X</span></b> </td> <td>`10` <b><span style="color: #000000; background-color:#0000aa;">X</span><span style="color: #000000; background-color:#0000aa;">X</span></b> </td> <td><code>20</code> <b><span style="color: #000000; background-color:#00aa00;">X</span><span style="color: #000000; background-color:#00aa00;">X</span></b> </td> <td><code>30</code> <b><span style="color: #000000; background-color:#00aaaa;">X</span><span style="color: #000000; background-color:#00aaaa;">X</span></b> </td> <td><code>40</code> <b><span style="color: #000000; background-color:#aa0000;">X</span><span style="color: #000000; background-color:#aa0000;">X</span></b> </td> <td><code>50</code> <b><span style="color: #000000; background-color:#aa00aa;">X</span><span style="color: #000000; background-color:#aa00aa;">X</span></b> </td> <td><code>60</code> <b><span style="color: #000000; background-color:#aa5500;">X</span><span style="color: #000000; background-color:#aa5500;">X</span></b> </td> <td><code>70</code> <b><span style="color: #000000; background-color:#aaaaaa;">X</span><span style="color: #000000; background-color:#aaaaaa;">X</span></b> </td> </tr> <tr> <th>1</th> <td><code>01</code> <b><span style="color: #0000aa; background-color:#000000;">X</span><span style="color: #0000aa; background-color:#000000;">X</span></b> </td> <td><code>11</code> <b><span style="color: #0000aa; background-color:#0000aa;">X</span><span style="color: #0000aa; background-color:#0000aa;">X</span></b> </td> <td><code>21</code> <b><span style="color: #0000aa; background-color:#00aa00;">X</span><span style="color: #0000aa; background-color:#00aa00;">X</span></b> </td> <td><code>31</code> <b><span style="color: #0000aa; background-color:#00aaaa;">X</span><span style="color: #0000aa; background-color:#00aaaa;">X</span></b> </td> <td><code>41</code> <b><span style="color: #0000aa; background-color:#aa0000;">X</span><span style="color: #0000aa; background-color:#aa0000;">X</span></b> </td> <td><code>51</code> <b><span style="color: #0000aa; background-color:#aa00aa;">X</span><span style="color: #0000aa; background-color:#aa00aa;">X</span></b> </td> <td><code>61</code> <b><span style="color: #0000aa; background-color:#aa5500;">X</span><span style="color: #0000aa; background-color:#aa5500;">X</span></b> </td> <td><code>71</code> <b><span style="color: #0000aa; background-color:#aaaaaa;">X</span><span style="color: #0000aa; background-color:#aaaaaa;">X</span></b> </td> </tr> <tr> <th>2</th> <td><code>02</code> <b><span style="color: #00aa00; background-color:#000000;">X</span><span style="color: #00aa00; background-color:#000000;">X</span></b> </td> <td><code>12</code> <b><span style="color: #00aa00; background-color:#0000aa;">X</span><span style="color: #00aa00; background-color:#0000aa;">X</span></b> </td> <td><code>22</code> <b><span style="color: #00aa00; background-color:#00aa00;">X</span><span style="color: #00aa00; background-color:#00aa00;">X</span></b> </td> <td><code>32</code> <b><span style="color: #00aa00; background-color:#00aaaa;">X</span><span style="color: #00aa00; background-color:#00aaaa;">X</span></b> </td> <td><code>42</code> <b><span style="color: #00aa00; background-color:#aa0000;">X</span><span style="color: #00aa00; background-color:#aa0000;">X</span></b> </td> <td><code>52</code> <b><span style="color: #00aa00; background-color:#aa00aa;">X</span><span style="color: #00aa00; background-color:#aa00aa;">X</span></b> </td> <td><code>62</code> <b><span style="color: #00aa00; background-color:#aa5500;">X</span><span style="color: #00aa00; background-color:#aa5500;">X</span></b> </td> <td><code>72</code> <b><span style="color: #00aa00; background-color:#aaaaaa;">X</span><span style="color: #00aa00; background-color:#aaaaaa;">X</span></b> </td> </tr> <tr> <th>3</th> <td><code>03</code> <b><span style="color: #00aaaa; background-color:#000000;">X</span><span style="color: #00aaaa; background-color:#000000;">X</span></b> </td> <td><code>13</code> <b><span style="color: #00aaaa; background-color:#0000aa;">X</span><span style="color: #00aaaa; background-color:#0000aa;">X</span></b> </td> <td><code>23</code> <b><span style="color: #00aaaa; background-color:#00aa00;">X</span><span style="color: #00aaaa; background-color:#00aa00;">X</span></b> </td> <td><code>33</code> <b><span style="color: #00aaaa; background-color:#00aaaa;">X</span><span style="color: #00aaaa; background-color:#00aaaa;">X</span></b> </td> <td><code>43</code> <b><span style="color: #00aaaa; background-color:#aa0000;">X</span><span style="color: #00aaaa; background-color:#aa0000;">X</span></b> </td> <td><code>53</code> <b><span style="color: #00aaaa; background-color:#aa00aa;">X</span><span style="color: #00aaaa; background-color:#aa00aa;">X</span></b> </td> <td><code>63</code> <b><span style="color: #00aaaa; background-color:#aa5500;">X</span><span style="color: #00aaaa; background-color:#aa5500;">X</span></b> </td> <td><code>73</code> <b><span style="color: #00aaaa; background-color:#aaaaaa;">X</span><span style="color: #00aaaa; background-color:#aaaaaa;">X</span></b> </td> </tr> <tr> <th>4</th> <td><code>04</code> <b><span style="color: #aa0000; background-color:#000000;">X</span><span style="color: #aa0000; background-color:#000000;">X</span></b> </td> <td><code>14</code> <b><span style="color: #aa0000; background-color:#0000aa;">X</span><span style="color: #aa0000; background-color:#0000aa;">X</span></b> </td> <td><code>24</code> <b><span style="color: #aa0000; background-color:#00aa00;">X</span><span style="color: #aa0000; background-color:#00aa00;">X</span></b> </td> <td><code>34</code> <b><span style="color: #aa0000; background-color:#00aaaa;">X</span><span style="color: #aa0000; background-color:#00aaaa;">X</span></b> </td> <td><code>44</code> <b><span style="color: #aa0000; background-color:#aa0000;">X</span><span style="color: #aa0000; background-color:#aa0000;">X</span></b> </td> <td><code>54</code> <b><span style="color: #aa0000; background-color:#aa00aa;">X</span><span style="color: #aa0000; background-color:#aa00aa;">X</span></b> </td> <td><code>64</code> <b><span style="color: #aa0000; background-color:#aa5500;">X</span><span style="color: #aa0000; background-color:#aa5500;">X</span></b> </td> <td><code>74</code> <b><span style="color: #aa0000; background-color:#aaaaaa;">X</span><span style="color: #aa0000; background-color:#aaaaaa;">X</span></b> </td> </tr> <tr> <th>5</th> <td><code>05</code> <b><span style="color: #aa00aa; background-color:#000000;">X</span><span style="color: #aa00aa; background-color:#000000;">X</span></b> </td> <td><code>15</code> <b><span style="color: #aa00aa; background-color:#0000aa;">X</span><span style="color: #aa00aa; background-color:#0000aa;">X</span></b> </td> <td><code>25</code> <b><span style="color: #aa00aa; background-color:#00aa00;">X</span><span style="color: #aa00aa; background-color:#00aa00;">X</span></b> </td> <td><code>35</code> <b><span style="color: #aa00aa; background-color:#00aaaa;">X</span><span style="color: #aa00aa; background-color:#00aaaa;">X</span></b> </td> <td><code>45</code> <b><span style="color: #aa00aa; background-color:#aa0000;">X</span><span style="color: #aa00aa; background-color:#aa0000;">X</span></b> </td> <td><code>55</code> <b><span style="color: #aa00aa; background-color:#aa00aa;">X</span><span style="color: #aa00aa; background-color:#aa00aa;">X</span></b> </td> <td><code>65</code> <b><span style="color: #aa00aa; background-color:#aa5500;">X</span><span style="color: #aa00aa; background-color:#aa5500;">X</span></b> </td> <td><code>75</code> <b><span style="color: #aa00aa; background-color:#aaaaaa;">X</span><span style="color: #aa00aa; background-color:#aaaaaa;">X</span></b> </td> </tr> <tr> <th>6</th> <td><code>06</code> <b><span style="color: #aa5500; background-color:#000000;">X</span><span style="color: #aa5500; background-color:#000000;">X</span></b> </td> <td><code>16</code> <b><span style="color: #aa5500; background-color:#0000aa;">X</span><span style="color: #aa5500; background-color:#0000aa;">X</span></b> </td> <td><code>26</code> <b><span style="color: #aa5500; background-color:#00aa00;">X</span><span style="color: #aa5500; background-color:#00aa00;">X</span></b> </td> <td><code>36</code> <b><span style="color: #aa5500; background-color:#00aaaa;">X</span><span style="color: #aa5500; background-color:#00aaaa;">X</span></b> </td> <td><code>46</code> <b><span style="color: #aa5500; background-color:#aa0000;">X</span><span style="color: #aa5500; background-color:#aa0000;">X</span></b> </td> <td><code>56</code> <b><span style="color: #aa5500; background-color:#aa00aa;">X</span><span style="color: #aa5500; background-color:#aa00aa;">X</span></b> </td> <td><code>66</code> <b><span style="color: #aa5500; background-color:#aa5500;">X</span><span style="color: #aa5500; background-color:#aa5500;">X</span></b> </td> <td><code>76</code> <b><span style="color: #aa5500; background-color:#aaaaaa;">X</span><span style="color: #aa5500; background-color:#aaaaaa;">X</span></b> </td> </tr> <tr> <th>7</th> <td><code>07</code> <b><span style="color: #aaaaaa; background-color:#000000;">X</span><span style="color: #aaaaaa; background-color:#000000;">X</span></b> </td> <td><code>17</code> <b><span style="color: #aaaaaa; background-color:#0000aa;">X</span><span style="color: #aaaaaa; background-color:#0000aa;">X</span></b> </td> <td><code>27</code> <b><span style="color: #aaaaaa; background-color:#00aa00;">X</span><span style="color: #aaaaaa; background-color:#00aa00;">X</span></b> </td> <td><code>37</code> <b><span style="color: #aaaaaa; background-color:#00aaaa;">X</span><span style="color: #aaaaaa; background-color:#00aaaa;">X</span></b> </td> <td><code>47</code> <b><span style="color: #aaaaaa; background-color:#aa0000;">X</span><span style="color: #aaaaaa; background-color:#aa0000;">X</span></b> </td> <td><code>57</code> <b><span style="color: #aaaaaa; background-color:#aa00aa;">X</span><span style="color: #aaaaaa; background-color:#aa00aa;">X</span></b> </td> <td><code>67</code> <b><span style="color: #aaaaaa; background-color:#aa5500;">X</span><span style="color: #aaaaaa; background-color:#aa5500;">X</span></b> </td> <td><code>77</code> <b><span style="color: #aaaaaa; background-color:#aaaaaa;">X</span><span style="color: #aaaaaa; background-color:#aaaaaa;">X</span></b> </td> </tr> <tr> <th>8</th> <td><code>08</code> <b><span style="color: #555555; background-color:#000000;">X</span><span style="color: #555555; background-color:#000000;">X</span></b> </td> <td><code>18</code> <b><span style="color: #555555; background-color:#0000aa;">X</span><span style="color: #555555; background-color:#0000aa;">X</span></b> </td> <td><code>28</code> <b><span style="color: #555555; background-color:#00aa00;">X</span><span style="color: #555555; background-color:#00aa00;">X</span></b> </td> <td><code>38</code> <b><span style="color: #555555; background-color:#00aaaa;">X</span><span style="color: #555555; background-color:#00aaaa;">X</span></b> </td> <td><code>48</code> <b><span style="color: #555555; background-color:#aa0000;">X</span><span style="color: #555555; background-color:#aa0000;">X</span></b> </td> <td><code>58</code> <b><span style="color: #555555; background-color:#aa00aa;">X</span><span style="color: #555555; background-color:#aa00aa;">X</span></b> </td> <td><code>68</code> <b><span style="color: #555555; background-color:#aa5500;">X</span><span style="color: #555555; background-color:#aa5500;">X</span></b> </td> <td><code>78</code> <b><span style="color: #555555; background-color:#aaaaaa;">X</span><span style="color: #555555; background-color:#aaaaaa;">X</span></b> </td> </tr> <tr> <th>9</th> <td><code>09</code> <b><span style="color: #5555ff; background-color:#000000;">X</span><span style="color: #5555ff; background-color:#000000;">X</span></b> </td> <td><code>19</code> <b><span style="color: #5555ff; background-color:#0000aa;">X</span><span style="color: #5555ff; background-color:#0000aa;">X</span></b> </td> <td><code>29</code> <b><span style="color: #5555ff; background-color:#00aa00;">X</span><span style="color: #5555ff; background-color:#00aa00;">X</span></b> </td> <td><code>39</code> <b><span style="color: #5555ff; background-color:#00aaaa;">X</span><span style="color: #5555ff; background-color:#00aaaa;">X</span></b> </td> <td><code>49</code> <b><span style="color: #5555ff; background-color:#aa0000;">X</span><span style="color: #5555ff; background-color:#aa0000;">X</span></b> </td> <td><code>59</code> <b><span style="color: #5555ff; background-color:#aa00aa;">X</span><span style="color: #5555ff; background-color:#aa00aa;">X</span></b> </td> <td><code>69</code> <b><span style="color: #5555ff; background-color:#aa5500;">X</span><span style="color: #5555ff; background-color:#aa5500;">X</span></b> </td> <td><code>79</code> <b><span style="color: #5555ff; background-color:#aaaaaa;">X</span><span style="color: #5555ff; background-color:#aaaaaa;">X</span></b> </td> </tr> <tr> <th>10</th> <td><code>0a</code> <b><span style="color: #55ff55; background-color:#000000;">X</span><span style="color: #55ff55; background-color:#000000;">X</span></b> </td> <td><code>1a</code> <b><span style="color: #55ff55; background-color:#0000aa;">X</span><span style="color: #55ff55; background-color:#0000aa;">X</span></b> </td> <td><code>2a</code> <b><span style="color: #55ff55; background-color:#00aa00;">X</span><span style="color: #55ff55; background-color:#00aa00;">X</span></b> </td> <td><code>3a</code> <b><span style="color: #55ff55; background-color:#00aaaa;">X</span><span style="color: #55ff55; background-color:#00aaaa;">X</span></b> </td> <td><code>4a</code> <b><span style="color: #55ff55; background-color:#aa0000;">X</span><span style="color: #55ff55; background-color:#aa0000;">X</span></b> </td> <td><code>5a</code> <b><span style="color: #55ff55; background-color:#aa00aa;">X</span><span style="color: #55ff55; background-color:#aa00aa;">X</span></b> </td> <td><code>6a</code> <b><span style="color: #55ff55; background-color:#aa5500;">X</span><span style="color: #55ff55; background-color:#aa5500;">X</span></b> </td> <td><code>7a</code> <b><span style="color: #55ff55; background-color:#aaaaaa;">X</span><span style="color: #55ff55; background-color:#aaaaaa;">X</span></b> </td> </tr> <tr> <th>11</th> <td><code>0b</code> <b><span style="color: #55ffff; background-color:#000000;">X</span><span style="color: #55ffff; background-color:#000000;">X</span></b> </td> <td><code>1b</code> <b><span style="color: #55ffff; background-color:#0000aa;">X</span><span style="color: #55ffff; background-color:#0000aa;">X</span></b> </td> <td><code>2b</code> <b><span style="color: #55ffff; background-color:#00aa00;">X</span><span style="color: #55ffff; background-color:#00aa00;">X</span></b> </td> <td><code>3b</code> <b><span style="color: #55ffff; background-color:#00aaaa;">X</span><span style="color: #55ffff; background-color:#00aaaa;">X</span></b> </td> <td><code>4b</code> <b><span style="color: #55ffff; background-color:#aa0000;">X</span><span style="color: #55ffff; background-color:#aa0000;">X</span></b> </td> <td><code>5b</code> <b><span style="color: #55ffff; background-color:#aa00aa;">X</span><span style="color: #55ffff; background-color:#aa00aa;">X</span></b> </td> <td><code>6b</code> <b><span style="color: #55ffff; background-color:#aa5500;">X</span><span style="color: #55ffff; background-color:#aa5500;">X</span></b> </td> <td><code>7b</code> <b><span style="color: #55ffff; background-color:#aaaaaa;">X</span><span style="color: #55ffff; background-color:#aaaaaa;">X</span></b> </td> </tr> <tr> <th>12</th> <td><code>0c</code> <b><span style="color: #ff5555; background-color:#000000;">X</span><span style="color: #ff5555; background-color:#000000;">X</span></b> </td> <td><code>1c</code> <b><span style="color: #ff5555; background-color:#0000aa;">X</span><span style="color: #ff5555; background-color:#0000aa;">X</span></b> </td> <td><code>2c</code> <b><span style="color: #ff5555; background-color:#00aa00;">X</span><span style="color: #ff5555; background-color:#00aa00;">X</span></b> </td> <td><code>3c</code> <b><span style="color: #ff5555; background-color:#00aaaa;">X</span><span style="color: #ff5555; background-color:#00aaaa;">X</span></b> </td> <td><code>4c</code> <b><span style="color: #ff5555; background-color:#aa0000;">X</span><span style="color: #ff5555; background-color:#aa0000;">X</span></b> </td> <td><code>5c</code> <b><span style="color: #ff5555; background-color:#aa00aa;">X</span><span style="color: #ff5555; background-color:#aa00aa;">X</span></b> </td> <td><code>6c</code> <b><span style="color: #ff5555; background-color:#aa5500;">X</span><span style="color: #ff5555; background-color:#aa5500;">X</span></b> </td> <td><code>7c</code> <b><span style="color: #ff5555; background-color:#aaaaaa;">X</span><span style="color: #ff5555; background-color:#aaaaaa;">X</span></b> </td> </tr> <tr> <th>13</th> <td><code>0d</code> <b><span style="color: #ff55ff; background-color:#000000;">X</span><span style="color: #ff55ff; background-color:#000000;">X</span></b> </td> <td><code>1d</code> <b><span style="color: #ff55ff; background-color:#0000aa;">X</span><span style="color: #ff55ff; background-color:#0000aa;">X</span></b> </td> <td><code>2d</code> <b><span style="color: #ff55ff; background-color:#00aa00;">X</span><span style="color: #ff55ff; background-color:#00aa00;">X</span></b> </td> <td><code>3d</code> <b><span style="color: #ff55ff; background-color:#00aaaa;">X</span><span style="color: #ff55ff; background-color:#00aaaa;">X</span></b> </td> <td><code>4d</code> <b><span style="color: #ff55ff; background-color:#aa0000;">X</span><span style="color: #ff55ff; background-color:#aa0000;">X</span></b> </td> <td><code>5d</code> <b><span style="color: #ff55ff; background-color:#aa00aa;">X</span><span style="color: #ff55ff; background-color:#aa00aa;">X</span></b> </td> <td><code>6d</code> <b><span style="color: #ff55ff; background-color:#aa5500;">X</span><span style="color: #ff55ff; background-color:#aa5500;">X</span></b> </td> <td><code>7d</code> <b><span style="color: #ff55ff; background-color:#aaaaaa;">X</span><span style="color: #ff55ff; background-color:#aaaaaa;">X</span></b> </td> </tr> <tr> <th>14</th> <td><code>0e</code> <b><span style="color: #ffff55; background-color:#000000;">X</span><span style="color: #ffff55; background-color:#000000;">X</span></b> </td> <td><code>1e</code> <b><span style="color: #ffff55; background-color:#0000aa;">X</span><span style="color: #ffff55; background-color:#0000aa;">X</span></b> </td> <td><code>2e</code> <b><span style="color: #ffff55; background-color:#00aa00;">X</span><span style="color: #ffff55; background-color:#00aa00;">X</span></b> </td> <td><code>3e</code> <b><span style="color: #ffff55; background-color:#00aaaa;">X</span><span style="color: #ffff55; background-color:#00aaaa;">X</span></b> </td> <td><code>4e</code> <b><span style="color: #ffff55; background-color:#aa0000;">X</span><span style="color: #ffff55; background-color:#aa0000;">X</span></b> </td> <td><code>5e</code> <b><span style="color: #ffff55; background-color:#aa00aa;">X</span><span style="color: #ffff55; background-color:#aa00aa;">X</span></b> </td> <td><code>6e</code> <b><span style="color: #ffff55; background-color:#aa5500;">X</span><span style="color: #ffff55; background-color:#aa5500;">X</span></b> </td> <td><code>7e</code> <b><span style="color: #ffff55; background-color:#aaaaaa;">X</span><span style="color: #ffff55; background-color:#aaaaaa;">X</span></b> </td> </tr> <tr> <th>15</th> <td><code>0f</code> <b><span style="color: #ffffff; background-color:#000000;">X</span><span style="color: #ffffff; background-color:#000000;">X</span></b> </td> <td><code>1f</code> <b><span style="color: #ffffff; background-color:#0000aa;">X</span><span style="color: #ffffff; background-color:#0000aa;">X</span></b> </td> <td><code>2f</code> <b><span style="color: #ffffff; background-color:#00aa00;">X</span><span style="color: #ffffff; background-color:#00aa00;">X</span></b> </td> <td><code>3f</code> <b><span style="color: #ffffff; background-color:#00aaaa;">X</span><span style="color: #ffffff; background-color:#00aaaa;">X</span></b> </td> <td><code>4f</code> <b><span style="color: #ffffff; background-color:#aa0000;">X</span><span style="color: #ffffff; background-color:#aa0000;">X</span></b> </td> <td><code>5f</code> <b><span style="color: #ffffff; background-color:#aa00aa;">X</span><span style="color: #ffffff; background-color:#aa00aa;">X</span></b> </td> <td><code>6f</code> <b><span style="color: #ffffff; background-color:#aa5500;">X</span><span style="color: #ffffff; background-color:#aa5500;">X</span></b> </td> <td><code>7f</code> <b><span style="color: #ffffff; background-color:#aaaaaa;">X</span><span style="color: #ffffff; background-color:#aaaaaa;">X</span></b> </td> </tr> <tr> <th>16</th> <td><code>80</code> <b><span style="color: #000000; background-color:#000000;">X</span><span style="color: #000000; background-color:#000000;">X</span></b> </td> <td><code>90</code> <b><span style="color: #000000; background-color:#0000aa;">X</span><span style="color: #0000aa; background-color:#0000aa;">X</span></b> </td> <td><code>a0</code> <b><span style="color: #000000; background-color:#00aa00;">X</span><span style="color: #00aa00; background-color:#00aa00;">X</span></b> </td> <td><code>b0</code> <b><span style="color: #000000; background-color:#00aaaa;">X</span><span style="color: #00aaaa; background-color:#00aaaa;">X</span></b> </td> <td><code>c0</code> <b><span style="color: #000000; background-color:#aa0000;">X</span><span style="color: #aa0000; background-color:#aa0000;">X</span></b> </td> <td><code>d0</code> <b><span style="color: #000000; background-color:#aa00aa;">X</span><span style="color: #aa00aa; background-color:#aa00aa;">X</span></b> </td> <td><code>e0</code> <b><span style="color: #000000; background-color:#aa5500;">X</span><span style="color: #aa5500; background-color:#aa5500;">X</span></b> </td> <td><code>f0</code> <b><span style="color: #000000; background-color:#aaaaaa;">X</span><span style="color: #aaaaaa; background-color:#aaaaaa;">X</span></b> </td> </tr> <tr> <th>17</th> <td><code>81</code> <b><span style="color: #0000aa; background-color:#000000;">X</span><span style="color: #000000; background-color:#000000;">X</span></b> </td> <td><code>91</code> <b><span style="color: #0000aa; background-color:#0000aa;">X</span><span style="color: #0000aa; background-color:#0000aa;">X</span></b> </td> <td><code>a1</code> <b><span style="color: #0000aa; background-color:#00aa00;">X</span><span style="color: #00aa00; background-color:#00aa00;">X</span></b> </td> <td><code>b1</code> <b><span style="color: #0000aa; background-color:#00aaaa;">X</span><span style="color: #00aaaa; background-color:#00aaaa;">X</span></b> </td> <td><code>c1</code> <b><span style="color: #0000aa; background-color:#aa0000;">X</span><span style="color: #aa0000; background-color:#aa0000;">X</span></b> </td> <td><code>d1</code> <b><span style="color: #0000aa; background-color:#aa00aa;">X</span><span style="color: #aa00aa; background-color:#aa00aa;">X</span></b> </td> <td><code>e1</code> <b><span style="color: #0000aa; background-color:#aa5500;">X</span><span style="color: #aa5500; background-color:#aa5500;">X</span></b> </td> <td><code>f1</code> <b><span style="color: #0000aa; background-color:#aaaaaa;">X</span><span style="color: #aaaaaa; background-color:#aaaaaa;">X</span></b> </td> </tr> <tr> <th>18</th> <td><code>82</code> <b><span style="color: #00aa00; background-color:#000000;">X</span><span style="color: #000000; background-color:#000000;">X</span></b> </td> <td><code>92</code> <b><span style="color: #00aa00; background-color:#0000aa;">X</span><span style="color: #0000aa; background-color:#0000aa;">X</span></b> </td> <td><code>a2</code> <b><span style="color: #00aa00; background-color:#00aa00;">X</span><span style="color: #00aa00; background-color:#00aa00;">X</span></b> </td> <td><code>b2</code> <b><span style="color: #00aa00; background-color:#00aaaa;">X</span><span style="color: #00aaaa; background-color:#00aaaa;">X</span></b> </td> <td><code>c2</code> <b><span style="color: #00aa00; background-color:#aa0000;">X</span><span style="color: #aa0000; background-color:#aa0000;">X</span></b> </td> <td><code>d2</code> <b><span style="color: #00aa00; background-color:#aa00aa;">X</span><span style="color: #aa00aa; background-color:#aa00aa;">X</span></b> </td> <td><code>e2</code> <b><span style="color: #00aa00; background-color:#aa5500;">X</span><span style="color: #aa5500; background-color:#aa5500;">X</span></b> </td> <td><code>f2</code> <b><span style="color: #00aa00; background-color:#aaaaaa;">X</span><span style="color: #aaaaaa; background-color:#aaaaaa;">X</span></b> </td> </tr> <tr> <th>19</th> <td><code>83</code> <b><span style="color: #00aaaa; background-color:#000000;">X</span><span style="color: #000000; background-color:#000000;">X</span></b> </td> <td><code>93</code> <b><span style="color: #00aaaa; background-color:#0000aa;">X</span><span style="color: #0000aa; background-color:#0000aa;">X</span></b> </td> <td><code>a3</code> <b><span style="color: #00aaaa; background-color:#00aa00;">X</span><span style="color: #00aa00; background-color:#00aa00;">X</span></b> </td> <td><code>b3</code> <b><span style="color: #00aaaa; background-color:#00aaaa;">X</span><span style="color: #00aaaa; background-color:#00aaaa;">X</span></b> </td> <td><code>c3</code> <b><span style="color: #00aaaa; background-color:#aa0000;">X</span><span style="color: #aa0000; background-color:#aa0000;">X</span></b> </td> <td><code>d3</code> <b><span style="color: #00aaaa; background-color:#aa00aa;">X</span><span style="color: #aa00aa; background-color:#aa00aa;">X</span></b> </td> <td><code>e3</code> <b><span style="color: #00aaaa; background-color:#aa5500;">X</span><span style="color: #aa5500; background-color:#aa5500;">X</span></b> </td> <td><code>f3</code> <b><span style="color: #00aaaa; background-color:#aaaaaa;">X</span><span style="color: #aaaaaa; background-color:#aaaaaa;">X</span></b> </td> </tr> <tr> <th>20</th> <td><code>84</code> <b><span style="color: #aa0000; background-color:#000000;">X</span><span style="color: #000000; background-color:#000000;">X</span></b> </td> <td><code>94</code> <b><span style="color: #aa0000; background-color:#0000aa;">X</span><span style="color: #0000aa; background-color:#0000aa;">X</span></b> </td> <td><code>a4</code> <b><span style="color: #aa0000; background-color:#00aa00;">X</span><span style="color: #00aa00; background-color:#00aa00;">X</span></b> </td> <td><code>b4</code> <b><span style="color: #aa0000; background-color:#00aaaa;">X</span><span style="color: #00aaaa; background-color:#00aaaa;">X</span></b> </td> <td><code>c4</code> <b><span style="color: #aa0000; background-color:#aa0000;">X</span><span style="color: #aa0000; background-color:#aa0000;">X</span></b> </td> <td><code>d4</code> <b><span style="color: #aa0000; background-color:#aa00aa;">X</span><span style="color: #aa00aa; background-color:#aa00aa;">X</span></b> </td> <td><code>e4</code> <b><span style="color: #aa0000; background-color:#aa5500;">X</span><span style="color: #aa5500; background-color:#aa5500;">X</span></b> </td> <td><code>f4</code> <b><span style="color: #aa0000; background-color:#aaaaaa;">X</span><span style="color: #aaaaaa; background-color:#aaaaaa;">X</span></b> </td> </tr> <tr> <th>21</th> <td><code>85</code> <b><span style="color: #aa00aa; background-color:#000000;">X</span><span style="color: #000000; background-color:#000000;">X</span></b> </td> <td><code>95</code> <b><span style="color: #aa00aa; background-color:#0000aa;">X</span><span style="color: #0000aa; background-color:#0000aa;">X</span></b> </td> <td><code>a5</code> <b><span style="color: #aa00aa; background-color:#00aa00;">X</span><span style="color: #00aa00; background-color:#00aa00;">X</span></b> </td> <td><code>b5</code> <b><span style="color: #aa00aa; background-color:#00aaaa;">X</span><span style="color: #00aaaa; background-color:#00aaaa;">X</span></b> </td> <td><code>c5</code> <b><span style="color: #aa00aa; background-color:#aa0000;">X</span><span style="color: #aa0000; background-color:#aa0000;">X</span></b> </td> <td><code>d5</code> <b><span style="color: #aa00aa; background-color:#aa00aa;">X</span><span style="color: #aa00aa; background-color:#aa00aa;">X</span></b> </td> <td><code>e5</code> <b><span style="color: #aa00aa; background-color:#aa5500;">X</span><span style="color: #aa5500; background-color:#aa5500;">X</span></b> </td> <td><code>f5</code> <b><span style="color: #aa00aa; background-color:#aaaaaa;">X</span><span style="color: #aaaaaa; background-color:#aaaaaa;">X</span></b> </td> </tr> <tr> <th>22</th> <td><code>86</code> <b><span style="color: #aa5500; background-color:#000000;">X</span><span style="color: #000000; background-color:#000000;">X</span></b> </td> <td><code>96</code> <b><span style="color: #aa5500; background-color:#0000aa;">X</span><span style="color: #0000aa; background-color:#0000aa;">X</span></b> </td> <td><code>a6</code> <b><span style="color: #aa5500; background-color:#00aa00;">X</span><span style="color: #00aa00; background-color:#00aa00;">X</span></b> </td> <td><code>b6</code> <b><span style="color: #aa5500; background-color:#00aaaa;">X</span><span style="color: #00aaaa; background-color:#00aaaa;">X</span></b> </td> <td><code>c6</code> <b><span style="color: #aa5500; background-color:#aa0000;">X</span><span style="color: #aa0000; background-color:#aa0000;">X</span></b> </td> <td><code>d6</code> <b><span style="color: #aa5500; background-color:#aa00aa;">X</span><span style="color: #aa00aa; background-color:#aa00aa;">X</span></b> </td> <td><code>e6</code> <b><span style="color: #aa5500; background-color:#aa5500;">X</span><span style="color: #aa5500; background-color:#aa5500;">X</span></b> </td> <td><code>f6</code> <b><span style="color: #aa5500; background-color:#aaaaaa;">X</span><span style="color: #aaaaaa; background-color:#aaaaaa;">X</span></b> </td> </tr> <tr> <th>23</th> <td><code>87</code> <b><span style="color: #aaaaaa; background-color:#000000;">X</span><span style="color: #000000; background-color:#000000;">X</span></b> </td> <td><code>97</code> <b><span style="color: #aaaaaa; background-color:#0000aa;">X</span><span style="color: #0000aa; background-color:#0000aa;">X</span></b> </td> <td><code>a7</code> <b><span style="color: #aaaaaa; background-color:#00aa00;">X</span><span style="color: #00aa00; background-color:#00aa00;">X</span></b> </td> <td><code>b7</code> <b><span style="color: #aaaaaa; background-color:#00aaaa;">X</span><span style="color: #00aaaa; background-color:#00aaaa;">X</span></b> </td> <td><code>c7</code> <b><span style="color: #aaaaaa; background-color:#aa0000;">X</span><span style="color: #aa0000; background-color:#aa0000;">X</span></b> </td> <td><code>d7</code> <b><span style="color: #aaaaaa; background-color:#aa00aa;">X</span><span style="color: #aa00aa; background-color:#aa00aa;">X</span></b> </td> <td><code>e7</code> <b><span style="color: #aaaaaa; background-color:#aa5500;">X</span><span style="color: #aa5500; background-color:#aa5500;">X</span></b> </td> <td><code>f7</code> <b><span style="color: #aaaaaa; background-color:#aaaaaa;">X</span><span style="color: #aaaaaa; background-color:#aaaaaa;">X</span></b> </td> </tr> <tr> <th>24</th> <td><code>88</code> <b><span style="color: #555555; background-color:#000000;">X</span><span style="color: #000000; background-color:#000000;">X</span></b> </td> <td><code>98</code> <b><span style="color: #555555; background-color:#0000aa;">X</span><span style="color: #0000aa; background-color:#0000aa;">X</span></b> </td> <td><code>a8</code> <b><span style="color: #555555; background-color:#00aa00;">X</span><span style="color: #00aa00; background-color:#00aa00;">X</span></b> </td> <td><code>b8</code> <b><span style="color: #555555; background-color:#00aaaa;">X</span><span style="color: #00aaaa; background-color:#00aaaa;">X</span></b> </td> <td><code>c8</code> <b><span style="color: #555555; background-color:#aa0000;">X</span><span style="color: #aa0000; background-color:#aa0000;">X</span></b> </td> <td><code>d8</code> <b><span style="color: #555555; background-color:#aa00aa;">X</span><span style="color: #aa00aa; background-color:#aa00aa;">X</span></b> </td> <td><code>e8</code> <b><span style="color: #555555; background-color:#aa5500;">X</span><span style="color: #aa5500; background-color:#aa5500;">X</span></b> </td> <td><code>f8</code> <b><span style="color: #555555; background-color:#aaaaaa;">X</span><span style="color: #aaaaaa; background-color:#aaaaaa;">X</span></b> </td> </tr> <tr> <th>25</th> <td><code>89</code> <b><span style="color: #5555ff; background-color:#000000;">X</span><span style="color: #000000; background-color:#000000;">X</span></b> </td> <td><code>99</code> <b><span style="color: #5555ff; background-color:#0000aa;">X</span><span style="color: #0000aa; background-color:#0000aa;">X</span></b> </td> <td><code>a9</code> <b><span style="color: #5555ff; background-color:#00aa00;">X</span><span style="color: #00aa00; background-color:#00aa00;">X</span></b> </td> <td><code>b9</code> <b><span style="color: #5555ff; background-color:#00aaaa;">X</span><span style="color: #00aaaa; background-color:#00aaaa;">X</span></b> </td> <td><code>c9</code> <b><span style="color: #5555ff; background-color:#aa0000;">X</span><span style="color: #aa0000; background-color:#aa0000;">X</span></b> </td> <td><code>d9</code> <b><span style="color: #5555ff; background-color:#aa00aa;">X</span><span style="color: #aa00aa; background-color:#aa00aa;">X</span></b> </td> <td><code>e9</code> <b><span style="color: #5555ff; background-color:#aa5500;">X</span><span style="color: #aa5500; background-color:#aa5500;">X</span></b> </td> <td><code>f9</code> <b><span style="color: #5555ff; background-color:#aaaaaa;">X</span><span style="color: #aaaaaa; background-color:#aaaaaa;">X</span></b> </td> </tr> <tr> <th>26</th> <td><code>8a</code> <b><span style="color: #55ff55; background-color:#000000;">X</span><span style="color: #000000; background-color:#000000;">X</span></b> </td> <td><code>9a</code> <b><span style="color: #55ff55; background-color:#0000aa;">X</span><span style="color: #0000aa; background-color:#0000aa;">X</span></b> </td> <td><code>aa</code> <b><span style="color: #55ff55; background-color:#00aa00;">X</span><span style="color: #00aa00; background-color:#00aa00;">X</span></b> </td> <td><code>ba</code> <b><span style="color: #55ff55; background-color:#00aaaa;">X</span><span style="color: #00aaaa; background-color:#00aaaa;">X</span></b> </td> <td><code>ca</code> <b><span style="color: #55ff55; background-color:#aa0000;">X</span><span style="color: #aa0000; background-color:#aa0000;">X</span></b> </td> <td><code>da</code> <b><span style="color: #55ff55; background-color:#aa00aa;">X</span><span style="color: #aa00aa; background-color:#aa00aa;">X</span></b> </td> <td><code>ea</code> <b><span style="color: #55ff55; background-color:#aa5500;">X</span><span style="color: #aa5500; background-color:#aa5500;">X</span></b> </td> <td><code>fa</code> <b><span style="color: #55ff55; background-color:#aaaaaa;">X</span><span style="color: #aaaaaa; background-color:#aaaaaa;">X</span></b> </td> </tr> <tr> <th>27</th> <td><code>8b</code> <b><span style="color: #55ffff; background-color:#000000;">X</span><span style="color: #000000; background-color:#000000;">X</span></b> </td> <td><code>9b</code> <b><span style="color: #55ffff; background-color:#0000aa;">X</span><span style="color: #0000aa; background-color:#0000aa;">X</span></b> </td> <td><code>ab</code> <b><span style="color: #55ffff; background-color:#00aa00;">X</span><span style="color: #00aa00; background-color:#00aa00;">X</span></b> </td> <td><code>bb</code> <b><span style="color: #55ffff; background-color:#00aaaa;">X</span><span style="color: #00aaaa; background-color:#00aaaa;">X</span></b> </td> <td><code>cb</code> <b><span style="color: #55ffff; background-color:#aa0000;">X</span><span style="color: #aa0000; background-color:#aa0000;">X</span></b> </td> <td><code>db</code> <b><span style="color: #55ffff; background-color:#aa00aa;">X</span><span style="color: #aa00aa; background-color:#aa00aa;">X</span></b> </td> <td><code>eb</code> <b><span style="color: #55ffff; background-color:#aa5500;">X</span><span style="color: #aa5500; background-color:#aa5500;">X</span></b> </td> <td><code>fb</code> <b><span style="color: #55ffff; background-color:#aaaaaa;">X</span><span style="color: #aaaaaa; background-color:#aaaaaa;">X</span></b> </td> </tr> <tr> <th>28</th> <td><code>8c</code> <b><span style="color: #ff5555; background-color:#000000;">X</span><span style="color: #000000; background-color:#000000;">X</span></b> </td> <td><code>9c</code> <b><span style="color: #ff5555; background-color:#0000aa;">X</span><span style="color: #0000aa; background-color:#0000aa;">X</span></b> </td> <td><code>ac</code> <b><span style="color: #ff5555; background-color:#00aa00;">X</span><span style="color: #00aa00; background-color:#00aa00;">X</span></b> </td> <td><code>bc</code> <b><span style="color: #ff5555; background-color:#00aaaa;">X</span><span style="color: #00aaaa; background-color:#00aaaa;">X</span></b> </td> <td><code>cc</code> <b><span style="color: #ff5555; background-color:#aa0000;">X</span><span style="color: #aa0000; background-color:#aa0000;">X</span></b> </td> <td><code>dc</code> <b><span style="color: #ff5555; background-color:#aa00aa;">X</span><span style="color: #aa00aa; background-color:#aa00aa;">X</span></b> </td> <td><code>ec</code> <b><span style="color: #ff5555; background-color:#aa5500;">X</span><span style="color: #aa5500; background-color:#aa5500;">X</span></b> </td> <td><code>fc</code> <b><span style="color: #ff5555; background-color:#aaaaaa;">X</span><span style="color: #aaaaaa; background-color:#aaaaaa;">X</span></b> </td> </tr> <tr> <th>29</th> <td><code>8d</code> <b><span style="color: #ff55ff; background-color:#000000;">X</span><span style="color: #000000; background-color:#000000;">X</span></b> </td> <td><code>9d</code> <b><span style="color: #ff55ff; background-color:#0000aa;">X</span><span style="color: #0000aa; background-color:#0000aa;">X</span></b> </td> <td><code>ad</code> <b><span style="color: #ff55ff; background-color:#00aa00;">X</span><span style="color: #00aa00; background-color:#00aa00;">X</span></b> </td> <td><code>bd</code> <b><span style="color: #ff55ff; background-color:#00aaaa;">X</span><span style="color: #00aaaa; background-color:#00aaaa;">X</span></b> </td> <td><code>cd</code> <b><span style="color: #ff55ff; background-color:#aa0000;">X</span><span style="color: #aa0000; background-color:#aa0000;">X</span></b> </td> <td><code>dd</code> <b><span style="color: #ff55ff; background-color:#aa00aa;">X</span><span style="color: #aa00aa; background-color:#aa00aa;">X</span></b> </td> <td><code>ed</code> <b><span style="color: #ff55ff; background-color:#aa5500;">X</span><span style="color: #aa5500; background-color:#aa5500;">X</span></b> </td> <td><code>fd</code> <b><span style="color: #ff55ff; background-color:#aaaaaa;">X</span><span style="color: #aaaaaa; background-color:#aaaaaa;">X</span></b> </td> </tr> <tr> <th>30</th> <td><code>8e</code> <b><span style="color: #ffff55; background-color:#000000;">X</span><span style="color: #000000; background-color:#000000;">X</span></b> </td> <td><code>9e</code> <b><span style="color: #ffff55; background-color:#0000aa;">X</span><span style="color: #0000aa; background-color:#0000aa;">X</span></b> </td> <td><code>ae</code> <b><span style="color: #ffff55; background-color:#00aa00;">X</span><span style="color: #00aa00; background-color:#00aa00;">X</span></b> </td> <td><code>be</code> <b><span style="color: #ffff55; background-color:#00aaaa;">X</span><span style="color: #00aaaa; background-color:#00aaaa;">X</span></b> </td> <td><code>ce</code> <b><span style="color: #ffff55; background-color:#aa0000;">X</span><span style="color: #aa0000; background-color:#aa0000;">X</span></b> </td> <td><code>de</code> <b><span style="color: #ffff55; background-color:#aa00aa;">X</span><span style="color: #aa00aa; background-color:#aa00aa;">X</span></b> </td> <td><code>ee</code> <b><span style="color: #ffff55; background-color:#aa5500;">X</span><span style="color: #aa5500; background-color:#aa5500;">X</span></b> </td> <td><code>fe</code> <b><span style="color: #ffff55; background-color:#aaaaaa;">X</span><span style="color: #aaaaaa; background-color:#aaaaaa;">X</span></b> </td> </tr> <tr> <th>31</th> <td><code>8f</code> <b><span style="color: #ffffff; background-color:#000000;">X</span><span style="color: #000000; background-color:#000000;">X</span></b> </td> <td><code>9f</code> <b><span style="color: #ffffff; background-color:#0000aa;">X</span><span style="color: #0000aa; background-color:#0000aa;">X</span></b> </td> <td><code>af</code> <b><span style="color: #ffffff; background-color:#00aa00;">X</span><span style="color: #00aa00; background-color:#00aa00;">X</span></b> </td> <td><code>bf</code> <b><span style="color: #ffffff; background-color:#00aaaa;">X</span><span style="color: #00aaaa; background-color:#00aaaa;">X</span></b> </td> <td><code>cf</code> <b><span style="color: #ffffff; background-color:#aa0000;">X</span><span style="color: #aa0000; background-color:#aa0000;">X</span></b> </td> <td><code>df</code> <b><span style="color: #ffffff; background-color:#aa00aa;">X</span><span style="color: #aa00aa; background-color:#aa00aa;">X</span></b> </td> <td><code>ef</code> <b><span style="color: #ffffff; background-color:#aa5500;">X</span><span style="color: #aa5500; background-color:#aa5500;">X</span></b> </td> <td><code>ff</code> <b><span style="color: #ffffff; background-color:#aaaaaa;">X</span><span style="color: #aaaaaa; background-color:#aaaaaa;">X</span></b> </td> </tr> </table>
 
-### `OPEN`
-***
-#### Parameters
-* 
 #### Notes
-* 
-#### Errors
-* 
+* The syntax and effect of <code>COLOR</code> is different in different <code>SCREEN</code> modes: <a href="#COLOR
+***
+COLOR</code> (text mode)</a>, <a href="#COLOR-1
+***
+COLOR</code> (<code>SCREEN 1</code>)</a>, <a href="#COLOR-3-9">(<code>SCREEN 3 to 9</code>)</a>.
+* At least one parameter must be provided and the statement must not end in a comma.
 
-### `OUT`
-***
-#### Parameters
-* 
-#### Notes
-* 
 #### Errors
-* 
+* Any of the parameters has a string value: <samp>Type mismatch</samp>.
+* Any of the parameters is not in <code>[-32768 to 32767]</code>: <samp>Overflow</samp>.
+* <code><var>foreground</var></code> is not in <code>[0 to 31]</code>, <code><var>background</var></code> is not in <code>[0 to 15]</code> or <code><var>border</var></code> is not in <code>[0 to 15]</code>: <samp>Illegal function call</samp>.
+* Statement is used in <code>SCREEN 2</code>: <samp>Illegal function call</samp>.
 
-### `PALETTE`
+### COPY
 ***
-#### Parameters
-* 
-#### Notes
-* 
-#### Errors
-* 
+<code>COPY <var>file_spec_1</var>, <var>file_spec_2</var></code>
 
-### `POKE`
-***
-#### Parameters
-* 
-#### Notes
-* 
-#### Errors
-* 
+Copies the disk file <code><var>file_spec_1</var></code> to <code><var>file_spec_2</var></code>.
 
-### `PRINT`
-***
 #### Parameters
-* 
-#### Notes
-* 
-#### Errors
-* 
 
-### `RANDOMIZE`
-***
-#### Parameters
-* 
-#### Notes
-* 
-#### Errors
-* 
+The string expressions <code><var>file_spec_1</var></code> and <code><var>file_spec_2</var></code> are valid [file specifications](#file-specification) indicating the source and destination files. The first must point to an existing file on a disk device.
 
-### `READ`
-***
-#### Parameters
-* 
 #### Notes
-* 
-#### Errors
-* 
 
-### `REM`
-***
-#### Parameters
-* 
-#### Notes
-* 
-#### Errors
-* 
+Typically, this command is not present in Microsoft BASIC.
 
-### `RENUM`
-***
-#### Parameters
-* 
-#### Notes
-* 
 #### Errors
-* 
+* <code><var>file_spec_1</var></code> or <code><var>file_spec_2</var></code> have number values: <samp>Type mismatch</samp>
+* <code><var>file_spec_1</var></code> does not exist: <samp>File not found</samp>
 
-### `RETURN`
+### CONT
 ***
-#### Parameters
-* 
-#### Notes
-* 
-#### Errors
-* 
+<code><b>CONT</b></code>
 
-### `RMDIR`
-***
-#### Parameters
-* 
-#### Notes
-* 
-#### Errors
-* 
+Resumes execution of a program that has been halted by [STOP](#STOP), [END](#END) or <kbd>Esc</kbd>.
 
-### `RUN`
-***
-#### Parameters
-* 
 #### Notes
-* 
-#### Errors
-* 
+* Anything after the `CONT` keyword is ignored.
+* This statement can only be used in direct mode.
+* If a break is encountered in [GOSUB](#GOSUB) routine called from a continuing direct line (for example, `GOSUB 100:PRINT A$`), `CONT` will overwrite the running direct line. As the subroutine [RETURN](#RETURN)s to the position after the `GOSUB` in the old direct line, strange things may happen if commands are given after `CONT`. In Microsoft BASIC, this can lead to strange errors in non-existing program lines as the parser executes bytes that are not part of a program line. In SE Basic IV, if the new direct line is shorter, execution stops after `RETURN`; but if the direct line is extended beyond the old return position, the parser tries to resume at that return position, with strange effects.
 
-### `SAVE`
-***
-#### Parameters
-* 
-#### Notes
-* 
 #### Errors
-* 
+* No program is loaded, a program has not been run, after a program line has been modified or after [CLEAR](#CLEAR): <samp>Can't continue</samp>.
+* The break occurred in a direct line: <samp>Can't continue</samp>.
+* `CONT` is used in a program: <samp>Can't continue</samp>.
 
-### `SCREEN`
+### DATA
 ***
-#### Parameters
-* 
-#### Notes
-* 
-#### Errors
-* 
+<code><b>DATA</b> [<var>const_0</var>] [<b>,</b> [<var>const_1</var>]] ... </code>
 
-### `SOUND`
-***
-#### Parameters
-* 
-#### Notes
-* 
-#### Errors
-* 
+Specifies data that can be read by a [READ](#READ) statement.
 
-### `STOP`
-***
 #### Parameters
-* 
-#### Notes
-* 
-#### Errors
-* 
+<code><var>const_0</var>, <var>const_1</var>, ...</code> are string and number literals or may be empty. String literals can be given with or without quotation marks. If quotation marks are omitted, leading and trailing whitespace is ignored and commas or colons will terminate the data statement.
 
-### `TRON` and `TROFF`
-***
-#### Parameters
-* 
-#### Notes
-* 
 #### Errors
-* 
+If the type of the literal does not match that of the corresponding [READ](#READ) statement, a <samp>Syntax error</samp> occurs on the `DATA` statement.
 
-### `WAIT`
+### DEF FN
 ***
-#### Parameters
-* 
+<code><b>DEF FN</b>[ ]<var>name</var> [<b>(</b> <var>arg_0</var> [<b>,</b> <var>arg_1</var>] ...<b>)</b>] <b>=</b> <var>expression</var></code>
+
+Defines a function called [FN](#FN) <var>name</var></code> (or <code>FN<var> name</var></code>: spaces between <code>FN</code> and <code><var>name</var></code> are optional). On calling <code>FN<var>name</var>( ... )</code>, <code><var>expression</var></code> is evaluated with the supplied parameters substituted. Any variable names used in the function that are not in the argument list refer to the corresponding global variables. The result of the evaluation is the return value of <code>FN<var>name</var></code>. The type of the return value must be compatible with the type indicated by <code><var>name</var></code>.
+
 #### Notes
-* 
+* This statement may only be used on a program line.
+* As the function must be a single expression and SE Basic IV does not have a ternary operator, the only way to define a recursive function that actually terminates is by using [VAL$](#VAL-1).
+
+#### Parameters
+* <code><var>name</var></code> must be a legal variable name.
+* <code><var>arg_0</var>, <var>arg_1</var>, ...</code> must be legal variable names. These are the parameters of the function. Variables of the same name may or may not exist in the program; their value is not affected or used by the defined function.
+* <code><var>expression</var></code> must be a legal SE Basic IV expression.
+
 #### Errors
-* 
+* The statement is executed directly instead of in a program line: <samp>Illegal direct</samp>.
+* If the type of the return value is incompatible with the type of <code><var>name</var></code>, no error is raised at the <code>DEF FN</code> statement; however, a <samp>Type mismatch</samp> will be raised at the first call of <code>FN<var>name</var></code>.
+
+### DELETE
+***
+<code><b>DELETE</b> [<var>line_number_0</var>|<b>.</b>] [<b>-</b>[<var>line_number_1</var>|<b>.</b>] ]</code>
+
+Deletes a range of lines from the program. Also stops program execution and returns control to the user.
+
+#### Parameters
+* <code><var>line_number_0</var></code> and <code><var>line_number_1</var></code> are line numbers in the range <code>[0 to 65529]</code>, specifying the inclusive range of line numbers to delete.
+* A <code>.</code> indicates the last line edited.
+* If the start point is omitted, the range will start at the start of the program.
+* If the end point is omitted, the range will end at the end of the program.
+* If no range is specified, the whole program will be deleted.
+
+#### Errors
+* <code><var>line_number_0</var></code> or <code><var>line_number_1</var></code> is greater than <code>65529</code>: <samp>Syntax error</samp>.
+* The range specified does not include any program lines stored: <samp>Illegal function call</samp>.
+
+### DIM
+***
+<code><b>DIM</b> <var>name</var> {<b>(</b>|<b>[</b>} <var>limit_0</var> [<b>,</b> <var>limit_1</var>] ... {<b>)</b>|<b>]</b>}</code>
+
+Allocates memory for arrays. The `DIM` statement also fixes the number of indices of the array. An array can only be allocated once; to re-allocate an array, [ERASE](#ERASE) or [CLEAR](#CLEAR) must be executed first. If an array is first used without a `DIM` statement, it is automatically allocated with its maximum indices set at `10` for each index position used. If an array's `DIM` statement specifies no indices, it is allocated with a single index with maximum `10`. The least index allowed is determined by [OPTION BASE](#OPTION-BASE).
+
+#### Parameters
+* <code><var>name</var></code> is a legal variable name specifying the array to be allocated.
+* <code><var>limit_0</var>, <var>limit_1</var>, ...</code> are numeric expressions that specify the greatest index allowed at that position.
+
+#### Notes
+* Mixed brackets are allowed.
+* The size of arrays is limited by the available BASIC memory.
+* The maximum number of indices is, theoretically, <code>255</code>. In practice, it is limited by the 255-byte limit on the length of program lines.
+
+#### Errors
+* <code><var>name</var></code> has already been dimensioned: <samp>Duplicate definition</samp>.
+* An index is empty: <samp>Syntax error</samp>.
+* An index is missing at the end: <samp>Missing operand</samp>.
+* <code><var>limit_0</var>, <var>limit_1</var>, ...</code> have a string value: <samp>Type mismatch</samp>.
+* <code><var>limit_0</var>, <var>limit_1</var>, ...</code> are not within <code>[-32768 to 32767]</code>: <samp>Overflow</samp>.
+* <code><var>limit_0</var>, <var>limit_1</var>, ...</code> are negative: <samp>Illegal function call</samp>.
+* The array exceeds the size of available variable space: <samp>Out of memory</samp>.
+
+### EDIT
+***
+<code><b>EDIT</b> {<var>line_number</var>|<b>.</b>}</code>
+
+Displays the specified program line with the cursor positioned for editing. <code><var>line_number</var></code> must be a line that exists in the program, or a period (.) to indicate the last line stored.
+
+#### Errors
+* No line_number is specified: <samp>Undefined line number</samp>.
+* More characters are written after the line number: <samp>Illegal function call</samp>.
+* <code><var>line_number</var></code> is not in <code>[0 to 65529]</code>: <samp>Illegal function call</samp>.
+* The specified line number does not exist: <samp>Undefined line number</samp>.
+
+### END
+***
+<code><b>END</b></code>
+
+Closes all files, stops program execution and returns control to the user. No message is printed. It is possible to resume execution at the next statement using [CONT](#CONT).
+
+### ERROR
+***
+<code><b>ERROR</b> <var>error_number</var></code>
+
+Raises the error with number <code><var>error_number</var></code>.
+
+#### Parameters
+* <code><var>error_number</var></code> is an expression with a numeric value.
+
+#### Errors
+* <code><var>error_number</var></code> has a string value: <samp>Type mismatch</samp>.
+* <code><var>error_number</var></code> is not in  <code>[-32768 to 32767]</code>: <samp>Overflow</samp>.
+* <code><var>error_number</var></code> is not in <code>[1 to 255]</code>: <samp>Illegal function call</samp>.
+
+### FILES
+***
+<code><b>FILES</b> [<var>filter_spec</var>]</code>
+
+Displays the files fitting the specified filter in the specified folder on a disk device. If <code><var>filter_spec</var></code> is not specified, displays all files in the current working folder.
+
+#### Parameters
+* <code><var>filter_spec</var></code> is a string expression that is much like a [file specification](#file-specification), but optionally allows the file name part to contain <dfn>wildcards</dfn>.
+
+#### Notes
+Wildcards are not currently supported.
+
+#### Errors
+* <code><var>filter_spec</var></code> has a numeric value: <samp>Type mismatch</samp>.
+* <code><var>filter_spec</var></code> is the empty string: <samp>Bad file name</samp>.
+* The specified filter does not match any files: <samp>File not found</samp>.
+
+### FOR
+***
+<code><b>FOR</b> <var>loop_var</var> <b>=</b> <var>start</var> <b>TO</b> <var>stop</var> [<b>STEP</b> <var>step</var>]</code>
+
+Initiates a <code>FOR to NEXT</code> loop.
+
+Initially, <code><var>loop_var</var></code> is set to <code><var>start</var></code>. Then, the statements between the <code>FOR</code> statement and the [](#NEXT">NEXT</a></code> statement are executed and <code><var>loop_var</var></code> is incremented by <code><var>step</var></code> (if <code><var>step</var></code> is not specified, by 1). This is repeated until <code><var>loop_var</var></code> has become greater than <code><var>stop</var></code>. Execution then continues at the statement following <code>NEXT</code>. The value of <code><var>loop_var</var></code> equals <code><var>stop</var>+<var>step</var></code> after the loop.
+
+#### Parameters
+* <code><var>loop_var</var></code> is a numeric variable.
+* <code><var>start</var></code>, <code><var>stop</var></code> and <code><var>step</var></code> are numeric expressions.
+
+#### Errors
+* No <code>NEXT</code> statement is found to match the <code>FOR</code> statement: <samp>FOR without NEXT</samp> occurs at the <code>FOR</code> statement.
+* <code><var>loop_var</var></code> is a string variable or <code><var>start</var></code>, <code><var>stop</var></code>, or <code><var>end</var></code> has a string value: <samp>Type mismatch</samp>.
+* <code><var>loop_var</var></code> is an array element: <samp>Syntax error</samp> .
+* <code><var>loop_var</var></code> is an integer variable and a <code><var>start</var></code>, <code><var>stop</var></code> or <code><var>step</var></code> is outside the range <code>[-32768, 32767]</code>: <samp>Overflow</samp> .
+
+### GOSUB
+***
+<code><b>GO</b>[ ]<b>SUB</b> <var>line_number</var> [<var>anything</var>]</code>
+
+Jumps to a subroutine at <code><var>line_number</var></code>. The next [](#RETURN">RETURN</a></code> statement jumps back to the statement after `GOSUB`. Anything after <code><var>line_number</var></code> until the end of the statement is ignored. If executed from a direct line, `GOSUB` runs the subroutine and the following `RETURN` returns execution to the direct line.
+
+#### Parameters
+* <code><var>line_number</var></code> is an existing line number literal.
+* Further characters on the line are ignored until end of statement.
+
+#### Notes
+* If no `RETURN` is encountered, no problem.
+* One optional space is allowed between <code>GO</code> and <code>SUB</code>; it will not be retained in the program.
+
+#### Errors
+* If <code><var>line_number</var></code> does not exist: <samp>Undefined line number</samp>.
+* If <code><var>line_number</var></code> is greater than <code>65529</code>, only the first 4 characters are read (for example, <code>6553</code>)
+
+### GOTO
+***
+<code><b>GOTO</b> <var>line_number</var> [<var>anything</var>]</code>
+
+Jumps to <code><var>line_number</var></code>.  Anything after <code><var>line_number</var></code> until the end of the statement is ignored. If executed from a direct line, <code>GOTO</code> starts execution of the program at the specified line.
+
+#### Parameters
+* <code><var>line_number</var></code> is an existing line number literal.
+* Further characters on the line are ignored until end of statement.
+
+#### Notes
+No spaces are allowed between <code>GO</code> and <code>TO</code>.
+
+#### Errors
+* <code><var>line_number</var></code> does not exist: <samp>Undefined line number</samp>.
+
+### IF
+***
+<code><b>IF</b> <var>truth_value</var>  {<b>THEN</b>|<b>GOTO</b>} [<var>compound_statement_true</var>|<var>line_number_true</var> [<var>anything</var>]] [<b>ELSE</b> [<var>compound_statement_false</var>|<var>line_number_false</var> [<var>anything</var>]]]
+   </code>
+
+If <code><var>truth_value</var></code> is non-zero, executes <code><var>compound_statement_true</var></code> or jumps to <code><var>line_number_true</var></code> . If it is zero, executes <code><var>compound_statement_false</var></code> or jumps to <code><var>line_number_false</var></code> .
+
+#### Parameters
+* <code><var>truth_value</var></code> is a numeric expression.
+* <code><var>line_number_false</var></code> and <code><var>line_number_true</var></code> are existing line numbers.
+* <code><var>compound_statement_false</var></code> and <code><var>compound_statement_true</var></code> are compound statements, consisting of at least one statement, optionally followed by further statements separated by colons <code>:</code>. The compound statements may contain nested <code>IF to THEN to ELSE</code> statements.
+
+#### Notes
+* The comma is optional and ignored.
+* [ELSE](#ELSE) clauses are optional; they are bound to the innermost free `IF` statement if nested. Additional `ELSE` clauses that have no matching `IF` are ignored.
+* All clauses must be on the same program line.
+* `THEN` and `GOTO` are interchangeable; which one is chosen is independent of whether a statement or a line number is given. `GOTO PRINT 1`</code>` is fine.
+* As in [GOTO](#GOTO), anything after the line number is ignored.
+
+#### Errors
+* If <code><var>truth_value</var></code> has a string value: <samp>Type mismatch</samp>.
+* <code><var>truth_value</var></code> equals <code>0</code> and <code><var>line_number_false</var></code> is a non-existing line number, or <code><var>truth_value</var></code> is nonzero and <code><var>line_number_true</var></code> is a non-existing line number: <samp>Undefined line number</samp>.
+
+### INPUT
+***
+<code><b>INPUT</b> [<b>;</b>] [<var>prompt</var> {<b>;</b>|<b>,</b>}] <var>var_0</var> [<b>,</b> <var>var_1</var>] ... </code>
+
+Prints <code><var>prompt</var></code> to the screen and waits for the user to input values for the specified variables. The semicolon before the prompt, if present, stops a newline from being printed after the values have been entered. If the prompt is followed by a semicolon, it is printed with a trailing <code>?</code>. If the prompt is followed by a comma, no question mark is added.
+
+#### Parameters
+* <code><var>prompt</var></code> is a string literal.
+* <code><var>var_0</var>, <var>var_1</var>, ...</code> are variable names or fully indexed array elements.
+
+#### Notes
+* Values entered must be separated by commas. Leading and trailing whitespace is discarded.
+* String values can be entered with or without double quotes (<code>"</code>).
+* If a string with a comma, leading or trailing whitespace is needed, quotes are the only way to enter it.
+* Between a closing quote and the comma at the end of the entry, only white- space is allowed.
+* If quotes are needed in the string itself, the first character must be neither a quote nor whitespace. It is not possible to enter a string that starts with a quote through <code>INPUT</code>.
+* If a given <code><var>var_n</var></code> is a numeric variable, the value entered must be number literal.
+* Characters beyond the 255th character of the screen line are discarded.
+* If user input is interrupted by <kbd>Ctrl</kbd>+<kbd>Break</kbd>, [](#CONT">CONT</a></code> will re-execute the <code>INPUT</code> statement.
+
+#### Errors
+* If the value entered for a numeric variable is not a valid numeric literal, or the number of values entered does not match the number of variables in the statement, <samp>?Redo from start</samp> is printed and all values must be entered again.
+* A <samp>Syntax error</samp> that is caused after the prompt is printed is only raised after the value shave been entered. No values are stored.
+
+### KILL
+***
+<code><b>KILL</b> <var>file_spec</var></code>
+
+Deletes a file on a disk device.
+
+#### Parameters
+The string expression <code><var>file_spec</var></code> is a valid [file specification](#file-specification) indicating the file to delete. It must point to an existing file on a disk device.
+
+#### Errors
+* <code><var>file_spec</var></code> has a number value: <samp>Type mismatch</samp>.
+* The file <code><var>file_spec</var></code> is open: <samp>File already open</samp>
+* The file or path <code><var>file_spec</var></code> does not exist: <samp>File not found</samp>
+* The user has no write permission: <samp>Permission denied</samp>
+* If a syntax error occurs after the closing quote, the file is removed anyway.
+
+### LET
+***
+<code>[<b>LET</b>] <var>name</var> <b>=</b> <var>expression</var></code>
+
+Assigns the value of <code><var>expression</var></code> to the variable or array element <code><var>name</var></code>.
+
+#### Parameters
+* <code><var>name</var></code> is a variable that may or may not already exist.
+* The type of <code><var>expression</var></code> matches that of <code><var>name</var></code>: that is, all numeric types can be assigned to each other but strings can only be assigned to strings.
+
+#### Errors
+<code><var>name</var></code> and <code><var>expression</var></code> are not of matching types: <samp>Type mismatch</samp>.
+
+### LIST
+***
+<code><b>LIST</b> [<var>line_number_0</var>|<b>.</b>] [<b>-</b>[<var>line_number_1</var>|<b>.</b>]] [<b>,</b> <var>file_spec</var> [<var>anything</var>]]</code>
+
+Prints the program to the screen or a file, starting with <code><var>line_number_0</var></code> up to and including <code><var>line_number_1</var></code>. Also stops program execution and returns control to the user. If the <code>LIST</code> statement ends with a file specification, anything further is ignored. In all cases, any further statements in a compound after <code>LIST</code> will be ignored, both in a program and in direct mode.
+
+When listing to the screen, the same control characters are recognised as in the [](#PRINT">PRINT</a></code> statement.
+
+#### Notes
+* In Microsoft BASIC, `LIST` will not show line numbers `65531` to `65535` inclusive.
+* SE Basic IV's line range is currently `[0 to 16383]`.
+* There is no `LLIST` command. Instead, `LIST` can be directed to the printer stream using `LIST #`.
+
+#### Parameters
+* <code><var>line_number_0</var></code> and <code><var>line_number_1</var></code> are line numbers in the range <code>[0 to 65529]</code> or a <code>.</code> to indicate the last line edited. The line numbers do not need to exist; they specify a range. If the range is empty, nothing is printed.
+* The string expression <code><var>file_spec</var></code> is a valid [file specification](#file-specification) indicating the file to list to. If this file already exists, it will be overwritten.
+
+#### Errors
+* A line number is greater than <code>65529</code>: <samp>Syntax error</samp>.
+* <code><var>file_spec</var></code> has a numeric value: <samp>Type mismatch</samp>.
+* <code><var>file_spec</var></code> ends in a colon but is not a device name or drive letter: <samp>Bad file number</samp>.
+* <code><var>file_spec</var></code> contains disallowed characters: <samp>Bad file number</samp> (on <code>CAS1:</code>); <samp>Bad file name</samp> (on disk devices).
+
+### LOAD
+***
+<code><b>LOAD</b> <var>file_spec</var> [<b>, R</b>]</code>
+
+Loads the program stored in a file into memory. Existing variables will be cleared and any program in memory will be erased. <code>LOAD</code> implies a [](#CLEAR">CLEAR</a></code>.
+
+If <code>,R</code> is specified, keeps all data files open and runs the specified file.
+
+#### Parameters
+* The string expression <code><var>file_spec</var></code> is a valid [file specification](#file-specification) indicating the file to read the program from.
+
+#### Notes
+* Refer to
+
+#### Errors
+* <code><var>file_spec</var></code> has a numeric value: <samp>Type mismatch</samp>.
+* <code><var>file_spec</var></code> contains disallowed characters: <samp>Bad file number</samp> (on <code>CAS1:</code>); <samp>Bad file name</samp> (on disk devices).
+* The file specified in <code><var>file_spec</var></code> cannot be found: <samp>File not found</samp>.
+* A loaded text file contains lines without line numbers: <samp>Direct statement in file</samp>.
+* A loaded text file contains lines longer than 255 characters: <samp>Line buffer overflow</samp>. Attempting to load a text file that has <code><i>LF</i></code> rather than <code><i>CR LF</i></code> line endings may cause this error.
+
+### LOCATE
+***
+<code><b>LOCATE</b> [<var>row</var>] [<b>,</b> [<var>col</var>] [<b>,</b> [<var>cursor_visible</var>] [<b>,</b> [<var>start_line</var>] [<b>,</b> [<var>stop_line</var>] [<b>,</b>]]]]]</code>
+
+Positions the cursor at <code><var>row</var></code>, <code><var>col</var></code> on the screen and changes the cursor shape and visibility. <code><var>cursor_visible</var></code> may be 0 or 1. If <code><var>cursor_visible</var></code> is 0, it makes the cursor invisible; if it is 1, makes the cursor visible. This works only while a program is running.  The cursor shape is adjusted  within a character cell to start from <code><var>start_line</var></code> and end on <code><var>end_line</var></code> where <code><var>start_line</var></code> and <code><var>end_line</var></code> are in <code>[0 to 31]</code>. If <code><var>start_line</var></code> or <code><var>end_line</var></code> is greater than the character cell height (15), substitute 15.
+
+#### Notes
+* On emulated VGA cards, the cursor shape parameters are interpreted in a complicated way that is intended to maintain functional compatibility with CGA.
+* In Microsoft BASIC, cursor shape is preserved after pressing <kbd>Ins</kbd> twice. The insert-mode cursor is different from the usual half-block. In SE Basic IV, insert mode resets the cursor shape to default.
+* Cursor shape and visibility options have no effect in graphics mode.
+* Locate accepts a 5th comma at the end, which is ignored.
+
+#### Errors
+* Any parameter has a string value: <samp>Type mismatch</samp>.
+* Any parameter is not in <code>[-32768 to 32767]</code>: <samp>Overflow</samp>.
+* <code><var>row</var></code> is outside the current view area: <samp>Illegal function call</samp>.
+* <code><var>col</var></code> is greater than the current width: <samp>Illegal function call</samp>.
+* <code><var>cursor_visible</var></code> is not in <code>[0, 1]</code> (<code>[0 to 255]</code> on Tandy/PCjr): <samp>Illegal function call</samp>.
+
+### MKDIR
+***
+<code><b>MKDIR</b> <var>dir_spec</var></code>
+
+Creates a new folder on a disk device.
+
+#### Parameters
+The string expression <code><var>dir_spec</var></code> is a valid [file specification](#file-specification) that specifies the path of the new folder on a disk device.
+
+#### Errors
+* <code><var>dir_spec</var></code> is not a string: <samp>Type mismatch</samp>.
+* The parent folder does not exist: <samp>Path not found</samp>.
+* The folder name already exists on that path: <samp>Path/File access error</samp>.
+* The user has no write permission: <samp>Permission denied</samp>.
+
+### NAME
+***
+<code><b>NAME</b> <var>old_name</var> <b>,</b> <var>new_name</var></code>
+
+Renames the disk file <code><var>old_name</var></code> into <code><var>new_name</var></code>.
+
+#### Parameters
+* The string expressions <code><var>old_name</var></code> and <code><var>new_name</var></code> are valid <a href="#filespec">file specifications</a> giving the path on a disk device to the old and new filenames, respectively.
+
+#### Notes
+<code><var>new_name</var></code> will be modified into <a href="#eightpointthree">all-uppercase 8.3 format</a>.
+
+#### Errors
+* <code><var>old_name</var></code> or <code><var>new_name</var></code> have number values: <samp>Type mismatch</samp>.
+* <code><var>old_name</var></code> does not exist: <samp>File not found</samp>.
+* <code><var>old_name</var></code> is open: <samp>File already open</samp>.
+* <code><var>new_name</var></code> exists: <samp>File already exists</samp>.
+
+### NEW
+***
+<code><b>NEW</b></code>
+
+Stops execution of a program, deletes the program in memory, executes [CLEAR](#CLEAR) and [RESTORE](#RESTORE) and returns control to the user.
+
+### NEXT
+***
+<code><b>NEXT</b> [<var>var_0</var> [<b>,</b> <var>var_1</var>] ...]</code>
+
+Iterates a <code>FOR to NEXT</code> loop: increments the loop variable and jumps to the [](#FOR">FOR</a></code> statement. If no variables are specified, next matches the most recent <code>FOR</code> statement. Several nested <code>NEXT</code> statements can be consolidated into one by using the variable list. If one or more variables are specified, their order must match the order of earlier <code>FOR</code> statements.
+
+#### Parameters
+<code><var>var_0</var>, <var>var_1</var>, ...</code> are numeric variables which are loop counters in a <code>FOR</code> statement.
+
+#### Errors
+* No <code>FOR</code> statement is found to match the <code>NEXT</code> statement and variables: <samp>NEXT without FOR</samp>.
+* <code><var>var_0</var>, <var>var_1</var>, ...</code> are string variables: <samp>NEXT without FOR</samp>.
+* The (implicit or explicit) loop variable is an integer variable and is taken outside the range <code>[-32768, 32767]</code> when incremented after the final iteration: <samp>Overflow</samp> . </li>
+</ul>
+
+### ON ERROR
+***
+<code><b>ON ERROR GOTO</b> {<var>line_number</var>|<b>0</b>}</code>
+
+Turns error trapping on or off. When <code><var>line_number</var></code> is set, any error causes the error handling routine starting at that line number to be called; no message is printed and program execution is not stopped. The error handling routine is ended by a [](#RESUME">RESUME</a></code> statement. While in an error handling routine, events are paused and error trapping is disabled. After the <code>RESUME</code> statement, any triggered events are picked up in the following order: <code>KEY</code>, <code>TIMER</code>, <code>PLAY</code> - the order of the others is unknown. Unlike event trapping, error trapping remains active when no program is running. <code>ON ERROR GOTO 0</code> turns off error trapping.
+
+#### Parameters
+<code><var>line_number</var></code> is an existing line number in the program.
+
+#### Notes
+It is not possible to start the error handler at line number <code>0</code>.
+
+#### Errors
+<code><var>line_number</var></code> does not exist: <samp>Undefined line number</samp>.
+
+### OPEN
+***
+
+#### File specification
+<code><var>file_spec</var></code> is a non-empty string expression of the form <code><b>"</b><var>parameters</var><b>"</b></code>. 
+
+<code><var>parameters</var></code> must specify a valid file path of the form <code>[<b>/</b>][<var>dirname</var><b>/</b>] ... <var>filename</var></code>. 
+
+In SE Basic IV, file support is provided using the OS kernel. UnoDOS 3 follows MS-DOS file system conventions with the exception that folder names are separated with forward slashes (`/`). SE Basic IV adds syntactic sugar to the short filename format. File names consist of an 8-character name and 3-character extension. Folder names consist of an 11-character name. Permissible characters are the printable ASCII characters in the range `[$20 to $7E]` excluding the characters <code>" * + . , / : ; < = > ? \ [ ] |</code>. Spaces are allowed but are converted to underscores. 
+
+A path starting with a forward slash is interpreted as an absolute path, starting at the root of the specified disk device. Otherwise, the path is interpreted as relative to the current folder on the specified device. The special folder name <code><b>..</b></code> refers to the parent folder of a preceding path, or the parent folder of the current folder if no path is given. The special folder name <code><b>.</b></code> refers to the same folder as given by the preceding path, or the current folder if no preceding path is given. 
+
+The [LOAD](#LOAD) and [SSAVE](#SAVE) statements do not currently implicitly add a default extension `.BAS` if no extension is specified..
+
+#### Compatibility notes 
+
+UnoDOS 3 allows certain characters in the range `$7F to $FF`. However, their permissibility and interpretation depends on the console code page, which may be different from the display code page currently in use. Therefore you should avoid using these characters.
+
+### OUT
+***
+<code><b>OUT</b> <var>port</var><b>,</b> <var>value</var></code>
+
+Sends a byte to an emulated machine port.
+
+#### Parameters
+* <code><var>port</var></code> is a numeric expression in `[0 to 65535]`.
+* <code><var>value</var></code> is a numeric expression in <code>[0 to 255]</code>.
+
+#### Errors
+* <code><var>port</var></code> or <code><var>value</var></code> has a string value: <samp>Type mismatch</samp>.
+* <code><var>port</var></code> is not in `[0 to 65535]`: <samp>Overflow</samp>.
+* <code><var>value</var></code> is not in <code>[0 to 32767]</code>: <samp>Overflow</samp>.
+* <code><var>value</var></code> is not in <code>[0 to 255]</code>: <samp>Illegal function call</samp>.
+
+### PALETTE
+***
+<code><b>PALETTE</b> [<var>attrib</var><b>,</b> <var>color</var>]</code>
+
+Assigns a colour to an attribute. All pixels with that attribute will change colour immediately. If no parameters are specified, <code>PALETTE</code> resets to the initial setting.
+
+#### Parameters
+* <code><var>attrib</var></code> is a numeric expression from `[0 to 63]`.
+* <code><var>color</var></code> is a numeric expression between `[0 and 255]`
+
+#### Notes
+Colors are entered in compressed RGB format (lowest to highest bit). The red and green levels are each stored in three bits (`0 to 7`) while the blue level is stored in two bits (`0 to 3`). The easiest way to enter values is in octal (`@BGR`). For example, to set <code><var>attribute</var></code> to maximum blue, you would enter <code>PALETTE <var>attribute</var>, @300</code>.
+
+#### Errors
+* <code><var>attrib</var></code> or <code><var>colour</var></code> has a string value: <samp>Type mismatch</samp>.
+* <code><var>attrib</var></code> or <code><var>colour</var></code> is not in <code>[ to 32767]</code>: <samp>Overflow</samp>
+* <code><var>attrib</var></code> or <code><var>colour</var></code> is not in range: <samp>Illegal function call</samp>
+
+
+
+### POKE
+***
+<code><b>POKE</b> <var>address</var><b>,</b> <var>value</var></code>
+
+Sets the value of the memory byte at <code><var>segment</var> * 16 + <var>address</var></code> to <code><var>value</var></code>, where <code><var>segment</var></code> is the current segment set with [DEF SEG](#DEF-SEG).
+
+#### Parameters
+* <code><var>address</var></code> is a numeric expression in `[-32768 to 65535]`. Negative values are interpreted as their two's complement.
+* <code><var>value</var></code> is a numeric expression in <code>[0 to 255]</code>.
+
+#### Notes
+* `DEF SEG` is not yet implemented in SE Basic IV.
+
+#### Errors
+* <code><var>address</var></code> or <code><var>value</var></code> has a string value: <samp>Type mismatch</samp>.
+* <code><var>address</var></code> is not in `[-32768 to 65535]`: <samp>Overflow</samp>.
+* <code><var>value</var></code> is not in <code>[-32768 to 32767]</code>: <samp>Overflow</samp>.
+* <code><var>value</var></code> is not in <code>[0 to 255]</code>: <samp>Illegal function call</samp>.
+
+### PRINT
+***
+<code><b>PRINT</b> [<b>#</b> <var>stream</var><b>,</b>] [<var>expr_0</var>|<b>;</b>|<b>,</b>|<b>SPC(</b> <var>n</var><b>)</b>|<b>TAB(</b> <var>n</var><b>)</b>] ... [<b>USING</b> <var>format</var><b>;</b> <var>uexpr_0</var> [{<b>;</b>|<b>,</b>} <var>uexpr_1</var>] ... [<b>;</b>|<b>,</b>]]</code>
+
+Writes expressions to the screen, a file or another device. If <code><var>stream</var></code> is specified, output goes to the file or device open under that number.
+
+When writing a string expression to the screen, the following control characters have special meaning. Other characters are shown as their corresponding glyph in the current [codepage]().
+
+Code point | Control character | Effect
+--- | --- | ---
+`$07` | _`BEL`_ | Beep the speaker.
+`$08` | _`BS`_ | Erase the character in the previous column and move the cursor back.
+`$09` | _`HT`_ | Jump to the next 8-cell tab stop.
+`$0A` | _`LF`_ | Go to the leftmost column in the next row; connect the rows to one logical line.
+`$0B` | _`VT`_ | Move the cursor to the top left of the screen.
+`$0C` | _`FF`_ | Clear the screen.
+`$0D` | _`CR`_ | Go to the leftmost column in the next row.
+`$1C` | _`FS`_ | Move the cursor one column to the right.
+`$1D` | _`GS`_ | Move the cursor one column to the left.
+`$1E` | _`RS`_ | Move the cursor one row up.
+`$1F` | _`US`_ | Move the cursor one row down.
+
+__Note__: In SE Basic IV, this is not yet fully implemented and some code points do not match.
+
+Expressions can optionally be separated by one or more of the following keywords:
+
+Keyword | Effect
+--- | ---
+`;` | Attaches two expressions tight together; strings will be printed without any space in between, numbers will have one space separating them, in addition to the space or minus sign that indicate the sign of the number.
+`,` | The expression after will be positioned at the next available tab stop.
+`\` | Inserts a newline.
+<code>SPC(<var>n</var>)</code> | Produces _`n`_ spaces, where _`n`_ is a numeric expression. If _`n`_ is less than zero, it defaults to zero. If _`n`_ is greater than the file width, it is taken modulo the file width.
+<code>TAB(<var>n</var>)</code> | Moves to column _`n`_, where _`n`_ is a numeric expression. if _`n`_ is less than zero, it defaults to zero. If _`n`_ is greater than the file width, it is taken modulo the file width. If the current column is greater than _`n`_, `TAB` moves to column _`n`_ on the next line.
+
+If the print statement does not end in one of these four separation tokens, a newline is printed after the last expression. String expressions can be separated by one or more spaces, which has the same effect as separating by semicolons.
+
+### RANDOMIZE
+***
+<code><b>RANDOMIZE</b> [<var>expr</var>]</code>
+
+Seeds the random number generator with <code><var>expr</var></code>. If no seed is specified, <code>RANDOMIZE</code> will prompt the user to enter a random seed. The user-provided value is rounded to an integer. The random seed is formed of the last two bytes of that integer or <code><var>expr</var></code>. If <code><var>expr</var></code> is a float (4 or 8 bytes), these are [](#boolean-operators">XOR</a></code>ed with the preceding 2. The first 4 bytes of a double are ignored. The same random seed will lead to the same sequence of pseudorandom numbers being generated by the [](#RND">RND</a></code> function.
+
+#### Parameters
+<code><var>expr</var></code> is a numeric expression.
+
+#### Notes
+* For the same seed, SE Basic IV produces the same pseudorandom numbers as Microsoft BASIC 3.23.
+* The random number generator is very poor and should not be used for serious purposes. See [](#RND">RND</a></code> for details.
+
+#### Errors
+* <code><var>expr</var></code> has a string value: <samp>Illegal function call</samp>.
+* The user provides a seed outside <code>[-32768 to 32767]</code> at the prompt: <samp>Overflow</samp>.
+
+### READ
+***
+<code><b>READ</b> <var>var_0</var> [<b>,</b> <var>var_1</var>] ... </code>
+
+Assigns data from a [](#DATA">DATA</a></code> statement to variables. Reading starts at the current <code>DATA</code> position, which is the <code>DATA</code> entry immediately after the last one read by previous <code>READ</code> statements. The <code>DATA</code> position is reset to the start by the [](#RUN">RUN</a></code> and [](#RESTORE">RESTORE</a></code> statements.
+
+#### Parameters
+<code><var>var_0</var></code>, <code><var>var_1</var></code> are variables or array elements.
+
+#### Errors
+* Not enough data is present in <code>DATA</code> statements: <samp>Out of DATA</samp>.
+* The type of the variable is not compatible with that of the data entry being read: a <samp>Syntax error</samp> occurs on the <code>DATA</code> line.
+
+### REM
+***
+<code>{<b>REM</b>|<b>'</b>} [<var>anything</var>]</code>
+
+Ignores everything until the end of the line. The `REM` statement is intended for comments. Everything after `REM` will be stored in the program unaltered and uninterpreted. Apostrophe (`'`) is an alias for `REM`.
+
+Note that a colon `:` does not terminate the `REM` statement; the colon and everything after it will be treated as part of the comment.
+
+### RENUM
+***
+<code><b>RENUM</b> [<var>new</var>|<b>.</b>] [<b>,</b> [<var>old</var>|<b>.</b>] [<b>,</b> <var>increment</var>]]</code>
+
+Replaces the line numbers in the program by a systematic enumeration starting from <code><var>new</var></code> and increasing by <code><var>increment</var></code>. If <code><var>old</var></code> is specified, line numbers less than <code><var>old</var></code> remain unchanged. <code><var>new</var></code>, <code><var>old</var></code> are line numbers; the dot <code>.</code> signifies the last line edited. <code><var>increment</var></code> is a line number but must not be a dot or zero.
+
+#### Notes
+* The following keywords can reference line numbers, which will be renumbered by `RENUM`: [GOSUB](#GOSUB), [GOTO](#GOTO), [LIST](#LIST), [RESTORE](#RESTORE), [RUN](#RUN).
+
+#### Errors
+* Any of the parameters is not in `[0 to 65529]`: <samp>Syntax error</samp>.
+* Any of the newly generated line numbers is greater than `65529`: <samp>Illegal function call</samp>. The line numbers up to the error have not been changed.
+* <code><var>increment</var></code> is empty or zero: <samp>Illegal function call</samp>.
+* <code><var>old</var></code> is specified and <code><var>new</var></code> is less than or equal to an existing line number less than old: <samp>Illegal function call</samp>.
+
+
+### RESTORE
+***
+<code><b>RESTORE</b> [<var>line</var>]</code>
+
+Resets the [DATA](#DATA) pointer. <code><var>line</var></code> is a line number. If <code><var>line</var></code> is not specified, the `DATA` pointer is reset to the first `DATA` entry in the program. If it is specified, the `DATA` pointer is reset to the first `DATA` entry in or after <code><var>line</var></code>.
+
+#### Errors
+<code><var>line</var></code> is not an existing line number: <samp>Undefined line number</samp>.
+
+### RETURN
+***
+<code><b>RETURN</b> [<var>line</var>]</code>
+
+Returns from a [GOSUB](#GOSUB) subroutine. If <code><var>line</var></code> is not specified, `RETURN` jumps back to the statement after the `GOSUB` that jumped into the subroutine. If <code><var>line</var></code> is specified, it must be a valid line number. `RETURN` jumps to that line (and pops the `GOSUB` stack). When returning from an error trapping routine, `RETURN` re-enables the event trapping which was stopped on entering the trap routine.
+
+#### Errors
+<code><var>line</var></code> is not an existing line number: <samp>Undefined line number</samp>.
+
+### RMDIR
+***
+<code><b>RMDIR</b> <var>dir_spec</var></code>
+
+Removes an empty folder on a disk device.
+
+#### Parameters
+The string expression <code><var>dir_spec</var></code> is a valid [file specification](#file-specification) that specifies the path and name of the folder.
+
+#### Errors
+* <code><var>dir_spec</var></code> has a numeric value: <samp>Type mismatch</samp>.
+* <code><var>dir_spec</var></code> is an empty string: <samp>Bad file name</samp> .
+* No matching path is found: <samp>Path not found</samp> .
+
+
+### RUN
+***
+<code><b>RUN</b> [<var>line_number</var> | <var>app_name</var>]</code>
+
+Executes a program. Existing variables will be cleared and any program in memory will be erased. <code>RUN</code> implies a [CLEAR](#CLEAR). If an <code><var>app_name</var></code> is specified, opens the application.
+
+#### Parameters
+* <code><var>line_number</var></code> is a valid line number in the current program. If specified, execution starts from this line number. The rest of the <code>RUN</code> statement is ignored in this case.
+* The string expression <code><var>app_name</var></code>, if specified, is a valid application name (case-insensitive, truncated to the first 11 characters).
+
+#### Errors
+* <code><var>line_number</var></code> is not a line number in the current program: <samp>Undefined line number</samp>.
+* <code><var>app_bane</var></code> cannot be found: <samp>File not found</samp>.
+
+### SAVE
+***
+<code><b>SAVE</b> <var>file_spec</var> [<b>,</b> {<b>A</b>|<b>P</b>}]</code>
+
+Stores the current program in a file.
+* If <code><b>,A</b></code> is specified, the program will be saved in plain text format.
+* If <code><b>,P</b></code> is specified, the program will be saved in <a href="#protected-file-format">protected format</a>. When a protected program is loaded in Microsoft BASIC, it cannot be <code>LIST</code>ed or <code>SAVE</code>d in non-protected format.
+* If neither is specified, the program will be saved in <a href="#tokenised-file-format">tokenised format</a>.
+
+#### Parameters
+* The string expression <code><var>file_spec</var></code> is a valid [file specification](#file-specification) indicating the file to store to.    </ul>
+#### Errors
+* <code><var>file_spec</var></code> has a number value: <samp>Type mismatch</samp>.
+* <code><var>file_spec</var></code> is an empty string: <samp>Bad file number</samp>.
+* <code><var>file_spec</var></code> contains disallowed characters: <samp>Bad file number</samp> (on <code>CAS1:</code>); <samp>Bad file name</samp> (on disk devices).
+* [](#--strict-protect">strict-protect</a></code> is enabled, the current program is protected and <code>,P</code> is not specified: <samp>Illegal function call</samp>.
+
+### SCREEN
+***
+<code><b>SCREEN</b> [<var>mode</var>] [<b>,</b> [<var>colorburst</var>] [<b>,</b> [<var>apage</var>] [<b>,</b> [<var>vpage</var>] [<b>,</b> <var>erase</var>]]]]</code>
+
+Change the video mode, composite colorburst, active page and visible page. Video modes are described in the <a href="#videomodes">Video Modes</a> section.
+
+#### Parameters
+<code><var>mode</var></code> is a numeric expression that sets the screen mode.
+
+Video mode | Notes
+--- | ---
+`0` | Text mode.</br>80x24 characters.</br>Two attributes picked from 16 colors.
+`1` | Bitmap mode.</br>240 x 192 pixles.</br>40x24 characters of 6x8 pixels.</br>8x1 attributes from 16 colors.
+
+#### Notes
+The driver for `SCREEN 1` is stored in RAM and can be replaced with a driver for any screen mode supported by the hardware. 
+
+#### Errors
+* No parameters are specified: <samp>Missing operand</samp>.
+* Any parameter has a string value: <samp>Type mismatch</samp>.
+* Any parameter is not in <code>[-32768 to 32767]</code>: <samp>Overflow</samp>.
+* <code><var>mode</var></code> is not an available video mode number for your video card setting: <samp>Illegal function call</samp>.
+
+### SOUND
+***
+<code><b>SOUND</b> <var>frequency</var><b>,</b> <var>duration</var> [<b>,</b> <var>volume</var> [<b>,</b> <var>voice</var>]]</code>
+
+Produces a sound at <code><var>frequency</var></code> Hz for <code><var>duration</var>/18.2</code> seconds. On PCjr and Tandy, the volume and voice channel can additionally be specified.
+
+If <code>PLAY "MB"</code> has been executed, <code>SOUND</code> plays in the background. If <code>PLAY "MF"</code> has been executed, sound plays in the foreground and the interpreter blocks until the sound is finished. Foreground mode is default. Unlike [](#PLAY">PLAY</a></code>, the sound played by the most recent <code>SOUND</code> statement always plays in the background, even if <code>PLAY "MF"</code> has been entered. In background mode, each <code>SOUND</code> statement counts as 1 toward the length of the queue reported by the [](#PLAY-function">PLAY</a></code> function.
+
+#### Parameters
+* <code><var>frequency</var></code> is a numeric expression in <code>[37 to 32767]</code> or <code>0</code> (for <code>syntax={advanced | pcjr}</code>) or in <code>[-32768 to 32767]</code> (for <code>syntax=tandy</code>).
+* <code><var>duration</var></code> is a numeric expression in <code>[0 to 65535]</code>.
+* <code><var>volume</var></code> is a numeric expression in [0, 15]. 0 is silent, 15 is full volume; every step less reduces the volume by 2 dB. (For <code>syntax={pcjr | tandy}</code>)
+* <code><var>voice</var></code> is a numeric expression in [0, 2], indicating which of the three tone voice channels is used for this sound. (For [](#--syntax">syntax</a>={pcjr | tandy}</code>)
+
+#### Notes
+* If <code><var>duration</var></code> is zero, any active background sound is stopped and the sound queue is emptied.
+* If <code><var>duration</var></code> is zero, <code><var>volume</var></code> and <code><var>voice</var></code> must not be specified.
+* If <code><var>duration</var></code> is less than <code>.022</code> but nonzero, the sound will be played in background and continue indefinitely until another sound statement is executed. This is also the behaviour for negative <code><var>duration</var></code>.
+* If <code><var>frequency</var></code> equals <code>32767</code> or <code>0</code>, a silence of length <code><var>duration</var></code> is queued.
+
+#### Errors
+* Any argument has a string value: <samp>Type mismatch</samp>.
+* <code><var>frequency</var></code> is not in its allowed range, and <code><var>duration</var></code> is not zero: <samp>Illegal function call</samp>.
+* <code><var>duration</var></code> is zero and more than two arguments are specified: <samp>Syntax error</samp>.
+* [](#--syntax">syntax</a>={ pcjr | tandy }</code> is not set and more than two arguments are specified: <samp>Syntax error</samp>.
+* <code><var>frequency</var></code> is not in <code>[-32768 to 32767]</code>: <samp>Overflow</samp>.
+* <code><var>duration</var></code> is not in <code>[-65535 to 65535]</code>: <samp>Illegal function call</samp>.
+* <code><var>volume</var></code> is not in <code>[0 to 15]</code>: <samp>Illegal function call</samp>.
+* <code><var>voice</var></code> is not in <code>[0 to 2]</code>: <samp>Illegal function call</samp>.
+
+### STOP
+***
+<code><b>STOP</b></code>
+
+Breaks program execution, prints a <samp>Break</samp> message on the console and returns control to the user. Files are not closed. It is possible to resume program execution at the next statement using [CONT](#CONT).
+
+### TRON and TROFF
+***
+<code>{<b>TRON</b>|<b>TROFF</b>}</code>
+
+Turns line number tracing on or off. If line number tracing is on, BASIC prints a tag <samp>[100]</samp> to the console when program line <code>100</code> is executed, and so forth.
+
+#### Notes
+Tracing is turned off by the [NEW](#NEW) and [LOAD](#LOAD) statements.
+
+### WAIT
+***
+<code><b>WAIT</b> <var>frames</var></code>
+
+Pauses for (_`frames`_/60) seconds.
+
+#### Parameters
+_`frames`_ is in `[0 to 65535]`.
+
+#### Notes
+In Microsoft BASIC, `WAIT` waits for input from a given port.
+
+#### Errors
+Any parameter has a string value: <samp>Type mismatch</samp>.
 
 ## Errors and messages
 
