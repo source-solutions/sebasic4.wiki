@@ -87,59 +87,59 @@ SE Basic IV primarily reads the keyboard using a 40-key matrix. However, the top
 
 Key | Code | Notes
 --- | --- | --- 
-`Esc`| $20 | + `SHIFT`
-`Backspace` | $0C
-`Tab` | $06
-`Enter` | $0D
-`F1` | $11
-`F2` | $12
-`F3` | $13
-`F4` | $14
-`F5` | $15
-`F6` | $16
-`F7` | $17
-`F8` | $18
-`F9` | $19
-`F10` | $1A
-`F11` | $1B
-`F12` | $1C
-`F13` | $1D
-`F14` | $1E
-`F14` | $1E
-`F15` | $1F
-`Home` | $02
-`End` | $03
-`Page Up` | $04
-`Page Down` | $05
-`↑` | $0B
-`←` | $08
-`→` | $09
-`↓` | $0A
-`Insert` | $00
-`Delete` | $7F
-`Help` | $10
-`Clr` | $01
+<kbd>Esc</kbd>| $20 | + `SHIFT`
+<kbd>Backspace</kbd> | $0C
+<kbd>Tab</kbd> | $06
+<kbd>Return</kbd> | $0D
+<kbd>F0</kbd> | | Not stored in keyboard buffer. Must be read using a user NMI routine.
+<kbd>F1</kbd> | $11
+<kbd>F2</kbd> | $12
+<kbd>F3</kbd> | $13
+<kbd>F4</kbd> | $14
+<kbd>F5</kbd> | $15
+<kbd>F6</kbd> | $16
+<kbd>F7</kbd> | $17
+<kbd>F8</kbd> | $18
+<kbd>F9</kbd> | $19
+<kbd>F10</kbd> | $1A
+<kbd>F11</kbd> | $1B
+<kbd>F12</kbd> | $1C
+<kbd>F13</kbd> | $1D
+<kbd>F14</kbd> | $1E
+<kbd>F14</kbd> | $1E
+<kbd>F15</kbd> | $1F
+<kbd>Home</kbd> | $02
+<kbd>End</kbd> | $03
+<kbd>Page Up</kbd> | $04
+<kbd>Page Down</kbd> | $05
+<kbd>↑</kbd> | $0B
+<kbd>←</kbd> | $08
+<kbd>→</kbd> | $09
+<kbd>↓</kbd> | $0A
+<kbd>Insert</kbd> | $00
+<kbd>Delete</kbd> | $7F
+<kbd>Help</kbd> | $10
+<kbd>Clr</kbd> | $01
 
 ### Scancodes
 
 Key | Code | Notes
 --- | --- | --- 
-`F1` | $05
-`F2` | $06
-`F3` | $04
-`F4` | $0C
-`F5` | $03
-`F6` | $0B
-`F7` | $83
-`F8` | $0A
-`F9` | $01
-`F10` | $09
-`F11` | $1B
-`F12` | $78
-`F13` | $07
-`F14` | $7C | Ext
-`F14` | $7E
-`F15` | $77 | Ext
+<kbd>F1</kbd> | $05
+<kbd>F2</kbd> | $06
+<kbd>F3</kbd> | $04
+<kbd>F4</kbd> | $0C
+<kbd>F5</kbd> | $03
+<kbd>F6</kbd> | $0B
+<kbd>F7</kbd> | $83
+<kbd>F8</kbd> | $0A
+<kbd>F9</kbd> | $01
+<kbd>F10</kbd> | $09
+<kbd>F11</kbd> | $1B
+<kbd>F12</kbd> | $78
+<kbd>F13</kbd> | $7C | Ext
+<kbd>F14</kbd> | $7E
+<kbd>F15</kbd> | $77 | Ext
 
 ## Memory model
 
@@ -259,18 +259,18 @@ P-RAMT      23732   (2) Address of last byte of physical RAM.
 ### Flags
 The individual bits of certain system variables are flags as follows:
 
-`FLAGS`  
+#### FLAGS`  
 `0`: Set to suppress a leading space.  
 `6`: Set if scanning result is numeric.  
 `7`: Reset if checking syntax.
 
-`VDU-FLAG`  
+#### VDU-FLAG`  
 `0`: Set if lower screen in use.  
 `3`: Set if editing a line.  
 `4`: Set if an automatic listing.  
 `5`: Set if lower screen to be cleared.
 
-`FLAGS2`  
+#### FLAGS2`  
 `0`: Set if main screen to be cleared.  
 `1`: Set if software defined screen in use.  
 `2`: Set if a `:` is within quotes.  
@@ -278,13 +278,13 @@ The individual bits of certain system variables are flags as follows:
 `4`: Set if K channel in use.  
 `7`: Set if trace enabled.
 
-`FLAGX`  
+#### FLAGX`  
 `0`:- Set if handling a simple string.  
 `1`: Set if handling a new variable.  
 `5`: Set if in input mode.  
 `7`: Set if handling INPUT LINE.
 
-`ONERR-H`  
+#### ONERR-H`  
 `0-7`: Set to STOP.  
 `1-6`: Set to CONTINUE.  
 `6-7`: Reset to GOTO.
