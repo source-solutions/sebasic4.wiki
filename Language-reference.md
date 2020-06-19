@@ -137,7 +137,7 @@ Returns the inverse cosine of <code><var>x</var></code>.
 ***
 <code><var>val</var><b> = ASC(</b><var>char</var><b>)</b></code>
 
-Returns the [code point]() (ASCII value) for the first character of <code><var>char</var></code>.
+Returns the [code point](Technical-reference#Codepage-437) (ASCII value) for the first character of <code><var>char</var></code>.
 
 #### Parameters
 <code><var>char</var></code> is an expression with a string value.
@@ -174,7 +174,7 @@ Returns the inverse tangent of <code><var>x</var></code>.
 ***
 <code><var>char</var> <b>= CHR$(</b><var>x</var><b>)</b></code>
 
-Returns the character with [code point]() <code><var>x</var></code>.
+Returns the character with [code point](Technical-reference#Codepage-437) <code><var>x</var></code>.
 
 #### Parameters
 <code><var>x</var></code> is a numeric expression in the range [`0 to 255`].
