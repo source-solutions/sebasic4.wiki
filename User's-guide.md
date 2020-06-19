@@ -26,60 +26,60 @@ If you press Return, SE Basic IV will attempt to execute the logical line on whi
 
 Key | Description
 --- | ---
-`↑` | Move the cursor up, except at the top row.
-`↓` | Move the cursor down, except at the bottom row.
-`←` | Move the cursor left. The left edge of the screen wraps around, except at the top row.
-`→` | Move the cursor right. The right edge of the screen wraps around, except at the bottom row.
-`Tab` | Move the cursor to the next tab stop. Tab stops are 8 columns wide.
-`Backspace` | Delete the character left of the cursor, shift all further characters on the logical line one position to the left.
-`Del` | Delete the character at the cursor and shift all further characters one position to the left.
-`Clr` | Delete the current logical line.
-`Enter` | Execute or store the current logical line. A line starting with a number is stored as a program line.
-`End` |	Move the cursor to the first position after the end of the logical line.
-`Home` | Move the cursor to the top left of the edit line.
-`Page Up` | Move backward through the automatic listing.
-`Page Down` | Move forward through the automatic listing.
-`Control` | Sets bit `7` and clears bits `6` and `5` on the next character entered. Enables entering characters `128` to `159`.
-`Alternate` | Sets bit `7` on next character entered. Enables entering characters `160` to `255`. 
-`Help` | Reserved
-`Ins` | Reserved
-`Compose` | Reserved
+<kbd>↑</kbd> | Move the cursor up, except at the top row.
+<kbd>↓</kbd> | Move the cursor down, except at the bottom row.
+<kbd>←</kbd> | Move the cursor left. The left edge of the screen wraps around, except at the top row.
+<kbd>→</kbd> | Move the cursor right. The right edge of the screen wraps around, except at the bottom row.
+<kbd>Tab</kbd> | Move the cursor to the next tab stop. Tab stops are 8 columns wide.
+<kbd>Backspace</kbd> | Delete the character left of the cursor, shift all further characters on the logical line one position to the left.
+<kbd>Del</kbd> | Delete the character at the cursor and shift all further characters one position to the left.
+<kbd>Clr</kbd> | Delete the current logical line.
+<kbd>Enter</kbd> | Execute or store the current logical line. A line starting with a number is stored as a program line.
+<kbd>End</kbd> |	Move the cursor to the first position after the end of the logical line.
+<kbd>Home</kbd> | Move the cursor to the top left of the edit line.
+<kbd>Page Up</kbd> | Move backward through the automatic listing.
+<kbd>Page Down</kbd> | Move forward through the automatic listing.
+<kbd>Control</kbd> | Sets bit `7` and clears bits `6` and `5` on the next character entered. Enables entering characters `128` to `159`.
+<kbd>Alternate</kbd> | Sets bit `7` on next character entered. Enables entering characters `160` to `255`. 
+<kbd>Help</kbd> | Reserved
+<kbd>Ins</kbd> | Reserved
+<kbd>Compose</kbd> | Reserved
 
 When a program is started, the commands in the program are followed until the program quits and returns to direct mode or until user input is required. When a program is running, a few keys have immediate effect:
 
 Key | Description
 --- | ---
-`Esc` | Stop execution and return to direct mode. A Break message is printed.
-`F0` (NMI)| As with `Esc` but also works from machine code. 
+<kbd>Esc</kbd> | Stop execution and return to direct mode. A Break message is printed.
+<kbd>F0</kbd> (NMI)| As with `Esc` but also works from machine code. 
 
 If user input is required by the `INPUT` statement, most keys have the same effect as in direct mode. The following keys have a different effect:
 
 Key | Description
 --- | ---
-`Esc` | Equivalent of pressing `Space`.
-`Return` | Finish input and return to the previous mode.
+<kbd>Esc</kbd> | Equivalent of pressing `Space`.
+<kbd>Return</kbd> | Finish input and return to the previous mode.
 
 ### Keyboard shortcuts
 The function keys can be used as keyboard shortcuts for some keywords. The default values for the function keys are:
 
 Function key | Command
 --- | ---
-`F0` | `NMI`
-`F1` | `LIST`
-`F2` | `RUN` `Return`
-`F3` | `LOAD"`
-`F4` | `SAVE"`
-`F5` | `CONT` `Return`
-`F6` | `COLOR 7,1` `Return`
-`F7` | `TRON` `Return`
-`F8` | `TROFF` `Return`
-`F9` | `EDIT`
-`F10` | `SCREEN`
-`F11` | `BLOAD"`
-`F12` | `BSAVE"`
-`F13` | `AUTO`
-`F14` | `GOTO`
-`F15` | `KEY`
+<kbd>F0</kbd> | `NMI`
+<kbd>F1</kbd> | `LIST`
+<kbd>F2</kbd> | `RUN` `Return`
+<kbd>F3</kbd> | `LOAD"`
+<kbd>F4</kbd> | `SAVE"`
+<kbd>F5</kbd> | `CONT` `Return`
+<kbd>F6</kbd> | `COLOR 7,1` `Return`
+<kbd>F7</kbd> | `TRON` `Return`
+<kbd>F8</kbd> | `TROFF` `Return`
+<kbd>F9</kbd> | `EDIT`
+<kbd>F10</kbd> | `SCREEN`
+<kbd>F11</kbd> | `BLOAD"`
+<kbd>F12</kbd> | `BSAVE"`
+<kbd>F13</kbd> | `AUTO`
+<kbd>F14</kbd> | `GOTO`
+<kbd>F15</kbd> | `KEY`
 
 The function key shortcuts can be redefined with the `KEY` statement.
 
