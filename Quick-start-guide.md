@@ -35,7 +35,7 @@ Command | Effect
 `SAVE "PROGRAM.BAS"` | Saves the current program to a file named `PROGRAM.BAS`.
 `NEW` | Immediately deletes the current program from memory.
 
-Use `F0` (NMI) or `ESC` to interrupt a running program.
+Use <kbd>F0</kbd> (NMI) or <kbd>ESC</kbd> to interrupt a running program.
 
 ## Program location
 On real hardware, SE Basic IV looks for programs in the current folder.
