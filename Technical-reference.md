@@ -259,18 +259,18 @@ P-RAMT      23732   (2) Address of last byte of physical RAM.
 ### Flags
 The individual bits of certain system variables are flags as follows:
 
-#### FLAGS`  
+#### FLAGS
 `0`: Set to suppress a leading space.  
 `6`: Set if scanning result is numeric.  
 `7`: Reset if checking syntax.
 
-#### VDU-FLAG`  
+#### VDU-FLAG
 `0`: Set if lower screen in use.  
 `3`: Set if editing a line.  
 `4`: Set if an automatic listing.  
 `5`: Set if lower screen to be cleared.
 
-#### FLAGS2`  
+#### FLAGS2
 `0`: Set if main screen to be cleared.  
 `1`: Set if software defined screen in use.  
 `2`: Set if a `:` is within quotes.  
@@ -278,7 +278,7 @@ The individual bits of certain system variables are flags as follows:
 `4`: Set if K channel in use.  
 `7`: Set if trace enabled.
 
-#### FLAGX`  
+#### FLAGX
 `0`:- Set if handling a simple string.  
 `1`: Set if handling a new variable.  
 `5`: Set if in input mode.  
