@@ -380,7 +380,7 @@ Statement | Description
 DATE$ | Set the system date.
 TIME$ | Set the system time.
 
-Function	Description
+Function | Description
 --- | ---
 DATE$ | System date as a string.
 TIME$ | System time as a string.
