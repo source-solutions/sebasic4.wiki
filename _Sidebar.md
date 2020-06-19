@@ -1,6 +1,6 @@
 [Quick start guide](Quick-start-guide)
 
-[User's guide](User's-guide)
+[User's guide](User-guide)
 
 [Configuration guide](Configuration-guide)
 
@@ -10,7 +10,7 @@
 
 [Technical reference](Technical-reference)
 
-[Developer's guide](Developer's-guide)
+[Developer's guide](Developer-guide)
 
 [Acknowledgments](Acknowledgments)
 
