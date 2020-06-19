@@ -114,236 +114,340 @@ In Microsoft BASIC, the input of a function must be contained in parentheses. In
 
 ### ABS
 ***
-_`y`_`=`**`ABS`**`(x)`
+<code><var>y</var><b> = ABS(</b><var>x</var><b>)</b></code>
 
-Returns the absolute value of `x` if `x` is a number and the value of `x` if `x` is a string.
+Returns the absolute value of <code><var>x</var></code> if <code><var>x</var></code> is a number and the value of <code><var>x</var></code> if <code><var>x</var></code> is a string.
 
 #### Parameters
-* `x` is an expression.
+<code><var>x</var></code> is an expression.
 
-### `ACOS`
+### ACOS
 ***
-#### Parameters
-* 
-#### Notes
-* This function is not present in Microsoft BASIC.
-#### Errors
-* 
+<code><var>y</var><b> = ACOS(</b><var>x</var><b>)</b></code>
 
-### `ASC`
+Returns the inverse cosine of <code><var>x</var></code>.
+
+#### Parameters
+<code><var>x</var></code> is a numeric expression that gives the angle in radians.
+
+#### Errors
+<code><var>x</var></code> has a string value: <samp>Type mismatch</samp>.
+
+### ASC
 ***
-#### Parameters
-* 
-#### Notes
-* 
-#### Errors
-* 
+<code><var>val</var><b> = ASC(</b><var>char</var><b>)</b></code>
 
-### `ASIN`
+Returns the [code point]() (ASCII value) for the first character of <code><var>char</var></code>.
+
+#### Parameters
+<code><var>char</var></code> is an expression with a string value.
+
+#### Errors
+* <code><var>char</var></code> has a numeric value: <samp>Type mismatch</samp>.
+* <code><var>char</var></code> equals `""`: <samp>Illegal function call</samp>.
+
+### ASIN
 ***
-_`y`_`=`**`ASIN`**`(`_`angle`_`)`
+<code><var>y</var><b> = ASIN(</b><var>x</var><b>)</b></code>
 
-Returns the inverse sine of _`angle`_.
-
-#### Parameters
-* _`angle`_ is a numeric expression giving the angle in radians.
-#### Notes
-* This function is not present in Microsoft BASIC.
-#### Errors
-* _`angle`_ has a string value: `Type mismatch`.
-
-
-
+Returns the inverse sine of <code><var>x</var></code>.
 
 #### Parameters
-* 
-#### Notes
-#### Errors
-* 
+<code><var>x</var></code> is a numeric expression that gives the angle in radians.
 
-### `ATAN`
+#### Errors
+<code><var>x</var></code> has a string value: <samp>Type mismatch</samp>.
+
+### ATAN
 ***
-_`y`_`=`**`ATAN`**`(x)`
+<code><var>y</var><b> = ATAN(</b><var>x</var><b>)</b></code>
 
-Returns the inverse tangent of`x`.
+Returns the inverse tangent of <code><var>x</var></code>.
 
 #### Parameters
-* `x` is a numeric expression that gives the angle in radians.
-#### Notes
-* This function is called `ATN` in Microsoft BASIC.
-#### Errors
-* _`x`_ has a string value: `Type mismatch`.
+<code><var>x</var></code> is a numeric expression that gives the angle in radians.
 
-### `CHR$`
+#### Errors
+<code><var>x</var></code> has a string value: <samp>Type mismatch</samp>.
+	
+### CHR$
 ***
-#### Parameters
-* 
-#### Notes
-* 
-#### Errors
-* 
+<code><var>char</var> <b>= CHR$(</b><var>x</var><b>)</b></code>
 
-### `COS`
-***
-#### Parameters
-* 
-#### Notes
-* 
-#### Errors
-* 
+Returns the character with [code point]() <code><var>x</var></code>.
 
-### `EXP`
-***
 #### Parameters
-* 
-#### Notes
-* 
-#### Errors
-* 
+<code><var>x</var></code> is a numeric expression in the range [`0 to 255`].
 
-### `FN`
-***
-#### Parameters
-* 
-#### Notes
-* 
 #### Errors
-* 
+* <code><var>x</var></code> has a string value: <samp>Type mismatch</samp>.
+* <code><var>x</var></code> is not in `[-32768 to 32767]`: <samp>Overflow</samp>.
+* <code><var>x</var></code> is not in `0 to 255`: <samp>Illegal function call</samp>.
+	
+### COS
+***
+<code><var>cosine</var> <b>= COS(</b><var>angle</var><b>)</b></code>
 
-### `HEX$`
-***
-#### Parameters
-* 
-#### Notes
-* 
-#### Errors
-* 
+Returns the cosine of <code><var>angle</var></code>.
 
-### `INKEY$`
-***
 #### Parameters
-* 
-#### Notes
-* 
-#### Errors
-* 
+<code><var>angle</var></code> is a numeric expression that gives the angle in radians.
 
-### `INP`
-***
-#### Parameters
-* 
-#### Notes
-* 
 #### Errors
-* 
+<code><var>angle</var></code> has a string value: <samp>Type mismatch</samp>.
+	
+### EXP
+***
+<code><var>y</var> <b>= EXP(</b><var>x</var><b>)</b></code>
 
-### `LEN`
-***
-#### Parameters
-* 
-#### Notes
-* 
-#### Errors
-* 
+Returns the exponential of <code><var>x</var></code>, that is `e` to the power <code><var>x</var></code>.
 
-### `LOG`
-***
 #### Parameters
-* 
-#### Notes
-* 
-#### Errors
-* 
+<code><var>x</var></code> is a number- valued expression.
 
-### `PEEK`
-***
-#### Parameters
-* 
-#### Notes
-* 
 #### Errors
-* 
+* <code><var>x</var></code> has a string value: <samp>Type mismatch</samp>.
+* <code><var>x</var></code> is larger than the natural logarithm of the maximum single-precision value: <samp>Overflow</samp>.
 
-### `RND`
+### FN
 ***
-#### Parameters
-* 
-#### Notes
-* 
-#### Errors
-* 
+<code><var>result</var> <b>= FN</b>[ ]<var>name</var> [<b>(</b><var>arg_0</var> [<b>,</b> <var>arg_1</var>] ...<b>)</b></code>
 
-### `SGN`
-***
-#### Parameters
-* 
-#### Notes
-* 
-#### Errors
-* 
+Evaluates the user-defined function previously defined with [DEF FN](#DEF-FN) <var>name</var></code>. Spaces between `FN` and <code><var>name</var></code> are required.
 
-### `SIN`
-***
 #### Parameters
-* 
-#### Notes
-* 
-#### Errors
-* 
+* <code><var>name</var></code> is the name of a previously defined function.
+* <code><var>arg_0</var>, <var>arg_1</var>, ...</code> are expressions, given as parameters to the function.
 
-### `SQR`
-***
-#### Parameters
-* 
 #### Notes
-* 
-#### Errors
-* 
+In Microsoft BASIC, spaces between `FN` and <code><var>name</var></code> are optional.
 
-### `STR$`
-***
-#### Parameters
-* 
-#### Notes
-* 
 #### Errors
-* 
+* No function named <code><var>name</var></code> is defined: <samp>Undefined user function</samp>.
+* The number of parameters differs from the function definition: <samp>Syntax error</samp>.
+* The type of one or more parameters differs from the function definition: <samp>Type mismatch</samp>.
+* The return type is incompatible with the function name's sigil: <samp>Type mismatch</samp>.
+* The function being called is recursive or mutually recursive: <samp>Out of memory</samp>.
 
-### `TAN`
+### HEX$
 ***
-#### Parameters
-* 
-#### Notes
-* 
-#### Errors
-* 
+<code><var>hex_repr</var> <b>= HEX$(</b><var>x</var><b>)</b></code>
 
-### `USR`
-***
-#### Parameters
-* 
-#### Notes
-* 
-#### Errors
-* 
+Returns a string with the hexadecimal representation of <code><var>x</var></code>.
 
-### `VAL`
-***
 #### Parameters
-* 
-#### Notes
-* 
-#### Errors
-* 
+<code><var>x</var></code> is a numeric expression in `[0 to 65535]`.
 
-### `VAL$`
-***
-#### Parameters
-* 
 #### Notes
-* 
+In Microsoft BASIC, <code><var>x</var></code> is a numeric expression in `[-32768 to 65535]`. 
+
 #### Errors
-* 
+* <code><var>x</var></code> is not in `[-32768 to 65535]`: <samp>Overflow</samp>.
+* <code><var>x</var></code> has a string value: <samp>Type mismatch</samp>.
+INKEY$
+	
+### INKEY$
+***
+<code><var>key</var> <b>= INKEY$</b></code>
+
+Returns one key-press from the keyboard buffer. If the keyboard buffer is empty, returns the empty string. Otherwise, the return value is a one- or two- character string holding the [e-ASCII]() code of the pressed key.
+
+#### Notes
+* This function takes no arguments.
+* When a function key <kbd>F1</kbd> to <kbd>F15</kbd> is pressed, `INKEY$` will return the letters of the associated macro  to  unless this macro has been set to empty with the [KEY](#KEY) statement, in which case it returns the e-ASCII code for the function key.
+	
+### INP
+***
+<code><var>code</var> <b>= INP(</b><var>port</var><b>)</b></code>
+
+Returns the value of an emulated machine port.
+
+#### Parameters
+<code><var>port</var></code> is a numeric expression in `[0 to 65535]`.
+
+#### Errors
+* <code><var>port</var></code> is not in `[-32768 to 65535]`: <samp>Overflow</samp>.
+* <code><var>port</var></code> has a string value: <samp>Type mismatch</samp>.
+INPUT$
+	
+### INT
+***
+<code><var>whole</var> <b>= INT(</b><var>number</var><b>)</b></code>
+
+Returns <code><var>number</var></code> truncated towards negative infinity.
+
+#### Parameters
+<code><var>number</var></code> is a numeric expression.
+
+#### Notes
+[FIX](#FIX) truncates towards zero: it removes the fractional part. By contrast, `INT` truncates towards negative infinity.
+
+#### Errors
+<code><var>number</var></code> is a string expression, <samp>Type mismatch</samp> .
+
+### LEN
+***
+<code><var>length</var> <b>= LEN(</b><var>string</var><b>)</b></code>
+
+Returns the number of characters in <code><var>string</var></code>.
+
+#### Parameters
+<code><var>string</var></code> is a string expression.
+
+#### Errors
+<code><var>string</var></code> has a number value: <samp>Type mismatch</samp>.
+
+	
+### LOG
+***
+<code><var>y</var> <b>= LOG(</b><var>x</var><b>)</b></code>
+
+Returns the natural logarithm of <code><var>x</var></code>.
+
+#### Parameters
+<code><var>x</var></code> is a numeric expression greater than zero.
+
+#### Errors
+* <code><var>x</var></code> has a string value: <samp>Type mismatch</samp>.
+* <code><var>x</var></code> is zero or negative: <samp>Illegal function call</samp>.
+
+### PEEK
+***
+<code><var>value</var> <b>= PEEK(</b><var>address</var><b>)</b></code>
+
+Returns the value of the memory at  <code><var>segment</var> * 16 + <var>address</var></code> where <code><var>segment</var></code>
+ is the current segment set with [DEF SEG](#DEF-SEG).
+
+#### Parameters
+<code><var>address</var></code> is a numeric expression in `[-32768 to 65535]`. Negative values are interpreted as their two's complement.
+
+#### Notes
+Currently PEEK only accepts values in the range `[0 to 65535]` and ignores `SEG`, returning values from the 64K address space.
+
+#### Errors
+* <code><var>address</var></code> has a string value: <samp>Type mismatch</samp>.
+* <code><var>address</var></code> is not in `[-32768 to 65535]`: <samp>Overflow</samp>.
+
+### RND
+***
+<code><var>random</var> <b>= RND</b>[<b>(</b><var>x</var><b>)</b>]</code>
+
+Returns a pseudorandom number in the interval `0 to 1)</code>.
+
+#### Parameters
+<code><var>x</var></code> is a numeric expression.
+* If <code><var>x</var></code> is zero, `RND` repeats the last pseudo-random number.
+* If <code><var>x</var></code> is greater than zero, a new pseudorandom number is returned.
+* If <code><var>x</var></code> is negative, <code><var>x</var></code> is converted to a single-precision floating-point value and the random number seed is set to the absolute value of its mantissa. The function then generates a new pseudorandom numer with this seed. Since the only the mantissa of <code><var>x</var></code> is used, any two values whose ratio is a power of 2 will produce the same seed. Note that this procedure for generating a new seed differs from that used by [RANDOMIZE](#RANDOMIZE).
+
+#### Notes
+* SE Basic IV's `RND` function produces different random numbers from Microsoft BASIC.
+* It is a very poor random number generator. `RND` should not be used for cryptography, scientific simulations or anything else remotely serious.
+
+#### Errors
+* <code><var>x</var></code> has a string value: <samp>Type mismatch</samp>.
+	
+### SGN
+***
+<code><var>sign</var> <b>= SGN(</b><var>number</var><b>)</b></code>
+
+Returns the sign of <code><var>number</var></code>: `1` for positive, `0` for zero and `-1` for negative.
+
+#### Parameters
+<code><var>number</var></code> is a numeric expression.
+
+#### Errors
+<code><var>number</var></code> has a string value: <samp>Type mismatch</samp>.
+SIN
+	
+### SIN
+***
+<code><var>sine</var> <b>= SIN(</b><var>angle</var><b>)</b></code>
+
+Returns the sine of <code><var>angle</var></code>.
+
+#### Parameters
+<code><var>angle</var></code> is a numeric expression giving the angle in radians.
+
+#### Errors
+<code><var>angle</var></code> has a string value: <samp>Type mismatch</samp>.
+	
+### SQR
+***
+<code><var>root</var> <b>= SQR(</b><var>number</var><b>)</b></code>
+
+Returns the square root of <code><var>number</var></code>.
+
+#### Parameters
+<code><var>number</var></code> is a numeric expression.
+
+#### Errors
+<code><var>number</var></code> has a string value: <samp>Type mismatch</samp>
+	
+### STR$
+***
+<code><var>repr</var> <b>= STR$(</b><var>number</var><b>)</b></code>
+
+Returns the string representation of <code><var>number</var></code>.
+
+#### Parameters
+<code><var>number</var></code> is a numeric expression.
+
+#### Errors
+<code><var>number</var></code> has a string value: <samp>Type mismatch</samp>.
+
+### TAN
+***
+<code><var>tangent</var> <b>= TAN(</b><var>angle</var><b>)</b></code>
+
+Returns the tangent of <code><var>angle</var></code>.
+
+#### Parameters
+<code><var>angle</var></code> is a numeric expression giving the angle in radians.
+
+#### Errors
+<code><var>angle</var></code> has a string value: <samp>Type mismatch</samp>.
+
+### USR
+***
+<code><var>value</var> <b>= USR</b>[<var>n</var>]<b>(</b><var>expr</var><b>)</b></code>
+
+Calls a machine-code function and returns its return value.
+
+#### Parameters
+* <code><var>n</var></code> is a digit `<b>0</b> to <b>9</b>`.
+* <code><var>expr</var></code> is an expression.
+
+#### Errors
+<code><var>n</var></code> is not a digit `[0 to 9]`: <samp>Syntax error</samp>.
+VAL
+	
+### VAL
+***
+<code><var>value</var> <b>= VAL(</b><var>string</var><b>)</b></code>
+
+Returns the numeric value of the string expression <code><var>string</var></code>. Parsing stops as soon as the first character is encountered that cannot be part of a number. If no characters are parsed, `VAL` returns zero. See the section on [numeric literals](#Numeric-literals) for the recognised number formats.
+
+#### Notes
+Spaces before a number are ignored: `VAL(" 10")` returns `10`. But unlike Microsoft BASIC, spaces inside a number are not ignored.
+
+#### Errors
+<code><var>string</var></code> has a number value: <samp>Type mismatch</samp>.
+
+### VAL$
+***
+<code><var>repr</var> <b>= VAL$(</b><var>string</var><b>)</b></code>
+
+Evaluates a <code><var>string</var></code> as a string expression. For example
+
+```
+10 INPUT a$, x$
+20 PRINT VAL$ a$
+```
+The string value assigned to `a$` should be an expression using `x$`. For example, `"x$+x$"`. A string value is then assigned to `x$`, for example `"yo"`. `VAL$` strips the quotes of the value of `a$` to get `x$+x$` and evaluates it using the value assigned to `x$` displaying the result `yoyo`.
+
+#### Notes
+This function is not present in Microsoft BASIC. It is seldom used and may be removed in a future release.
 
 ## Statements
 ### `BLOAD`
