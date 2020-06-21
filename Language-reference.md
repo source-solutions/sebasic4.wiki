@@ -452,7 +452,7 @@ This function is not present in Microsoft BASIC. It is seldom used and may be re
 ## Statements
 ### BLOAD
 ***
-<code><b>BLOAD</b> <var>file_spec</var> [<b>,</b> <var>offset</var>]</code>
+<code><b>BLOAD</b> <var>file_spec</var> <b>,</b> <var>offset</var></code>
 
 Loads a memory image file into memory.
 
@@ -497,7 +497,7 @@ Executes a machine language subroutine.
 #### Errors
 * <code><var>address_var</var></code> is a string variable: <samp>Type mismatch</samp>.
 * <code><var>address_var</var></code> is a literal: <samp>Syntax error</samp>.
-    </ul>
+
 ### CHDIR
 ***
 <code><b>CHDIR</b> <var>dir_spec</var></code>
@@ -985,8 +985,7 @@ Iterates a <code>FOR to NEXT</code> loop: increments the loop variable and jumps
 #### Errors
 * No <code>FOR</code> statement is found to match the <code>NEXT</code> statement and variables: <samp>NEXT without FOR</samp>.
 * <code><var>var_0</var>, <var>var_1</var>, ...</code> are string variables: <samp>NEXT without FOR</samp>.
-* The (implicit or explicit) loop variable is an integer variable and is taken outside the range <code>[-32768, 32767]</code> when incremented after the final iteration: <samp>Overflow</samp> . </li>
-</ul>
+* The (implicit or explicit) loop variable is an integer variable and is taken outside the range <code>[-32768, 32767]</code> when incremented after the final iteration: <samp>Overflow</samp>.
 
 ### ON ERROR
 ***
@@ -1215,15 +1214,16 @@ Executes a program. Existing variables will be cleared and any program in memory
 
 ### SAVE
 ***
-<code><b>SAVE</b> <var>file_spec</var> [<b>,</b> {<b>A</b>|<b>P</b>}]</code>
+<code><b>SAVE</b> <var>file_spec</var> </code>
 
 Stores the current program in a file.
-* If <code><b>,A</b></code> is specified, the program will be saved in plain text format.
-* If <code><b>,P</b></code> is specified, the program will be saved in <a href="#protected-file-format">protected format</a>. When a protected program is loaded in Microsoft BASIC, it cannot be <code>LIST</code>ed or <code>SAVE</code>d in non-protected format.
-* If neither is specified, the program will be saved in <a href="#tokenised-file-format">tokenised format</a>.
 
 #### Parameters
-* The string expression <code><var>file_spec</var></code> is a valid [file specification](#file-specification) indicating the file to store to.    </ul>
+The string expression <code><var>file_spec</var></code> is a valid [file specification](#file-specification) indicating the file to store to.
+
+#### Notes
+In Microsofr BASIC you can append `, A` to save the file in plain text or `, P` to save a protected listing. Otherwise the file is saved in tokenized format. Currently in SE Basic IV the file is always saved in tokenized format, but in a future release this will be changed to plain text.
+
 #### Errors
 * <code><var>file_spec</var></code> has a number value: <samp>Type mismatch</samp>.
 * <code><var>file_spec</var></code> is an empty string: <samp>Bad file number</samp>.
