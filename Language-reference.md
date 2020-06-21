@@ -1098,7 +1098,7 @@ Code point | Control character | Effect
 `$1E` | _`RS`_ | Move the cursor one row up.
 `$1F` | _`US`_ | Move the cursor one row down.
 
-__Note__: In SE Basic IV, this is not yet fully implemented and some code points do not match.
+__Note__: In SE Basic IV, anything after PRINT CHR$(12) is not printed.
 
 Expressions can optionally be separated by one or more of the following keywords:
 
