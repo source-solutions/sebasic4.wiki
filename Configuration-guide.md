@@ -3,7 +3,7 @@ SE Basic IV can be configured using an optional `CONFIG.SYS` file in the `/SYSTE
 The config file currently supports three settings:
 
 * `cp`: code page (2K bitmap font file)
-* `kb`: keyboard (4K or 16K keymap file depending on hardware version)
+* `kb`: keyboard (4K or 16K keymap file depending on Uno hardware version)
 * `ln`: language (576 byte message file with required code page in file name)
 * `sc`: scan-doubler control (Uno hardware specific)
 
