@@ -5,6 +5,7 @@ The config file currently supports three settings:
 * `cp`: code page (2K bitmap font file)
 * `kb`: keyboard (4K or 16K keymap file depending on hardware version)
 * `ln`: language (576 byte message file with required code page in file name)
+* `sc`: scan-doubler control (Uno hardware specific)
 
 #### Example: Spanish language / Western European code page / V4 US keyboard enabled
 ```
@@ -111,4 +112,9 @@ cp=1252-EUW
 
 ## US v4
 kb=USV4
+
+
+### scandoubler setting (default is on)
+
+# sc=off
 ```
