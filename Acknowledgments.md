@@ -1,5 +1,6 @@
 * [Contributors](#Contributors)
   * [Development led by](#Development-led-by)
+  * [Testing](#Testing)
   * [Bug fixes and guidance](#Bug-fixes-and-guidance)
   * [Localization](#Localization)
   * [Chloe 280SE project sponsors](#Chloe-280SE-project-sponsors)
@@ -18,6 +19,10 @@ SE Basic IV would not exist without those contributing code, reporting bugs, sen
 
 ### Development led by
 * __Source Solutions, Inc.__
+
+### Testing
+* __Chris Young__
+* __Eduardo Llana Ugalde__
 
 ### Bug fixes and guidance
 * __Daniel Nagy__
