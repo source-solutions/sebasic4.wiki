@@ -186,19 +186,19 @@ In normal operation, the 64-bit address space is used as follows:
 
 The framebuffer is stored outside main RAM. In 80 column mode it is used as follows:
 ```
-$FFFF +---------------+ 65535
-      | font          |
-$F800 +---------------+ 63488
-      | odd columns   |
-$E000 +---------------+ 57344
-      | palette       |
-$DFC0 +---------------+ 57280
-      | temp stack    |
-$DF80 +---------------+ 57216
-      | character map |
-$D800 +---------------+ 55296
-      | even columns  |
-$C000 +---------------+ 49152
+$FFFF ┬───────────────┬ 65535
+      │ font          │
+$F800 ┼───────────────┼ 63488
+      │ odd columns   │
+$E000 ┼───────────────┼ 57344
+      │ palette       │
+$DFC0 ┼───────────────┼ 57280
+      │ temp stack    │
+$DF80 ┼───────────────┼ 57216
+      │ character map │
+$D800 ┼───────────────┼ 55296
+      │ even columns  │
+$C000 ┴───────────────┴ 49152
 ```
 In 40 column mode the bitmap is stored in the `even columns` area and the attribute map is stored in the `odd columns` area.
 
