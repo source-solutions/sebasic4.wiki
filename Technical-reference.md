@@ -165,22 +165,21 @@ Key | Code | Notes
 In normal operation, the 64-bit address space is used as follows:
 
 ```
-+-----+-------+-----------+-------------+----+---------+-----------+----+--------------------+---+...
-| ROM | BASIC | System    | Channel     | 0x | BASIC   | Variables | 0x | Command or program | N |
-|     | (RAM) | Variables | Information | 80 | Program |           | 80 | line being entered | L |
-+-----+-------+-----------+-------------+----+---------+-----------+----+--------------------+---+...
-^     ^       ^           ^                  ^         ^                ^
-|     |       |           |                  |         |                |
-0   $4000   $5BB9       CHANS               PROG      VARS            ELINE
+┌─────┬───────┬───────────┬─────────────┬───┬─────────┬───────────┬───┬────────────────────┬───┬∙∙∙
+│ ROM │ BASIC │ System    │ Channel     │ 8 │ BASIC   │ Variables │ 8 │ Command or program │ N │
+│     │ (RAM) │ Variables │ Information │ 0 │ Program │           │ 0 │ line being entered │ L │
+├─────┼───────┼───────────┼─────────────┴───┼─────────┼───────────┴───┼────────────────────┴───┴∙∙∙
+↑     ↑       ↑           ↑                 ↑         ↑               ↑
+│     │       │           │                 │         │               │
+0   $4000   $5BB9       CHANS              PROG      VARS           ELINE
 
-...+----+-------+---+------------+------------+-------+---------+-------+---+----+
-   | 0x | INPUT | N | Temporary  | Calculator | Spare | Machine | GOSUB | ? | 0x |
-   | 80 | Data  | L | Work Space | Stack      |       | Stack   | Stack |   | 3e |
-...+----+-------+---+------------+------------+-------+---------+-------+---+----+
-        ^                        ^            ^       ^                     ^    ^
-        |                        |            |       |                     |    |
-      WORKSP                   STKBOT       STKEND    SP CHANS          RAMTOP  PRAMT
-
+∙∙∙┬───┬───────┬───┬────────────┬────────────┬───────┬─────────┬───────┬───┬───┐
+   │ 8 │ INPUT │ N │ Temporary  │ Calculator │ Spare │ Machine │ GOSUB │ ? │ 3 │
+   │ 0 │ Data  │ L │ Work Space │ Stack      │       │ Stack   │ Stack │   │ E │
+∙∙∙┴───┼───────┴───┴────────────┼────────────┼───────┼─────────┴───────┴───┼───┤
+       ↑                        ↑            ↑       ↑                     ↑   ↑
+       │                        │            │       │                     │   │
+     WORKSP                   STKBOT       STKEND    SP                RAMTOP PRAMT
 ```
 
 ## Framebuffer
