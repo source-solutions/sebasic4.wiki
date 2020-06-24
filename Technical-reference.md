@@ -10,6 +10,7 @@
 * [System variables](#System-variables)
   * [Flags](#Flags)
 * [Programmable sound generator](#Programmable-sound-generator)
+* [I/O ports](#I/O-ports)
 
 ## Keyword tokens
 The final code points of the tokens have not yet been determined.
@@ -598,3 +599,43 @@ Note  Octave  Frequency  Period   Coarse  Fine   Frequency
  A#     8     7458.620      15       0     15    7389.375
  B      8     7902.133      14       0     14    7917.188
 ```
+
+## I/O ports
+
+Ports `$FC3B` and `$FD3B` are used to configure the ZX core. These ports provide access to up to 256 registers.
+* `$FC3B` (`64571`): __Register__. Write to select a regiser. Read to find last register selected. Note, when interrupts are enabled, SE Basic IV continually updates this register to read the keyboard.
+* `$FD3B` (`64827`): __Data__. The behavior of this port when reading and writing depends on the register selected.
+
+Register | Name | Access | Description 
+--- | --- | --- | --- 
+`$00` | MasterConf | Read/Write | 
+`$01` | MasterMapper | Read/Write |
+`$02` | FlashSPI | Read/Write |
+`$03` | FlashCS | Read/Write |
+`$04` | ScanCode | Read/Write |
+`$05` | KeyStat | Read/Write |
+`$06` | JoyConf | Read/Write |
+`$07` | KeyMap | Read/Write |
+`$09` | MouseData | Read/Write |
+`$0A` | MouseStatus | Read/Write |
+`$0B` | ScanDblCtrl | Read/Write |
+`$0C` | RasterLine | Read/Write |
+`$0D` | RasterCtrl | Read/Write |
+`$0E` | DevControl | Read/Write |
+`$0F` | DevCtrl2 | Read/Write |
+`$40` | RadasCtrl | Read/Write |
+`$41` | RadasOffset | Read/Write |
+`$42` | RadasPadding | Read/Write |
+`$43` | RadasPalBank | Read/Write |
+`$80` | HOffs48K | Read/Write |
+`$81` | VOffs48K | Read/Write |
+`$82` | HOffs128K | Read/Write |
+`$83` | VOffs128K | Read/Write |
+`$84` | HOffsPen | Read/Write |
+`$85` | VOffsPen | Read/Write |
+`$C0-$DF` | _reserved_ | Read/Write |
+`$FB` | AD724 | Read/Write |
+`$FC` | CoreAddr | Read/Write |
+`$FD` | CoreBoot | Write-only |
+`$FF` | CoreID | Read-only |
+
