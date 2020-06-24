@@ -66,9 +66,9 @@ SE Basic IV incorporates code derived from other projects, in particular:
 The Chloe 280SE hardware is based on the ZX Uno developed by:
 * __Antonio Villena__
 * __Don Superfo__
-* __Jordi Bayó__
+* __Jordi "Hark0" Bayó__
 * __Miguel Angel Rodríguez Jódar__
-* __Quest__
+* __Samuel "Quest" Baselga__
 
 ## Technical documentation
 Building SE Basic IV would have been impossible without the immense amounts of technical documentation that has been made available online. It has proven not to be feasible to compile a complete list of the documentation used. Many thanks to all those who make technical information freely available, and apologies to those whose contribution we have failed to acknowledge here.
