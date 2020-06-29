@@ -1,4 +1,5 @@
 * [Building applications](#Building-applications)
+  * [Creating PSG music](#Creating-PSG-music)
 * [Building SE Basic IV from source](#Building-SE-Basic-IV-from-source)
   * [Build prerequisites](#Build-prerequisites)
     * [Windows](#Windows)
@@ -32,6 +33,41 @@ The `RUN` command sets the stack pointer to `$6000`, loads the binary (`PRG` fil
 If the binary fails to load it restores the stack and falls back to BASIC. This means the binary can be up to 40K in length. The binary is then responsible for loading its own resources. The method for passing parameters to the app is to define a variable in BASIC.
 
 This approach has a number of advantages over the single executable file method. For example, with multi-lingual software, only the selected language resources need to be loaded. It is also easy to customize the app without the need to recompile it.
+
+## Creating PSG music
+
+The Chloe 280SE, and some other SE Basic IV target platforms, support a programmable sound generator (PSG) with six channels. While it is possible to drive this chip directly, it is usually more convenient to use a tracker program. Two such programs are available, both with cross-platform support:
+
+* Arkos Tracker II(http://www.julien-nevo.com/arkostracker/)
+* Vortex Tracker II(https://bitbucket.org/ivanpirog/vortextracker/downloads/)
+
+Unless you are already experienced with Vortex, we recommend using Arkos. For more information, refer to the [manual](http://www.julien-nevo.com/arkostracker/index.php/user-interface-overview/).
+
+### Song properties
+1. Select __Edit__ > __Song properties__.
+2. In the __Replay rate__ section, select the __Custom (Hz)__ check box and enter `60` in the box.
+3. In the PSG section, ensure the PSG count is `2`. You may need to click __Add PSG__ to add a second PSG or click __X__ to remove unwanted PSGs.
+4. For each PSG, click __Edit__ to edit the PSG properties:
+   1. In the __PSG type__ section, select the __YM (Atari ST)__ check box.
+   2. In the __Reference frequency__ section, ensure the __440 Hz__ check box is selected.
+   3. In the __Master clock__ section, select the __1750000 Hz (Pentagon 128)__ check box.
+   4. Ensure the __Sample player frequency__ is set to `11025`.
+   5. From the __Pan__ menu, select the speaker that each channel should go to. For example, selecting `ABC` would send the first channel (`A`) to the left speaker, the second channel (`B`) to both speakers and the third channel (`C`) to the right speaker. Whereas selecing `Left` would send all the channels to the left speaker. This only affects playback in Arkos. You must also configure panning on the Chloe 280SE before you play back the tune.
+   6. Click `OK` to finish editing the PSG settings.
+5. Click `OK` to finish editing the song properties.
+
+### Export a song
+Six channels tunes are only supported in the `AKY` format:
+1. Select __File__ > __Export__ > __Export as AKY__.
+2. Select a subsong from the menu. If there is only one subsong this will be `Main`.
+3. Ensure both PSG check boxes (__1_ and __2__) are seleted.
+4. Select the __Generate configuration file for players__ check box.
+5. In the __Export as__ section, select the __source file__ check box.
+6. (Optional) Enter an __ASM labels prefix__.
+7. Cleear the __Encode to address__ check box.
+8. Click __Export__.
+9. Navigate to your project folder.
+10. Enter a __File name__ and click __Save__.
 
 # Building SE Basic IV from source
 
