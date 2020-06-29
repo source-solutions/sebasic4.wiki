@@ -1,5 +1,6 @@
 * [Build applications](#Build-applications)
   * [Create PSG music](#Create-PSG-music)
+  * [Encode DAC audio](#Encode-DAC-audio)
 * [Build SE Basic IV from source](#Buil-SE-Basic-IV-from-source)
   * [Build prerequisites](#Build-prerequisites)
     * [Windows](#Windows)
@@ -68,6 +69,16 @@ Six channels tunes are only supported in the `AKY` format:
 8. Click __Export__.
 9. Navigate to your project folder.
 10. Enter a __File name__ and click __Save__.
+
+## Encode DAC audio
+The Chloe 280SE includes two digital to analog converters (DACs). You can use these to play samples:
+* Encoding: Unsigned PCM
+* Channels: 1 @ 8-bit
+* Sample rate: variable (15350Hz recommended)
+
+The easiest way to convert audio to this format is with the cross-platform command line tool [SoX - Sound eXchange](https://sourceforge.net/projects/sox/).
+
+For example: `./sox input.wav -b8 -r15350 -c1 output.wav`
 
 # Build SE Basic IV from source
 
