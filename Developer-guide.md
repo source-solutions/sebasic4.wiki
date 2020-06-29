@@ -2,7 +2,7 @@
   * [Create PSG music](#Create-PSG-music)
   * [Encode DAC audio](#Encode-DAC-audio)
   * [Encode MVZ video](#Encode-MVZ-video)
-  * [Convert images to SCR format)(#Convert-images-to-SCR-format)
+  * [Convert images to SCR format](#Convert-images-to-SCR-format)
 * [Build SE Basic IV from source](#Buil-SE-Basic-IV-from-source)
   * [Build prerequisites](#Build-prerequisites)
     * [Windows](#Windows)
