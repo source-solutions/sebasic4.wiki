@@ -97,6 +97,15 @@ There are two platform-specific GUI tools you can use to convert to this and oth
 * On Linux you can use [SCRplus](https://github.com/avian2/scrplus).
 * On Windows you can use [Image2ULAplus](http://zx-modules.de/?page_id=83).
 
+On macOS, you can try compiling SCRplus from source. Use [Homebrew](https://brew.sh/) to install the dependencies:
+```
+brew install gtk
+brew install sdl
+```
+And then download the project and use `make`. We couldn't get the GUI app to build, but we managed to build the command line tool after we fixed the reported errors (change `fabs` to `abs` and `%hhu` to `%u`).
+
+You can use it with `./scrplus +U +t < input.png > output.scr`. For more information, see the (documenation)[https://github.com/avian2/scrplus/blob/master/README].
+
 # Build SE Basic IV from source
 
 SE Basic IV is developed using [Git](https://git-scm.com/) source control and the [VScode]() text editor on [Debian](https://www.debian.org/), [macOS](https://www.apple.com/macos/) and [Windows](https://www.microsoft.com/windows/) and hosted on [GitHub](https://github.com/). Documentation depends on [Markdown](https://pypi.python.org/pypi/Markdown).
