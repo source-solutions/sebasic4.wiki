@@ -60,7 +60,7 @@ Unless you are already experienced with Vortex, we recommend using Arkos. For mo
 Six channels tunes are only supported in the `AKY` format:
 1. Select __File__ > __Export__ > __Export as AKY__.
 2. Select a subsong from the menu. If there is only one subsong this will be `Main`.
-3. Ensure both PSG check boxes (__1_ and __2__) are seleted.
+3. Ensure both PSG check boxes (__1__ and __2__) are seleted.
 4. Select the __Generate configuration file for players__ check box.
 5. In the __Export as__ section, select the __source file__ check box.
 6. (Optional) Enter an __ASM labels prefix__.
