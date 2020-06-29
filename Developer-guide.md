@@ -55,7 +55,11 @@ Unless you are already experienced with Vortex, we recommend using Arkos. For mo
    2. In the __Reference frequency__ section, ensure the __440 Hz__ check box is selected.
    3. In the __Master clock__ section, select the __1750000 Hz (Pentagon 128)__ check box.
    4. Ensure the __Sample player frequency__ is set to `11025`.
-   5. From the __Pan__ menu, select the speaker that each channel should go to. For example, selecting `ABC` would send the first channel (`A`) to the left speaker, the second channel (`B`) to both speakers and the third channel (`C`) to the right speaker. Whereas selecing `Left` would send all the channels to the left speaker. This only affects playback in Arkos. You must also configure panning on the Chloe 280SE before you play back the tune.
+   5. From the __Pan__ menu, select `ACB`. If you choose a different setting You must also configure panning on the Chloe 280SE before you play back the tune. This is goverend by port `$F7` (AaBbCcDd):
+      * 10 - pan left
+      * 11 - pan center
+      * 01 - pan right
+      * 00 - mute
    6. Click `OK` to finish editing the PSG settings.
 5. Click `OK` to finish editing the song properties.
 
