@@ -97,6 +97,9 @@ There are two platform-specific GUI tools you can use to convert to this and oth
 * On Linux you can use [SCRplus](https://github.com/avian2/scrplus).
 * On Windows you can use [Image2ULAplus](http://zx-modules.de/?page_id=83).
 
+__Note__: With SCRplus, the attributes will be in serial (MLT) order and must be changed to the same order as the bitmap (SCR) to display the image correctly.
+
+### macOS
 On macOS, you can try compiling SCRplus from source. Use [Homebrew](https://brew.sh/) to install the dependencies:
 ```
 brew install gtk
