@@ -2,7 +2,7 @@
   * [Create PSG music](#Create-PSG-music)
   * [Encode DAC audio](#Encode-DAC-audio)
   * [Encode MVZ video](#Encode-MVZ-video)
-  * [Convert images to SCR format](#Convert-images-to-SCR-format)
+  * [Encode SCR images](#Encode-SCR-images)
 * [Build SE Basic IV from source](#Buil-SE-Basic-IV-from-source)
   * [Build prerequisites](#Build-prerequisites)
     * [Windows](#Windows)
@@ -85,10 +85,12 @@ For example: `./sox input.wav -b8 -r15350 -c1 output.wav`
 ## Encode MVZ video
 Miguel Angel Rodríguez Jódar has createad a video player for the Uno's DMA. It combines audio in a format suitable for playback over the DAC with mono 256 x 192 pixel images that can be displayed in low res mode. To create an MVZ file you must extract the audio and individual frames from a video. The easiest way to do this is with the cross-platform command-line tool [Ffmpeg](https://ffmpeg.org/). To extract the audio use `ffmpeg -i input.mp4 output.wav`. You can then convert the audio to the required format with [SoX](#Encode-DAC-audio). To extract the video use `./ffmpeg -i input.mp4 -pix_fmt monob -vf "vflip, scale=256:192" mvz%04d.bmp`. You can experiment with other filters.
 
-## Convert images to SCR format
-The highest quality legacy video mode supported by the Chloe 280SE is:
-* 256x192 pixels
-* 8x1 attributes
+## Encode SCR images
+Images that use the Chloe 280SE's legacy video formats can be encoded as SCR images.
+
+The highest quality legacy color video mode is:
+* 256 x 192 pixels
+* 8 x 1 attributes
 * 64 colors (from a palette of 256).
 
 There are two platform-specific GUI tools you can use to convert to this and other resolutions supported by the SCR format:
