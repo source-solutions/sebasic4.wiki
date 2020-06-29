@@ -43,7 +43,7 @@ The Chloe 280SE, and some other SE Basic IV target platforms, support a programm
 
 Unless you are already experienced with Vortex, we recommend using Arkos. For more information, refer to the [manual](http://www.julien-nevo.com/arkostracker/index.php/user-interface-overview/).
 
-### Song properties
+### Configure song properties
 1. Select __Edit__ > __Song properties__.
 2. In the __Replay rate__ section, select the __Custom (Hz)__ check box and enter `60` in the box.
 3. In the PSG section, ensure the PSG count is `2`. You may need to click __Add PSG__ to add a second PSG or click __X__ to remove unwanted PSGs.
