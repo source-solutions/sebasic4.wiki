@@ -38,8 +38,8 @@ This approach has a number of advantages over the single executable file method.
 
 The Chloe 280SE, and some other SE Basic IV target platforms, support a programmable sound generator (PSG) with six channels. While it is possible to drive this chip directly, it is usually more convenient to use a tracker program. Two such programs are available, both with cross-platform support:
 
-* Arkos Tracker II(http://www.julien-nevo.com/arkostracker/)
-* Vortex Tracker II(https://bitbucket.org/ivanpirog/vortextracker/downloads/)
+* [Arkos Tracker II](http://www.julien-nevo.com/arkostracker/)
+* [Vortex Tracker II](https://bitbucket.org/ivanpirog/vortextracker/downloads/)
 
 Unless you are already experienced with Vortex, we recommend using Arkos. For more information, refer to the [manual](http://www.julien-nevo.com/arkostracker/index.php/user-interface-overview/).
 
