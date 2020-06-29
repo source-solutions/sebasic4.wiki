@@ -104,7 +104,7 @@ brew install sdl
 ```
 And then download the project and use `make`. We couldn't get the GUI app to build, but we managed to build the command line tool after we fixed the reported errors (change `fabs` to `abs` and `%hhu` to `%u`).
 
-You can use it with `./scrplus +U +t < input.png > output.scr`. For more information, see the (documenation)[https://github.com/avian2/scrplus/blob/master/README].
+You can use it with `./scrplus +U +t < input.png > output.scr`. For more information, see the [documenation](https://github.com/avian2/scrplus/blob/master/README).
 
 # Build SE Basic IV from source
 
