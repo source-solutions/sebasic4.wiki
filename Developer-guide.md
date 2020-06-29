@@ -1,6 +1,6 @@
-* [Building applications](#Building-applications)
-  * [Creating PSG music](#Creating-PSG-music)
-* [Building SE Basic IV from source](#Building-SE-Basic-IV-from-source)
+* [Build applications](#Build-applications)
+  * [Create PSG music](#Create-PSG-music)
+* [Build SE Basic IV from source](#Buil-SE-Basic-IV-from-source)
   * [Build prerequisites](#Build-prerequisites)
     * [Windows](#Windows)
     * [iOS](#iOS)
@@ -17,7 +17,7 @@
 
 ***
 
-# Building applications
+# Build applications
 
 Applications are stored as a collection of files and folders within a folder in a top-level folder called `PROGRAMS`. Application names can be any length and contain any valid FAT32 filename character (including space). In SE Basic IV 4.2, applications are launched with `RUN "MY APP NAME"`. The application name is truncated to derive the folder and binary filenames and spaces are converted to underscores.
 ```
@@ -34,7 +34,7 @@ If the binary fails to load it restores the stack and falls back to BASIC. This 
 
 This approach has a number of advantages over the single executable file method. For example, with multi-lingual software, only the selected language resources need to be loaded. It is also easy to customize the app without the need to recompile it.
 
-## Creating PSG music
+## Create PSG music
 
 The Chloe 280SE, and some other SE Basic IV target platforms, support a programmable sound generator (PSG) with six channels. While it is possible to drive this chip directly, it is usually more convenient to use a tracker program. Two such programs are available, both with cross-platform support:
 
@@ -69,7 +69,7 @@ Six channels tunes are only supported in the `AKY` format:
 9. Navigate to your project folder.
 10. Enter a __File name__ and click __Save__.
 
-# Building SE Basic IV from source
+# Build SE Basic IV from source
 
 SE Basic IV is developed using [Git](https://git-scm.com/) source control and the [VScode]() text editor on [Debian](https://www.debian.org/), [macOS](https://www.apple.com/macos/) and [Windows](https://www.microsoft.com/windows/) and hosted on [GitHub](https://github.com/). Documentation depends on [Markdown](https://pypi.python.org/pypi/Markdown).
 
@@ -100,7 +100,6 @@ It is not possible to build on iOS but it is possible to edit the source with _T
 You can add Z80 syntax highlighting to _Textastic_ by using a _Sublime 3_ [plugin](https://github.com/psbhlw/sublime-text-z80asm) and [copying](https://www.textasticapp.com/v7/manual/managing_files/local_files_icloud.html) it to a folder called  `#Textastic` in  `Local Files`.
 
 ## Components
-
 The firmware comprises:
 
 * __BOOT__: A small program that initializes the hardware and copies the font and parts of the BASIC and DOS programs to the required locations in memory.
@@ -108,7 +107,6 @@ The firmware comprises:
 * __OS__: A 16K program that provides an interface between the BIOS and MMC media.
 
 ## Binary structure
-
 The binaries are contained in three ROM files:
 
 * __0__: First 8K of OS.
@@ -116,7 +114,6 @@ The binaries are contained in three ROM files:
 * __2__: First 16K of BASIC.
 
 ## Boot sequence
-
 From a cold start:
 
 * ROM-__0__ is selected.
@@ -134,7 +131,6 @@ From a cold start:
   2. Copyright message is displayed and the user is prompted for input.
 
 # X80 pseudo op-codes
-
 X80 is an unofficial name for the virtual floating-point unit originally implemented in T/S1000 BASIC and subsequently used in SE Basic IV.
 
 Because the original names of the calculator op-codes are unknown, the X80 specification defines its own, based loosely on those used by the Intel 8087 and the Motorola 68881. All X80 instructions start with an `F`. You can add the instructions to assemblers that support macros, for example:
