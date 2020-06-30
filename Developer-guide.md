@@ -5,6 +5,7 @@
   * [Encode SCR images](#Encode-SCR-images)
 * [Build SE Basic IV from source](#Buil-SE-Basic-IV-from-source)
   * [Build prerequisites](#Build-prerequisites)
+    * [macOS](#macOS)
     * [Windows](#Windows)
     * [iOS](#iOS)
   * [Components](#Components)
