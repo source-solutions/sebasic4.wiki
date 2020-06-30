@@ -131,6 +131,10 @@ These steps are valid for Linux, macOS and Windows:
 
 You can now use the build scripts within Visual Studio Code to build the project.
 
+### macOS
+
+The Universal Mac/Windows application must be compressed on a Mac. Copy the `ChloeVM` application into a folder called `ChloeVM`. From the __Terminal__, navigate to the `ChloeVM` folder and enter `zip -r ChloeVM.zip . -x ".*" -x "__MACOSX"`. This creates a file suitable for distribution to Mac and Windows users that preserves the UNIX file permisisons.
+
 ### Windows 
 
 The API reference requires Perl, which is not included with Windows:
