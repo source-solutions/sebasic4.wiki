@@ -917,15 +917,12 @@ If <code>,R</code> is specified, keeps all data files open and runs the specifie
 
 ### LOCATE
 ***
-<code><b>LOCATE</b> [<var>row</var>] [<b>,</b> [<var>col</var>] [<b>,</b> [<var>cursor_visible</var>] [<b>,</b> [<var>start_line</var>] [<b>,</b> [<var>stop_line</var>] [<b>,</b>]]]]]</code>
+<code><b>LOCATE</b> [<var>row</var>] <b>,</b> [<var>col</var>]</code>
 
-Positions the cursor at <code><var>row</var></code>, <code><var>col</var></code> on the screen and changes the cursor shape and visibility. <code><var>cursor_visible</var></code> may be 0 or 1. If <code><var>cursor_visible</var></code> is 0, it makes the cursor invisible; if it is 1, makes the cursor visible. This works only while a program is running.  The cursor shape is adjusted  within a character cell to start from <code><var>start_line</var></code> and end on <code><var>end_line</var></code> where <code><var>start_line</var></code> and <code><var>end_line</var></code> are in <code>[0 to 31]</code>. If <code><var>start_line</var></code> or <code><var>end_line</var></code> is greater than the character cell height (15), substitute 15.
+Set the next print position to <code><var>row</var></code>, <code><var>col</var></code> on the screen. 
 
 #### Notes
-* On emulated VGA cards, the cursor shape parameters are interpreted in a complicated way that is intended to maintain functional compatibility with CGA.
-* In Microsoft BASIC, cursor shape is preserved after pressing <kbd>Ins</kbd> twice. The insert-mode cursor is different from the usual half-block. In SE Basic IV, insert mode resets the cursor shape to default.
-* Cursor shape and visibility options have no effect in graphics mode.
-* Locate accepts a 5th comma at the end, which is ignored.
+* In Microsoft BASIC, the cursor can be displayed or made invisible and its shape can be changed. This is not supported in SE Basic IV.
 
 #### Errors
 * Any parameter has a string value: <samp>Type mismatch</samp>.
