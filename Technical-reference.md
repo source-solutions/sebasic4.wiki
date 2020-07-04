@@ -10,7 +10,7 @@
 * [System variables](#System-variables)
   * [Flags](#Flags)
 * [Programmable sound generator](#Programmable-sound-generator)
-* [I/O ports](#I/O-ports)
+* [I/O ports](#IO-ports)
 
 ## Keyword tokens
 The final code points of the tokens have not yet been determined.
