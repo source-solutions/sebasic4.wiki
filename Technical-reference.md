@@ -12,6 +12,7 @@
 * [Programmable sound generator](#Programmable-sound-generator)
 * [DMA](#DMA)
 * [I/O ports](#IO-ports)
+* [Accessing extended RAM](#accessing-extended-ram)
 
 ## Keyword tokens
 The final code points of the tokens have not yet been determined.
