@@ -725,27 +725,27 @@ In run mode, a total of 256K RAM is directly available to the user. This compris
 
 The memory map of SE Basic IV on boot is:
 ```
-0xffff +--------+--------+--------+--------+--------+--------+--------+--------+
-       | Bank 0 | Bank 1 | Bank 2 | Bank 3 | Bank 4 | Bank 5 | Bank 6 | Dock   |
-       |        |        |        |        |        |        |        | 6-7    |
-       |        |        |        |        |        |        |        |        |
-       |        |        |        |        |        |        |        |        |
-0xc000 +--------+--------+--------+--------+--------+--------+--------+--------+
-       | Dock   |        Any one of these pages may be switched in.
-       | 4-5    |
-       |        |
-       |        |
-0x8000 +--------+
-       | Dock   |
-       | 2-3    |
-       |        |
-       |        |
-0x4000 +--------+
-       | ROM 1  |
-       |        |
-       |        |
-       |        |
-0x0000 +--------+
+$ffff +--------+--------+--------+--------+--------+--------+--------+--------+
+      | Bank 0 | Bank 1 | Bank 2 | Bank 3 | Bank 4 | Bank 5 | Bank 6 | Dock   |
+      |        |        |        |        |        |        |        | 6-7    |
+      |        |        |        |        |        |        |        |        |
+      |        |        |        |        |        |        |        |        |
+$c000 +--------+--------+--------+--------+--------+--------+--------+--------+
+      | Dock   |        Any one of these pages may be switched in.
+      | 4-5    |
+      |        |
+      |        |
+$8000 +--------+
+      | Dock   |
+      | 2-3    |
+      |        |
+      |        |
+$4000 +--------+
+      | ROM 1  |
+      |        |
+      |        |
+      |        |
+$0000 +--------+
 ```
 
 To select `Bank 0 to 6` write to port `#7FFD`:
