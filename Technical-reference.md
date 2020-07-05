@@ -704,7 +704,7 @@ INT | 0 | 0 | 0 | 0 | DISVINT | ENARINT | LINE8
 
 * `INT` (read only): It is worth 1 for 32 clock cycles from the moment the raster interrupt is triggered. Available even if interrupts are not enabled. It is not available if `ENARINT` is `0`.
 * `DISVINT`: When set to `1`, switches off vertical delay masking interrupts (the original ones from the ULA). Set to `0` after a reset.
-* ENARINT: Set to `1` to enable masking interrupts per raster line. Set to `0` after a reset.
+* `ENARINT`: Set to `1` to enable masking interrupts per raster line. Set to `0` after a reset.
 * `LINE8`: Bit `8` of `RasterLine`.
 
 #### `$0E` DevControl `R/W`
