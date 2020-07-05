@@ -966,6 +966,7 @@ In Boot mode the default memory map is as follows:
        | ROM    |
        |        |
 0x0000 +--------+
+```
 
 The value written to `UnoMapper` is as follows:
 
