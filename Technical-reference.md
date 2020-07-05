@@ -891,6 +891,9 @@ It is set to `%00010000` on cold start. It is unaffected by a hard or soft reset
 #### `$07` KeyMap `R/W`
 When read, returns the next byte of the key map (4KB in the current core, 16KB in earlier cores). When written replaces the next byte of the key map. The pointer is reset to `0` after a reset, a write to the `#FC3B` register or when the key map is terminated. A key map can be loaded at boot time by specifying it in the `CONFIG.SYS` file.
 
+#### `$08` NMIevent `R/W`
+Deprecated.
+
 #### `$09` MouseData `R/W`
 Read to obtain the last PS/2 data from the mouse. Written to send commands to the mouse. For example, to initialize the mouse, the value `$F4` must be sent to this register.
 
