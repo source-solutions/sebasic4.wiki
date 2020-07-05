@@ -617,6 +617,48 @@ Note  Octave  Frequency  Period   Coarse  Fine   Frequency
  B      8     7902.133      14       0     14    7917.188
 ```
 
+## DMA
+
+The DMA engine can do these types of transfer:
+* Memory to memory (both using incrementing addresses)
+* Memory to I/O (memory address incrementing)
+* I/O to  memory (memory address incrementing)
+* I/O to I/O
+
+Like the CPU, the DMA can only access a 64K address. Any memory paging that affects the CPU also affects the DMA.
+
+It can operate in foreground, halting the main CPU during the transfer, or in the background, allowing the CPU to continue working (although slightly slower than usual).
+
+Two types of transfers are possible. Burst transfers move data as fast as possible, typically halting the CPU during transfer. Timed transfers move data at a specified rate, controlled by an onchip timer. Timed transfers are best suited for audio streaming directly from memory to DAC.
+
+Transfers can be retriggerable, or one time. When a retriggerable transfer ends, it automatically restarts from the beginning. One time transfers do not restart. Burst transfers cannot be retriggerable.
+
+For a non-CPU halting transfer, the DMA can be queried to return if a given source or destination address has been reached.
+
+The DMA does not trigger CPU interrutps.
+
+The DMA registers are part of the `Uno` group of registers. Port `#FC3B` selects the register to write to:
+
+* `$A0`: __DMActrl__ Control register. Reading it returns the last written value. A DMA transfer is initiated from the `stop` condition, by writing any value other than `0` into the `MODE` bits. Stopping and re-starting a DMA transfer does not resume it; it starts from the beginning.
+  * `D0-11: `MODE`:
+    * `00` DMA is stopped. You can stop a timed DMA at any time by writing `%00` to `MODE`.
+    * `01` Burst DMA transfer. CPU is halted during the transfer.
+    * `10` Timed DMA transfer.
+    * `11` Retrgerrable timed DMA transfer.
+  * `D2`: `DST`: `0` if destination address is memory. `1` if destination address is I/O.
+  * `D3`: `SRC`: `0` if source address is memory. `1` if source address is I/O.
+  * `D4`: `PROB`: `0` if address in `DMAprob` is related to source (read) memory address. `1` ifaddress in `DMAprob` is related to destination (write) memory address.
+  * `D5-7`: Reserved. Written and read as 0.
+* `$A1`: __DMAsrc__ Holds the source address for a memory-to-memory transfer, or memory-to-I/O transfer.
+Holds the I/O source address for a I/O-to-memory transfer, or I/O-to-I/O transfer. It requires two reads or two writes to transfer a little-endian 16-bit value to or from the register. The value of the register is not changed during or after a transfer.
+* `$A2`: __DMAdst__ Holds the I/O destination address for an I/O-to-memory transfer, or an I/O-to-I/O transfer. It requires two reads or two writes to transfer a little-endian 16-bit value to or from the register. The value of the register is not changed during or after a transfer.
+* `$A3`: __DMApre__ Holds the 16-bit preescaler value used to determine the frequency rate for a timed transfer. It requires two reads or two writes to transfer a little-endian 16-bit value to or from the register. The value of the register is not changed during or after a transfer. The actual rate is determined by these formula:
+  * Transfers per second = 28000000 / preescaler_value (for memory to memory transfers)
+  * Transfers per second = 3500000 / preescaler_value (for transfers involving some sort of I / O address)
+* `$A4`: __DMAlen__ Holds the transfer byte length. `0` means `65536` bytes to transfer. It requires two reads or two writes to transfer a little-endian 16-bit value to or from the register. The value of the register is not changed during or after a transfer.
+* `$A5`: __DMAprob__ Holds the 16-bit value that identifies the memory address involved in a DMA transfer (it can be a source or destination address). When the DMA reads from (if configured as a source address) or writes to (if configured as a destination address) this memory address, bit 7 of `DMAstat` is set. It requires two reads or two writes to transfer a little-endian 16-bit value to or from the register. The value of the register is not changed during or after a transfer.
+* `$A6`: __DMAstat__ (read-only) The status register currently uses only bit 7. It is set to `1` when `DMAprob` address is reached. Reading this register resets its value to `0`.
+
 ## I/O ports
 
 ### DAC
