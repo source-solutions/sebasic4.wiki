@@ -626,7 +626,7 @@ The DMA engine can do these types of transfer:
 * I/O to  memory (memory address incrementing)
 * I/O to I/O
 
-Like the CPU, the DMA can only access a 64K address. Any memory paging that affects the CPU also affects the DMA.
+Like the CPU, the DMA can only access a 64K address space. Any memory paging that affects the CPU also affects the DMA.
 
 It can operate in foreground, halting the main CPU during the transfer, or in the background, allowing the CPU to continue working (although slightly slower than usual).
 
