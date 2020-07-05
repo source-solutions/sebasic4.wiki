@@ -937,4 +937,71 @@ INT | 0 | 0 | 0 | 0 | DISVINT | ENARINT | LINE8
 #### `$FD` CoreBoot `WO`
 #### `$FF` CoreID `RO`
 
+## Accessing extended RAM
+The full 512K of RAM can only be accessed in Boot mode. This is extremely hazardous because RAM used by the system may be overwritten. However, in the worst case scenario it should be possible to restore the system using a cold restart.
 
+The full memory layout is as follows:
+![Memory](http://www.zxuno.com/wiki/images/d/df/Mapa_memoria_zxuno_core_spectrum.png)
+
+In Boot mode the default memory map is as follows:
+```
+0xffff +--------+
+       | SRAM   | Selected by UnoMapper
+       |        |
+       |        |
+       |        |
+0xc000 +--------+
+       | Bank 2 |
+       |        |
+       |        |
+       |        |
+0x8000 +--------+
+       | Bank 5 |
+       |        |
+       |        |
+       |        |
+0x4000 +--------+
+       | FPGA   |
+       | Boot   |
+       | ROM    |
+       |        |
+0x0000 +--------+
+
+The value written to `UnoMapper` is as follows:
+
+Byte | Value
+--- | ---
+`$00` | Home 0
+`$01` | Home 1
+`$02` | Home 2
+`$03` | Home 3
+`$04` | Home 4
+`$05` | Home 5 (shadow frame buffer)
+`$06` | Home 6
+`$07` | Home 7 (frame buffer)
+`$08` | Boot ROM
+`$09` | __BASIC ROM__
+`$0A` | -
+`$0B` | -
+`$0C` | __OS ROM__
+`$0D` | -
+`$0E` | -
+`$0F` | -
+`$10` | _OS RAM_ `0-1`
+`$11` | _OS RAM_ `2-3`
+`$12` | OS RAM `4-5`
+`$13` | OS RAM `6-7`
+`$14` | OS RAM `8-9`
+`$15` | OS RAM `10-11`
+`$16` | OS RAM `12-13`
+`$17` | OS RAM `14-15`
+`$18` | Ex `0-1`
+`$19` | Ex `2-3`
+`$1A` | Ex `4-5`
+`$1B` | Ex `6-7`
+`$1C` | Dock `0-1`
+`$1D` | Dock `2-3`
+`$1E` | Dock `4-5`
+`$1F` | Dock `6-7`
+
+Typically, you should not modify the contents of pages `$09`, `$0C`, `$10` and `$11`. If you are short of memory, you can safely use the __Boot ROM__ area, because it is only called on a hard reset which will restore the contents. Pages `4-15` of __OS RAM__ are not used by UnoDOS III and are safe to use. If you have already loaded all the data you require from disk and will make no futhere use of the OS, you can switch off the divMMC hardware and then use pages `$0C`, `$10` and `$11`. If your program makes no use of the service routines, you can use page `$09`.
