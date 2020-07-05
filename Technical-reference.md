@@ -650,11 +650,12 @@ The joystick I/O behavior is configurable. By default it read using port `#1F`
 * `D6`:
 * `D7`:
 
-
-
-
-
 ### MMU
+The bit pattern of the byte sent to port `#F4` sets which 8K pages of the shadow RAM are mapped over main RAM. For example, `%10000000` would page in chunk `7` at `$E000-$FFFF`. The `Ex` bank or `Dock` bank are selected with bit `7` of the `SCLD` register. By default this is `0` (`Dock`).
+
+By default, when shadow RAM is available, SE Basic IV sets the middle 32K of address space to be shadow RAM, effectively: `OUT ($F4), %00111100`. In normal operation you should not change this value. If you set the middle 32K of address space to be main RAM, then `Bank 5` (the shadow frame buffer) is paged from `$4000 to $7FFF` and `Bank 2` is paged from `$8000 to $BFFF`. Both those banks can be paged in at `$C000` using the [Paging](#Paging) register, and leaving the middle 32K as shadow RAM provides a contiguous 24K for code with 128K of pageable RAM in the top 16K of the address space.
+
+`Bank 0-6` can be selected using the [Paging](#Paging) register. `Bank 7` is reserved for the frame buffer, so to get all 128K you must set the top 16K to be shadow RAM, effectively: `OUT ($F4), %11111100`. Note, you should not attempt to write to the screen when the top 16K of shadow RAM is paged in, because it masks main RAM, rendering the frame buffer inaccessible.
 
 ### Paging
 In run mode, a total of 256K RAM is directly available to the user. This comprises 128K of Home RAM pageable in 16K chunks, and two 64K banks of shadow RAM (Dock and Ex banks) pageable in 8K chunks. The shadow RAM banks are mutually exclusive, so in practice it ie easier to use only one bank of shadow RAM. At boot, SE Basic IV sets the middle 32K of the address space to shadow RAM and sets the page at `$C000` to `Bank 0`. The frame buffer uses `Bank 7`, but the top 16K of shadow RAM can be paged in at `$C000` to provide a total of eight 16K RAM pages (128) in addition to the 24K of shadow RAM available from `$6000 to $BFFF`. Note, because shadow RAM masks main RAM, you must not attempt to write to the screen (`Bank 7`) if `Dock 6-7` is paged in at `$C000`. Also, writes to the screen will page in `Bank 7` to do the screen write and then set `Bank 0`, so you may need to reset the bank after writing to the screen.
