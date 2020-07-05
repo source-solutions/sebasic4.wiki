@@ -960,11 +960,30 @@ INT | 0 | 0 | 0 | 0 | DISVINT | ENARINT | LINE8
 * `LINE8`: Bit `8` of `RasterLine`.
 
 #### `$0E` DevControl `R/W`
+These control various device properties.
+
+D7 | D6 | D5 | D4 | D3 | D2 | D1 | D0
+---|---|---|---|---|---|---|---
+DISD | ENMMU | DIROMSEL1F | DIROMSEL7F | DI1FFD | DI7FFD | DITAY | DIAY
+
+* `DISD`: Set to `1` to switch off the SPI hardware interface for SD (divMMC). Uses ports `#1F`, `#3F`, `#E7` and `#EB`.
+* `ENMMU`: Set to `1` to enable the shadow RAM (horizontal MMU). Uses bit `7` of port `#FF`, port `#F4` is useda read from port `#FF` returns the last value written in it.
+* `DIROM1F`: The value of this bit is masked with the value of bit `2` of port `#1FFD`. When set to `1`, the value of bit `2` to of port `#1FFD` is always `0`.
+* `DIROM7F`: The value of this bit is masked with the value of bit `4` of port $ 7FFD. When set to `1`, the value of bit `4` of port `#7FFD` is always `0`.
+* `DI1FFD`: When set to `1` switches off +3 compatible paging. Uses port `#1FFD`. Always `1` when `DI7FFD` is `1`.
+* `DI7FFD`: Set to `1` to switch off 128 compatilbe paging system.
+* `DITAY`: Set to `1` to switch off PSG channels `D` to `F`. Always `1` when `DIAY` is `1`.
+* `DIAY`: Set to `1` to switch off PSG channels `A` to `C`.
+
 #### `$0F` DevCtrl2 `R/W`
-#### `$40` RadasCtrl `R/W`
-#### `$41` RadasOffset `R/W`
-#### `$42` RadasPadding `R/W`
-#### `$43` RadasPalBank `R/W`
+
+D7 | D6 | D5 | D4 | D3 | D2 | D1 | D0
+---|---|---|---|---|---|---|---
+
+
+#### `$40-43` Radastanian `R/W`
+The registers in this range control a very low resolution 16-color video mode that is not directly supported by SE Basic IV. For more details see the [ZX uno wiki](http://www.zxuno.com/wiki/index.php/ZX_Spectrum).
+
 #### `$80` HOffs48K `R/W`
 Screen horizontal centering adjustment value for 48 ULA.
 
