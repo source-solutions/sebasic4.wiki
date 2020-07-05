@@ -10,6 +10,7 @@
 * [System variables](#System-variables)
   * [Flags](#Flags)
 * [Programmable sound generator](#Programmable-sound-generator)
+* [DMA](#DMA)
 * [I/O ports](#IO-ports)
 
 ## Keyword tokens
