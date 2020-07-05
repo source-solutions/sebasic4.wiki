@@ -854,14 +854,38 @@ Values written to the port are sent to the SPI flash. Reading the port returns t
 It is set to `%00000000` on cold start. It is unaffected by a hard or soft reset.
 
 #### `$03` FlashCS `R/W`
+Bit `0` only is used to set the status of the CS line of the Flash SPI:
+* `0`: Flash selected.
+* `1`: Flash not selected.
 
 It is set to `%00000001` on cold start. It is unaffected by a hard or soft reset.
 
 #### `$04` ScanCode `R/W`
-#### `$05` KeyStat `R/W`
-#### `$06` JoyConf `R/W`
+Read to obtain the last PS/2 scan code from the keyboard. Written to send commands to the keyboard.
 
-It is set to `%00100001` on cold start. It is unaffected by a hard or soft reset.
+#### `$05` KeyStat `R/W`
+Key status:
+D7 | D6 | D5 | D4 | D3 | D2 | D1 | D0
+---|---|---|---|---|---|---|---
+BSY | 0 | 0 | 0 | ERR | RLS | EXT | PEN
+
+* `BSY`: `1` when a data transmission to the PS/2 port is still in progress. You must wait for `0` to start a new transmission.
+* `ERR`: `1` when the last transmission to or from the PS/2 port had errors.
+* `RLS`: `1` when the last event belongs to a key that has been released.
+* `EXT`: `1` when the last event belongs to a key with an extended code (E0 + scancode).
+* `PEN`: `1` when there is new data ready to be read in the SCANCODE register. After reading `KeyStat`, this bit is reset to `0`.
+
+#### `$06` JoyConf `R/W`
+* `D0-3`: keyboard-mapped joystick
+* `D4-7`: DB9 joystick port If bit `a` is `1`, auto-fire is enabled.
+  * `a000`: no joystick
+  * `a001`: Kempston (K-stick)
+  * `a010`: Sinclair 1
+  * `a011`: Sincalir 2
+  * `a100`: Protek / Curosr / AGF
+  * `a101`: Fuller
+
+It is set to `%00010000` on cold start. It is unaffected by a hard or soft reset.
 
 #### `$07` KeyMap `R/W`
 #### `$09` MouseData `R/W`
