@@ -627,7 +627,18 @@ The 8-bit digital to analog converter (DAC) is available on two different ports:
 
 To avoid hitting other hardware, set the high byte of `BC` to `$FF` before issuing an `OUT (C), A` instruction.
 
-### K-Mouse
+### K-mouse
+The mouse can be read directly using the `MouseData` and `MouseStatus` registers on the [Uno](#uno) ports. But typically it is easier to read the `K-mouse` ports.
+
+* `#FADF`: Button status
+  * `D0`: `0` if right button pressed
+  * `D1`: `0` if leftbutton pressed
+  * `D2`: `0` if middle button pressed
+  * `D3`: `0` if fourth button pressed
+  * `D4-7`: mouse wheel position (defaults to `1111`)
+* `#FBDF`: Horizontal position (x-axis)
+* `#FFDF`: Vertical position (y-axis)
+
 
 ### K-Stick
 
@@ -635,9 +646,30 @@ To avoid hitting other hardware, set the high byte of `BC` to `$FF` before issui
 
 ### Paging
 
+### Palette
+
 ### PSG
 
 ### SCLD
+
+* `D0-2`: Mode:
+  * `000`: 256x192 pixles, 8x8 attributes, offset `$0000`.
+  * `001`: 256x192, 8x8 attributes, offset `$2000`.
+  * `010`: 256x192, 8x1 attributes.
+  * `110`: 512x192, mono
+* `D3-5`: Color settings for mono mode
+  * `000`: Foreground `0`, background `7`.
+  * `001`: Foreground `1`, background `6`.
+  * `010`: Foreground `2`, background `5`.
+  * `011`: Foreground `3`, background `4`.
+  * `100`: Foreground `4`, background `3`.
+  * `101`: Foreground `5`, background `2`.
+  * `110`: Foreground `6`, background `1`.
+  * `111`: Foreground `7`, background `0`.
+* `D6`: When set to `1`, timer interrupt is switched off.
+* `D7`: Select shadow RAM bank used by MMU.
+  * `0`: Dock
+  * `1`: Ex
 
 ### ULA
 
