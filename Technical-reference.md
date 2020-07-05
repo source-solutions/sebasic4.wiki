@@ -895,9 +895,45 @@ When read, returns the next byte of the key map (4KB in the current core, 16KB i
 Read to obtain the last PS/2 data from the mouse. Written to send commands to the mouse. For example, to initialize the mouse, the value `$F4` must be sent to this register.
 
 #### `$0A` MouseStatus `R/W`
-#### `$0B` ScanDblCtrl `R/W`
+Mouse status:
+D7 | D6 | D5 | D4 | D3 | D2 | D1 | D0
+---|---|---|---|---|---|---|---
+BSY | 0 | 0 | 0 | ERR | 0 | 0| PEN
 
-It is set to `%00000000` on cold start. It is unaffected by a hard or soft reset.
+* `BSY`: `1` when a data transmission to the PS/2 port is in progress. You must wait for `0` to start a new transmission.
+* `ERR`: `1` if the last transmission to or from the PS/2 port had errors.
+* `PEN`: `1` when there is new data ready to be read in the `MouseData` register. After reading `MouseStatus`, this bit is reset to `0`.
+
+#### `$0B` ScanDblCtrl `R/W`
+Scandoubler is mainly used to set timings.
+
+D7 | D6 | D5 | D4 | D3 | D2 | D1 | D0
+---|---|---|---|---|---|---|---
+TURBO1 | TURBO0 | COPT | FREQ2 | FREQ1 | FREQ0 | ENSCAN | VGA
+
+* `TURBO`: CPU speed:
+  * `00`:  3.5 MHz
+  * `01`:  7.0 MHz
+  * `10`: 14.0 MHz
+  * `11`: 28.0 MHz
+* `COPT`: composite sync for RGB and composite
+  * `0`:  ULA
+  * `1`:  PAL
+* `FREQ`: Vertical refresh rate. Note, this scales all timings to preserve raster effects. You should leave this at `%000` unless your monitor has problems at that frequency.
+  * `000`: 50 Hz 48 / Pentagon
+  * `001`: 50 Hz 128
+  * `010`: 52 Hz
+  * `011`: 53 Hz
+  * `100`: 55 Hz
+  * `101`: 57 Hz
+  * `110`: 59 Hz
+  * `111`: 60 Hz
+* `ENSCAN`: Set to `1` to enable fake scanlines in VGA mode only.
+* `VGA`: Typically, even with a VGA display the scandoubler should be switched off. It can be configured in the `CONFIG.SYS` file.
+  * `0`: Switch off scandoubler for 5kHz RGB / composite video output.
+  * `1`: The scandoubler output is the same as the normal RGB output, but doubling the horizontal delay frequency.
+
+It is set to `%11100000` on cold start. It is unaffected by a hard or soft reset.
 
 #### `$0C` RasterLine `R/W`
 Combined with the value of `LINE8` in `RasterCtrl` to set the scan line (`0 to 511`) on which the raster interrup is triggered.
@@ -927,13 +963,36 @@ INT | 0 | 0 | 0 | 0 | DISVINT | ENARINT | LINE8
 #### `$42` RadasPadding `R/W`
 #### `$43` RadasPalBank `R/W`
 #### `$80` HOffs48K `R/W`
+Screen horizontal centering adjustment value for 48 ULA.
+
 #### `$81` VOffs48K `R/W`
+Screen vertical centering adjustment value for 48 ULA.
+
 #### `$82` HOffs128K `R/W`
+Screen horizontal centering adjustment value for 128 ULA.
+
 #### `$83` VOffs128K `R/W`
+Screen vertical centering adjustment value for 128 ULA.
+
 #### `$84` HOffsPen `R/W`
+Screen horizontal centering adjustment value for Pentagon ULA.
+
 #### `$85` VOffsPen `R/W`
+Screen vertical centering adjustment value for Pentagon ULA.
+
+#### `$A0-$A6` DMA `R/W`
+See [DMA](#DMA)
+
 #### `$C0-$DF` _reserved_ `R/W`
+Range of Uno registers reserved for experiments or private use
+
 #### `$FB` AD724 `R/W`
+Control of the AD724 encoder chip operating mode. Bits `7-1` are reserved. Bit `0` sets the operating mode:
+* `0`: PAL
+* `1`: NTSC
+
+It is set to `%00000001` on cold start. It is unaffected by a hard or soft reset.
+
 #### `$FC` CoreAddr `R/W`
 #### `$FD` CoreBoot `WO`
 #### `$FF` CoreID `RO`
