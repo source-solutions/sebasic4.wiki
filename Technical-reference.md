@@ -619,6 +619,28 @@ Note  Octave  Frequency  Period   Coarse  Fine   Frequency
 
 ## I/O ports
 
+### DAC
+
+The 8-bit digital to analog converter (DAC) is available on two different ports:
+* `#DF` (SpecDrum)
+* `#B3` (Covox)
+
+To avoid hitting other hardware, set the high byte of `BC` to `$FF` before issuing an `OUT (C), A` instruction.
+
+### K-Mouse
+
+### K-Stick
+
+### MMU
+
+### Paging
+
+### PSG
+
+### SCLD
+
+### ULA
+
 ### Uno
 Ports `$FC3B` and `$FD3B` are used to configure the Uno's ZX core. These ports provide access to up to 256 registers.
 * `$FC3B` (`64571`): __Register__. Write to select a regiser. Read to find last register selected. Note, when interrupts are enabled, SE Basic IV continually updates this register to read the keyboard.
