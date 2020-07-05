@@ -650,6 +650,25 @@ The joystick I/O behavior is configurable. By default it read using port `#1F`
 * `D6`:
 * `D7`:
 
+### Keyboard
+
+Port `#FE` is used to read the 40-key keyboard matrix:
+```
+    INP:   Reads keys (bit 0 to bit 4 inclusive)
+    #FEFE  SHIFT, Z, X, C, V    #EFFE  0, 9, 8, 7, 6
+    #FDFE  A, S, D, F, G        #DFFE  P, O, I, U, Y
+    #FBFE  Q, W, E, R, T        #BFFE  ENTER, L, K, J, H
+    #F7FE  1, 2, 3, 4, 5        #7FFE  SPACE, SYM SHFT, M, N, B
+```
+
+Reading bit 6 of port `#FE` returns the input of the mono line-in.
+
+Writing to port `#FE` has the following effect:
+* `D0-2`: Set border color (`0 to 7`)
+* `D3`: Enable Mic (activate 1-bit speaker)
+* `D4`: Enable Ear (activate 1-bit speaker)
+* `D4-7`: Reserved
+
 ### MMU
 The bit pattern of the byte sent to port `#F4` sets which 8K pages of the shadow RAM are mapped over main RAM. For example, `%10000000` would page in chunk `7` at `$E000-$FFFF`. The `Ex` bank or `Dock` bank are selected with bit `7` of the `SCLD` register. By default this is `0` (`Dock`).
 
@@ -732,8 +751,6 @@ To select channels `A to C`, `OUT ($FFFD), 255`. To select channels `D to F`, `O
 * `D7`: Select shadow RAM bank used by MMU.
   * `0`: Dock
   * `1`: Ex
-
-### ULA
 
 ### Uno
 Ports `$FC3B` and `$FD3B` are used to configure the Uno's ZX core. These ports provide access to up to 256 registers.
