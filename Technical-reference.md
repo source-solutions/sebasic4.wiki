@@ -630,7 +630,7 @@ To avoid hitting other hardware, set the high byte of `BC` to `$FF` before issui
 ### K-mouse
 The mouse can be read directly using the `MouseData` and `MouseStatus` registers on the [Uno](#uno) ports. But typically it is easier to read the `K-mouse` ports.
 
-* `#FADF`: Button status
+* `#FADF`: Button status.
   * `D0`: `0` if right button pressed
   * `D1`: `0` if leftbutton pressed
   * `D2`: `0` if middle button pressed
@@ -639,16 +639,77 @@ The mouse can be read directly using the `MouseData` and `MouseStatus` registers
 * `#FBDF`: Horizontal position (x-axis)
 * `#FFDF`: Vertical position (y-axis)
 
+### K-stick
+The joystick I/O behavior is configurable. By default it read using port `#1F`
+* `D0`:
+* `D1`:
+* `D2`:
+* `D3`:
+* `D4`:
+* `D5`:
+* `D6`:
+* `D7`:
 
-### K-Stick
+
+
+
 
 ### MMU
 
 ### Paging
+In run mode, a total of 256K RAM is directly available to the user. This comprises 128K of Home RAM pageable in 16K chunks, and two 64K banks of shadow RAM (Dock and Ex banks) pageable in 8K chunks. The shadow RAM banks are mutually exclusive, so in practice it ie easier to use only one bank of shadow RAM. At boot, SE Basic IV sets the middle 32K of the address space to shadow RAM and sets the page at `$C000` to `Bank 0`. The frame buffer uses `Bank 7`, but the top 16K of shadow RAM can be paged in at `$C000` to provide a total of eight 16K RAM pages (128) in addition to the 24K of shadow RAM available from `$6000 to $BFFF`. Note, because shadow RAM masks main RAM, you must not attempt to write to the screen (`Bank 7`) if `Dock 6-7` is paged in at `$C000`. Also, writes to the screen will page in `Bank 7` to do the screen write and then set `Bank 0`, so you may need to reset the bank after writing to the screen.
+
+The memory map of SE Basic IV on boot is:
+```
+0xffff +--------+--------+--------+--------+--------+--------+--------+--------+
+       | Bank 0 | Bank 1 | Bank 2 | Bank 3 | Bank 4 | Bank 5 | Bank 6 | Dock   |
+       |        |        |        |        |        |        |        | 6-7    |
+       |        |        |        |        |        |        |        |        |
+       |        |        |        |        |        |        |        |        |
+0xc000 +--------+--------+--------+--------+--------+--------+--------+--------+
+       | Dock   |        Any one of these pages may be switched in.
+       | 4-5    |
+       |        |
+       |        |
+0x8000 +--------+
+       | Dock   |
+       | 2-3    |
+       |        |
+       |        |
+0x4000 +--------+
+       | ROM 1  |
+       |        |
+       |        |
+       |        |
+0x0000 +--------+
+```
+
+To select `Bank 0 to 6` write to port `#7FFD`:
+* `D0-2`: Bank (`0 to 6`) to map into memory at `$C000`.
+* `D3`: Framebuffer select. You should leave this as `1` unless you are doing back buffering:
+  * `0`: Use `Bank 5` as framebuffer
+  * `1`: Use `Bank 7` as framebuffer
+* `D4`: ROM select. You should always leave this as `1`.
+  * `0`: Boot ROM
+  * `1`: BASIC ROM
+* `D5`: When set to `1`, further writes to port `#7FFD` are ignored until a reset takes place.  
+* `D6-7`: Reserved.
 
 ### Palette
 
+* `#BF3B`: register select
+* `#FF3B`: data
+
+To switch off palette mode, `OUT ($BF3B), 64: OUT ($FF3B), 0`.
+Registers `0 to 63` are the palette entries.
+Palette entries are stored in G3R3B2 format.
+
 ### PSG
+
+* `#BFFD`: data
+* `#FFFD`: register select
+
+To select channels `A to C`, `OUT ($FFFD), 255`. To select channels `D to F`, `OUT ($FFFD), 255).
 
 ### SCLD
 
