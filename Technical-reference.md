@@ -640,13 +640,13 @@ The mouse can be read directly using the `MouseData` and `MouseStatus` registers
 * `#FFDF`: Vertical position (y-axis)
 
 ### K-stick
-The joystick I/O behavior is configurable. By default it read using port `#1F`
-* `D0`:
-* `D1`:
-* `D2`:
-* `D3`:
-* `D4`:
-* `D5`:
+The joystick I/O behavior is configurable. By default it is read using port `#1F`. 
+* `D0`: Right
+* `D1`: Left
+* `D2`: Down
+* `D3`: Up
+* `D4`: Fire button 1
+* `D5`: 
 * `D6`:
 * `D7`:
 
