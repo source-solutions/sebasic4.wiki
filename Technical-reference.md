@@ -960,7 +960,7 @@ INT | 0 | 0 | 0 | 0 | DISVINT | ENARINT | LINE8
 * `LINE8`: Bit `8` of `RasterLine`.
 
 #### `$0E` DevControl `R/W`
-These control various device properties.
+Control various device properties.
 
 D7 | D6 | D5 | D4 | D3 | D2 | D1 | D0
 ---|---|---|---|---|---|---|---
@@ -975,11 +975,19 @@ DISD | ENMMU | DIROMSEL1F | DIROMSEL7F | DI1FFD | DI7FFD | DITAY | DIAY
 * `DITAY`: Set to `1` to switch off PSG channels `D` to `F`. Always `1` when `DIAY` is `1`.
 * `DIAY`: Set to `1` to switch off PSG channels `A` to `C`.
 
+Set to `%01101000` on cold boot.
+
 #### `$0F` DevCtrl2 `R/W`
+Control various device properties.
 
 D7 | D6 | D5 | D4 | D3 | D2 | D1 | D0
 ---|---|---|---|---|---|---|---
+-| -| -| -| -| DIRADAS | DITIMEX | DIULAPLUS
 
+* `D7-D3`: Reserved. Must contain `%00000` or no change is made to the hardawre.
+* `DIRADES`: Set to `1` to switch off Radastanian dispaly mode. When set to `0`, `DIULAPLUS` must also be set to `0`.
+* `DITIMEX`: Set to `1` to switch off Timex display modes. Writing to port `#FF` is then ignored and if the Timex MMU is enabled, a read from port `#FF` returns `0`.
+* `DIULAPLUS`: Set to `1` to switch off palette support. If contention is enabled, it continues to function.
 
 #### `$40-43` Radastanian `R/W`
 The registers in this range control a very low resolution 16-color video mode that is not directly supported by SE Basic IV. For more details see the [ZX uno wiki](http://www.zxuno.com/wiki/index.php/ZX_Spectrum).
@@ -1016,13 +1024,16 @@ Control of the AD724 encoder chip operating mode. Bits `7-1` are reserved. Bit `
 It is set to `%00000001` on cold start. It is unaffected by a hard or soft reset.
 
 #### `$FC` CoreAddr `R/W`
+Stores the 24-bit address in the SPI memory of a core to be started. Three bytes in big-endian format are written or read in succession.
 
 #### `$FD` CoreBoot `WO`
+Sending `1` to this port instructs the FPGA to start another core from address `COREADDR`. Bits `7-1` are reserved and must be set to `0`. If no change is made to `COREADDR`, this effectively performs a cold restart.
 
 #### `$FE` ColdBoot
 Deprecated
 
 #### `$FF` CoreID `RO`
+Reading this port returns the next ASCII character in the string containing the current revision of the Uno core. When the string ends, subsequent reads return `0` until the pointer goes back to the start of the string. This happens automatically after a reset or write to port `#FC3B`. The string can contain only ASCII codes `32 to 127`
 
 ## Accessing extended RAM
 The full 512K of RAM can only be accessed in Boot mode. This is extremely hazardous because RAM used by the system may be overwritten. However, in the worst case scenario it should be possible to restore the system using a cold restart.
