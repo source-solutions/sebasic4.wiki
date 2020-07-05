@@ -731,6 +731,14 @@ Palette entries are stored in G3R3B2 format.
 
 To select channels `A to C`, `OUT ($FFFD), 255`. To select channels `D to F`, `OUT ($FFFD), 255).
 
+Audio panning is set using port `#F7` with bit pairs read left to right (big-endian) for channels ABC and the speaker/DAC:
+* `10`: pan left
+* `11`: pan middle
+* `01`: pan right
+* `00`: mute channel
+
+By default this is set to `%10011111` (ACB stereo with the speaker/DAC going to left and right speakers).
+
 ### SCLD
 
 * `D0-2`: Mode:
