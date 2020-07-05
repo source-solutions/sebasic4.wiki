@@ -997,7 +997,12 @@ Control of the AD724 encoder chip operating mode. Bits `7-1` are reserved. Bit `
 It is set to `%00000001` on cold start. It is unaffected by a hard or soft reset.
 
 #### `$FC` CoreAddr `R/W`
+
 #### `$FD` CoreBoot `WO`
+
+#### `$FE` ColdBoot
+Deprecated
+
 #### `$FF` CoreID `RO`
 
 ## Accessing extended RAM
