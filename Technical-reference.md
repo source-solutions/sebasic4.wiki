@@ -311,7 +311,7 @@ The individual bits of certain system variables are flags as follows:
 
 The Chloe 280SE's PSG (programmable sound generator) is clocked at 1.75MHz. However, SE Basic IV can also run on hardware with PSGs clocked at other speeds. Note tables are provided for the most common variants.
 
-### Pentagon @ 1.75000 Mhz
+### Uno / Pentagon @ 1.75000 Mhz
 ```
                 Ideal            Tune Registers   Actual
 Note  Octave  Frequency  Period   Coarse  Fine   Frequency
