@@ -636,7 +636,7 @@ Transfers can be retriggerable, or one time. When a retriggerable transfer ends,
 
 For a non-CPU halting transfer, the DMA can be queried to return if a given source or destination address has been reached.
 
-The DMA does not trigger CPU interrutps.
+The DMA does not trigger CPU interrupts.
 
 The DMA registers are part of the `Uno` group of registers. Port `#FC3B` selects the register to write to:
 
@@ -645,7 +645,7 @@ The DMA registers are part of the `Uno` group of registers. Port `#FC3B` selects
     * `00` DMA is stopped. You can stop a timed DMA at any time by writing `%00` to `MODE`.
     * `01` Burst DMA transfer. CPU is halted during the transfer.
     * `10` Timed DMA transfer.
-    * `11` Retrgerrable timed DMA transfer.
+    * `11` Retrigerrable timed DMA transfer.
   * `D2`: `DST`: `0` if destination address is memory. `1` if destination address is I/O.
   * `D3`: `SRC`: `0` if source address is memory. `1` if source address is I/O.
   * `D4`: `PROB`: `0` if address in `DMAprob` is related to source (read) memory address. `1` ifaddress in `DMAprob` is related to destination (write) memory address.
