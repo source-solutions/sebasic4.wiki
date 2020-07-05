@@ -989,6 +989,8 @@ D7 | D6 | D5 | D4 | D3 | D2 | D1 | D0
 * `DITIMEX`: Set to `1` to switch off Timex display modes. Writing to port `#FF` is then ignored and if the Timex MMU is enabled, a read from port `#FF` returns `0`.
 * `DIULAPLUS`: Set to `1` to switch off palette support. If contention is enabled, it continues to function.
 
+Set to `%00000100` on cold boot.
+
 #### `$40-43` Radastanian `R/W`
 The registers in this range control a very low resolution 16-color video mode that is not directly supported by SE Basic IV. For more details see the [ZX uno wiki](http://www.zxuno.com/wiki/index.php/ZX_Spectrum).
 
