@@ -641,7 +641,7 @@ The DMA does not trigger CPU interrutps.
 The DMA registers are part of the `Uno` group of registers. Port `#FC3B` selects the register to write to:
 
 * `$A0`: __DMActrl__ Control register. Reading it returns the last written value. A DMA transfer is initiated from the `stop` condition, by writing any value other than `0` into the `MODE` bits. Stopping and re-starting a DMA transfer does not resume it; it starts from the beginning.
-  * `D0-11: `MODE`:
+  * `D0-1`: `MODE`:
     * `00` DMA is stopped. You can stop a timed DMA at any time by writing `%00` to `MODE`.
     * `01` Burst DMA transfer. CPU is halted during the transfer.
     * `10` Timed DMA transfer.
