@@ -6,7 +6,7 @@
 * [Programs and files](#Programs-and-files)
   * [Accessing your drive](#Accessing-your-drive)
   * [Compatible BASIC files](#Compatible-basic-files)
-  * [Pacakges](#Pacakges)
+  * [Packages](#Packages)
 * [Connecting to peripherals](#Connecting-to-peripherals)
   * [Opening and closing](#Opening-and-closing)
   * [Device independence](#Device-independence)
@@ -144,7 +144,7 @@ SE Basic IV uses UnoDOS III conventions for filename and paths.
 ### Compatible BASIC files
 When plain text support is added, SE Basic IV should be able to load any `.BAS` file with a valid line range. However, the more it diverges from the Microsoft BASIC dialect, the more work it will require to get it to run. The aim is to gracefully handle various line endings, as is currently done with the `CONFIG.SYS` file.
 
-### Pacakges
+### Packages
 SE Basic IV can run packaged programs. A package is a folder stored in the `PROGRAMS` folder. Currently these are limited to machine code programs. However, there are plans to extend the application package format to also support BASIC programs.
 
 ## Connecting to peripherals
