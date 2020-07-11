@@ -2,6 +2,7 @@
   * [Special keys](#Special-keys)
   * [Keyboard shortcuts](#Keyboard-shortcuts)
   * [Keyword abbreviations](#Keyword-abbreviations)
+  * [Matrix keyboards](#Matrix-keyboards)
 * [Programs and files](#Programs-and-files)
 * [Connecting to peripherals](#Connecting-to-peripherals)
 * [Changing the interface](#Changing-the-interface)
@@ -93,6 +94,24 @@ The following keywords can be abbreviated with a period (`.`) omitting the remai
 
 `M.KDIR` `N.EXT` `P.RINT` `R.EM` `S.CREEN` `T.ROFF` `U.SR` `V.AL` `W.AIT` `X.OR`
 
+### Matrix keyboards
+It is possible to use SE Basic IV with computers that use simple matrix keyboards. These omit the function keys, but all other keys are accessible:
+
+```
+┌────┬────┬────┬────┬────┬────┬────┬────┬────┬────┐
+│TAB │CAPS│PGUP│PGDN│←   │↓   │↑   │→   │CTRL│BKSP│
+│1  !│2  @│3  #│4  $│5  %│6  &│7  '│8  (│9  )│0  _│
+└─┬──┴─┬──┴─┬──┴─┬──┴─┬──┴─┬──┴─┬──┴─┬──┴─┬──┴─┬──┴─┐
+  │Q   │W   │E   │R   │T   │Y   │U   │I   │O   │P   │
+  │HOME│ DEL│ END│   <│   >│   [│   ]│ INS│   ;│   "│
+  └─┬──┴─┬──┴─┬──┴─┬──┴─┬──┴─┬──┴─┬──┴─┬──┴─┬──┴─┬──┴────┐
+    │A   │S   │D   │F   │G   │H   │J   │K   │L   │COMPOSE│
+    │   ~│   |│   \│   {│   }│   ^│   -│   +│   =│RTN CLR│
+┌───┴─┬──┴─┬──┴─┬──┴─┬──┴─┬──┴─┬──┴─┬──┴─┬──┴─┬──┴───────┤
+│SHIFT│Z   │X   │C   │V   │B   │N   │M   │ALT │ESC       │
+│  ALT│   :│   `│   ?│   /│   *│   ,│   .│SYMB│SPACE HELP│
+└─────┴────┴────┴────┴────┴────┴────┴────┴────┴──────────┘
+```
 
 ## Programs and files
 
