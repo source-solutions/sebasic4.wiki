@@ -114,6 +114,32 @@ It is possible to use SE Basic IV with computers that use simple matrix keyboard
 ```
 
 ## Programs and files
+SE Basic IV can hold one BASIC program at a time in memory. To enter a program line, start with a line number and enter BASIC commands after that. The only limit on the length of a program line is the available memory. However, if you want to retain compatibility with Microsoft BASIC you should limit lines to a maximum of 255 characters, including the line number and any spaces. The program line will not be immediately executed, but stored in the program. Program lines are sorted by line number, so that line `10` is executed before line `20`. All program lines must have a line number. Line numbers range from `0` to `16383` inclusive (Microsoft BASIC goes up to `65529`). Within one program line, statements are separated by colons (`:`).
+
+To run the program, type the command `RUN`. SE Basic IV will now execute all program lines in order inside the working environment. You cannot move the cursor around or enter commands while the program is running. If and when the program finishes, it will return control of the working environment to you. You can interrupt a program at any time by pressing <keyb>Esc</keyb> or <keyb>F0</keyb>(NMI). The program will stop immediately, print a `Break` message and return control to you.
+
+A program can be stored on a drive by using the `SAVE "MYPROG.BAS"` command. The program will be written to the current working directory with the name specified in the command.
+
+You can read a program file into memory with `LOAD "MYPROG.BAS"`. This will erase the program currently in memory and replace it with the one read from the current working directory. To access files in a different directory, specify a path from the current directory. The path specification follows UnoDOS III conventions. The only valid path separator is the slash /. For example, `LOAD "BASIC/MYPROG.BAS"`.
+
+The current behaviour of SE Basic IV is as follows:
+* The `.BAS` extension is not included automatically if it is ommitted from the filename.
+* Programs are stored in tokenized format.
+
+This behvaior will change in a future release. Programs will be stored in plain text format. When loading a program, syntax checking will be switched off to enable conversion of existing programs from within the SE Basic IV editor. However, programs must have a valid line range so you may have to renumber them before using them with SE Basic IV.
+
+There are no plans to support Microsoft tokenized or protected formats. These can be converted with [PC-BASIC](http://robhagemans.github.io/pcbasic/) which can also be used to renumber programs.
+
+In a future release, you will be able to auto-run a program using `LOAD "MYPROG.BAS","R"`. This differs slightly from the Microsoft BASIC syntax because SE Basic IV would treat `r` as an undefined variable.
+
+### Accessing your drive
+SE Basic IV uses UnoDOS III conventions for filename and paths.
+
+### Compatible BASIC files
+When plain text support is added, SE Basic IV should be able to load any `.BAS` file with a valid line range. However, the more it diverges from the Microsoft BASIC dialect, the more work it will require to get it to run. The aim is to gracefully handle various line endings, as is currently done with the `CONFIG.SYS` file.
+
+### Pacakges
+SE Basic IV can run packaged programs. A package is a folder stored in the `PROGRAMS` folder. Currently these are limited to machine code programs. However, there are plans to extend the application package format to also support BASIC programs.
 
 ## Connecting to peripherals
 SE Basic IV uses a system of input and output based on channels and streams. The CPU provides a 16-bit port range (`0 to 65535`). The same commands are used regardless of I/O device. For example `PRINT #2` is used to send output to the screen, whereas `PRINT #3` might be used to send output to a printer.
