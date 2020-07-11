@@ -4,7 +4,13 @@
   * [Keyword abbreviations](#Keyword-abbreviations)
   * [Matrix keyboards](#Matrix-keyboards)
 * [Programs and files](#Programs-and-files)
+  * [Accessing your drive](#Accessing-your-drive)
+  * [Compatible BASIC files](#Compatible-basic-files)
+  * [Pacakges](#Pacakges)
 * [Connecting to peripherals](#Connecting-to-peripherals)
+  * [Opening and closing](#Opening-and-closing)
+  * [Device independence](#Device-independence)
+  * [More stream commands](More-stream-Commands)
 * [Changing the interface](#Changing-the-interface)
   * [Codepages](#Codepages)
     * [Bidirectional text](#Bidirectional-text)
@@ -180,7 +186,7 @@ IF [printer required] THEN OPEN #2,"P"
 ```
 which will make all ordinary PRINT instructions go to the printer.
 
-### More stream Commands
+### More stream commands
 SE Basic IV also allows `LIST` and `INKEY$` to be used with streams. `LIST #s` will send a copy of the program to stream `s`. However, currenlty `INKEY$` can only be used with the keyboard channel.
 
 Note that `INKEY$` is not the same as `INKEY$ #1` because the former does a stand-alone key scan whereas the latter attempts to read a key from the `K` device.
