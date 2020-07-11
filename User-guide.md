@@ -116,6 +116,50 @@ It is possible to use SE Basic IV with computers that use simple matrix keyboard
 ## Programs and files
 
 ## Connecting to peripherals
+SE Basic IV uses a system of input and output based on channels and streams. The CPU provides a 16-bit port range (`0 to 65535`). The same commands are used regardless of I/O device. For example `PRINT #2` is used to send output to the screen, whereas `PRINT #3` might be used to send output to a printer.
+
+Streams and channels intuitively correspond to the software and hardware parts of I/O respectively. That is, a stream should be thought of merely as a collection of data going to or coming from a piece of hardware, and a channel should be associated with a particular piece of hardware such as a printer. In SE Basic IV, streams are numbered from 0 through 15, and their basic operations are reading and writing data.
+
+The BASIC statement `INPUT #s; [input-list]` reads data from stream number `s` into the variables specified in the input-list. Conversely, the BASIC statement `PRINT #s; [print-list]` writes data to stream `s`. In general both `INPUT #` and `PRINT #` can be used in the same way as their ordinary counterparts `INPUT` and `PRINT`. In particular all the normal complexity of a `PRINT` statement can be used equally well in a `PRINT #` statement. In each case the data sent to the stream is exactly the same as the data which would be sent to the screen by the `PRINT` statement. The `INPUT #` statement is slightly more complicated in that is can both read and write data, as in `INPUT "What is your name? "; A$`. In fact each stream really has two components, an input stream and an output stream. Data written to the stream by either `PRINT #` or `INPUT #` goes to the output stream while input comes from the input stream.
+
+It is even possible to change streams part way through a `PRINT` statement, as in `PRINT #3; "hello"; #6; "there"`. This is obviously fairly confusing though, so should probably be avoided unless there is a good reason for using this construct.
+
+### Opening and closing
+How do you know which stream numbers are associated with which channel? Before a stream is used it must be opened. Opening a stream serves two purposes. It associates the given stream with a particular piece of hardware (the channel), and actually signals the relevant device that it is going to be used. Stream are opened in SE Basic IV using the syntax `OPEN #s, c$` where `s` is the stream number being opened (`0 to 15`) and `c$` is a string specifying the channel to associate the stream with. Following this command, any data sent to stream `s` will go to the specified channel. It is possible to open several streams to the same device, but each stream can only be associated with a single channel.
+
+The statement `CLOSE #s` is used to end the association of stream `s` with a channel. SE Basic IV supports three default channels:
+
+* `K`: Keyboard
+* `S`: Screen
+* `W`: Workspace
+
+The `W` channel is internal, used to send data to the edit buffer. In practice the only channel that has both input and output of these is the keyboard channel. When SE Basic IV starts, the following streams are opened automatically: `0:K`, `1:K`, `2:S`. The `W` channel cannot be opened from SE Basic IV. It is possible to redefine the standard channels, thus `OPEN #2, "K"` will cause output normally sent to the screen to be redirected to the keyboard.
+
+For example, `OPEN #5, "K"` associates stream `5` with the keyboard, and thereafter `INPUT #5; A$` would behave in an identical manner to `INPUT A$`.
+
+### Device independence
+The most important advantage of using streams is in the writing of device independent programs. Say that you want to give the user the option of having all output go to either the screen or to the printer. Without using streams it is necessary then to have separate output statements for each device, as in;
+```
+IF (output = printer) THEN LPRINT "Hello" ELSE PRINT "Hello"
+```
+By using streams we can just open a particular stream (say 4) to the desired output device and thereafter use only one output statement;
+```
+PRINT #4; "Hello"
+```
+Obviously this will result is a much shorter program, particularly, if there are many output statements in the program. Further, it is an easy matter to add even further output devices if they become an option later in the programs development.
+
+You could also hack an existing program by adding somewhere near the start;
+```
+IF [printer required] THEN OPEN #2,"P"
+```
+which will make all ordinary PRINT instructions go to the printer.
+
+### More stream Commands
+SE Basic IV also allows `LIST` and `INKEY$` to be used with streams. `LIST #s` will send a copy of the program to stream `s`. However, currenlty `INKEY$` can only be used with the keyboard channel.
+
+Note that `INKEY$` is not the same as `INKEY$ #1` because the former does a stand-alone key scan whereas the latter attempts to read a key from the `K` device.
+
+_This section is based on an article written by Dr. Sean A. Irvine and Dr. Ian Collier for the comp.sys.sinclair FAQ._
 
 ## Changing the interface
 
