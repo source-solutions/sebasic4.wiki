@@ -28,6 +28,7 @@ SE Basic IV would not exist without those contributing code, reporting bugs, sen
 * __Daniel Nagy__
 
 ### Localization
+* Brazil: __Rodrigo Fernandes__
 * Dutch: __Mike van der Lee__
 * Finnish: __Johanna Behm__
 * French: __François Lionet__
