@@ -37,7 +37,7 @@ SE Basic IV would not exist without those contributing code, reporting bugs, sen
 * German: __Sebastian Braunert__
 * Greek: __Anestis Koutsoudis__
 * Hungarian: __Daniel Nagy__
-* Italian: __Davide Guida__
+* Italian: __Davide Guida__, __Rossella Squillace__
 * Japanese: __Aiko Chiba__
 * Lithuanian: __Ray Juodvirsis__
 * Portuguese: __João Diogo Ramos__
