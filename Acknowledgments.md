@@ -28,19 +28,25 @@ SE Basic IV would not exist without those contributing code, reporting bugs, sen
 * __Daniel Nagy__
 
 ### Localization
-* Brazil: __Rodrigo Fernandes__
-* Dutch: __Mike van der Lee__
+* Translation Commons Project Manager: _Rossella Squillace_
+* Brazilian Portuguese: __Rodrigo Fernandes__
+* Bulgarian: __Vessela Kateva__
+* Dutch: __Mike van der Lee__, Wout Plattel
 * Finnish: __Johanna Behm__
 * French: __François Lionet__
 * German: __Sebastian Braunert__
 * Greek: __Anestis Koutsoudis__
 * Hungarian: __Daniel Nagy__
 * Italian: __Davide Guida__
+* Japanese: __Aiko Chiba__
+* Lithuanian: __Ray Juodvirsis__
 * Portuguese: __João Diogo Ramos__
+* Romanian: __Dora Stancu__
 * Russian: __Alex Semenov__
-* Spanish: __Miguel Angel Rodríguez Jódar__
+* Spanish: __Miguel Angel Rodríguez Jódar__, __Andrea Cebrián__
 * Turkish: __Arda Erdikmen__
 * Ukranian: __Nazar Grymnak__
+* Vietnamese: __Subi Nga__
 
 ### Chloe 280SE project sponsors
 * __Andrew Stephen__
