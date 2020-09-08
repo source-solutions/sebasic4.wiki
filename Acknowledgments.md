@@ -28,7 +28,7 @@ SE Basic IV would not exist without those contributing code, reporting bugs, sen
 * __Daniel Nagy__
 
 ### Localization
-* Translation Commons Project Manager: _Rossella Squillace_
+* Translation Commons Project Manager: __Rossella Squillace__
 * Brazilian Portuguese: __Rodrigo Fernandes__
 * Bulgarian: __Vessela Kateva__
 * Dutch: __Mike van der Lee__, Wout Plattel
