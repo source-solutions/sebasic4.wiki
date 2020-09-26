@@ -55,8 +55,6 @@ SE Basic IV would not exist without those contributing code, reporting bugs, sen
 * __APBDeveloper__
 * __Bruno Silva__
 * __George Schizas__
-* __Igmar Palsenberg__
-* __John Cook__
 * __Matt Myers__
 * __Nikolay Ivanchev__
 * __Paul Becker__
