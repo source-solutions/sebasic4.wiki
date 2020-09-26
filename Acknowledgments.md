@@ -29,17 +29,19 @@ SE Basic IV would not exist without those contributing code, reporting bugs, sen
 
 ### Localization
 * Translation Commons Project Manager: __Rossella Squillace__
-* Brazilian Portuguese: __Rodrigo Fernandes__
+* Brazilian Portuguese: __Rodrigo Fernandes__, __Caroline Eira__
 * Bulgarian: __Vessela Kateva__
+* Danish: __Pia Christensen__
 * Dutch: __Mike van der Lee__, __Wout Plattel__
-* Finnish: __Johanna Behm__
-* French: __François Lionet__
+* Finnish: __Johanna Behm__, __Tiia Tsurkka__
+* French: __François Lionet__, __Giulia Crotti__
 * German: __Sebastian Braunert__
-* Greek: __Anestis Koutsoudis__
+* Greek: __Anestis Koutsoudis__, __Vasiliki Korfiati__
 * Hungarian: __Daniel Nagy__
 * Italian: __Davide Guida__, __Rossella Squillace__
 * Japanese: __Aiko Chiba__
 * Lithuanian: __Ray Juodvirsis__
+* Polish: __Jad Sinoradzka__
 * Portuguese: __João Diogo Ramos__
 * Romanian: __Dora Stancu__
 * Russian: __Alex Semenov__
