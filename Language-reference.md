@@ -590,7 +590,7 @@ Changes the current foreground and background attributes. All new characters pri
 
 ### COPY
 ***
-<code>COPY <var>file_spec_1</var>, <var>file_spec_2</var></code>
+<code>COPY <var>file_spec_1</var> <b>TO</b> <var>file_spec_2</var></code>
 
 Copies the disk file <code><var>file_spec_1</var></code> to <code><var>file_spec_2</var></code>.
 
@@ -948,7 +948,7 @@ The string expression <code><var>dir_spec</var></code> is a valid [file specific
 
 ### NAME
 ***
-<code><b>NAME</b> <var>old_name</var> <b>,</b> <var>new_name</var></code>
+<code><b>NAME</b> <var>old_name</var> <b>TO</b> <var>new_name</var></code>
 
 Renames the disk file <code><var>old_name</var></code> into <code><var>new_name</var></code>.
 
