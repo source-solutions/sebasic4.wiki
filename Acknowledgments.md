@@ -30,6 +30,7 @@ SE Basic IV would not exist without those contributing code, reporting bugs, sen
 ### Localization
 * Brazilian Portuguese: __Rodrigo Fernandes__, __Caroline Eira__
 * Bulgarian: __Vessela Kateva__
+* Croatian: __Antonela Prusina__
 * Danish: __Pia Christensen__
 * Dutch: __Mike van der Lee__, __Wout Plattel__
 * Finnish: __Johanna Behm__, __Tiia Tsurkka__
@@ -41,10 +42,12 @@ SE Basic IV would not exist without those contributing code, reporting bugs, sen
 * Japanese: __Aiko Chiba__
 * Lithuanian: __Ray Juodvirsis__
 * Polish: __Jad Sinoradzka__
-* Portuguese: __João Diogo Ramos__
+* Portuguese: __João Diogo Ramos__, __Joana Araujo__
 * Romanian: __Dora Stancu__
 * Russian: __Alex Semenov__
+* Serbian: __Djordje Mitic__
 * Spanish: __Miguel Angel Rodríguez Jódar__, __Andrea Cebrián__
+* Swedish: __Mette Hafstad Attar__
 * Turkish: __Arda Erdikmen__
 * Ukranian: __Nazar Grymnak__
 * Vietnamese: __Subi Nga__
