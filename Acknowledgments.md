@@ -45,7 +45,7 @@ SE Basic IV would not exist without those contributing code, reporting bugs, sen
 * Portuguese: __João Diogo Ramos__, __Joana Araujo__
 * Romanian: __Dora Stancu__
 * Russian: __Alex Semenov__
-* Serbian: __Djordje Mitic__
+* Serbian: __Ivan Benishek__
 * Spanish: __Miguel Angel Rodríguez Jódar__, __Andrea Cebrián__
 * Swedish: __Mette Hafstad Attar__
 * Turkish: __Arda Erdikmen__
