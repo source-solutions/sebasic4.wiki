@@ -1,3 +1,4 @@
+* [Boot sequence](#Boot-sequence)
 * [Keyword tokens](#Keyword-tokens)
 * [Microsoft Binary Format](#Microsoft-Binary-Format)
 * [Character codes](#Character-codes)
@@ -13,6 +14,10 @@
 * [DMA](#DMA)
 * [I/O ports](#IO-ports)
 * [Accessing extended RAM](#accessing-extended-ram)
+
+## Boot sequence
+During startup, UnoDOS 3 prints a logo in the standard screen (in page 5). After it finishes initialization, ROM 1 is paged in with the PC set to zero. This is the BASIC ROM. Because BASIC is not ready yet it pages in the BOOT ROM (ROM 0). The BOOT ROM wipes all the memory banks except for page 0 and page 5. It sets the middle 32K to be shadow RAM paged from the DOCK bank (this breaks the prototype Spectrum SE due to page contention -- this won't run on Fuse). It copies the font and palette to the framebuffer are sets the palette. At this point it activates the framebuffer and the palette, and
+clears page 5 (which will not be cleared by the BASIC startup code when running on the Chloe 280SE). Then it copies the last 7K of BASIC to $4000 (which will be DOCK or page 5 depending on the machine), sets the page in the top 16K to page 0, and passees control to the BASIC ROM. The BASIC ROM's NEW routine then sets hi-res mode and clears from $5C00 to $FFFF, displays the copyright notice, and passes control to the user.
 
 ## Keyword tokens
 The final code points of the tokens have not yet been determined.
@@ -203,6 +208,33 @@ $D800 ┼───────────────┼ 55296
       │ even columns  │
 $C000 ┴───────────────┴ 49152
 ```
+
+SE Basic IV 4.2 Cordelia
+FRAMEBUFFER (PAGE 7)
+$FFFF +------------+ 65535
+      | Font       |
+$F800 +------------+ 63488
+      | Attribute  |
+      | Map or Odd |
+      | Columns    |
+$E000 +------------+ 57344
+      | Palette    |
+$DFC0 +------------+ 57280
+      | Temporary  |
+      | stack      |
+$DF80 +------------+ 57216
+      | Character  |
+      | map        |
+$D800 +------------+ 55296
+      | Bitmap     |
+      | or Even    |
+      | Columns    |
+$C000 +------------+ 49152
+
+Having the temporary stack grow down towards the character map means that in a worst case scenario some incorrect characters would be read back from the screen in 80 column mode. In 40 column mode where the character map is half the size but there is more processing to do it will never get near the character map.
+
+In 80 column mode the palette is updated so that the foreground and background colors match the permanent attributes. When switching to 40 column mode the original palette entries are restored.
+
 In 40 column mode the bitmap is stored in the `even columns` area and the attribute map is stored in the `odd columns` area.
 
 ## System variables
