@@ -1207,7 +1207,7 @@ Executes a program. Existing variables will be cleared and any program in memory
 
 #### Errors
 * <code><var>line_number</var></code> is not a line number in the current program: <samp>Undefined line number</samp>.
-* <code><var>app_bane</var></code> cannot be found: <samp>File not found</samp>.
+* <code><var>app_name</var></code> cannot be found: <samp>File not found</samp>.
 
 ### SAVE
 ***
