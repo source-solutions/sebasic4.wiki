@@ -170,7 +170,7 @@ __Note__: Code `$61` is present only 88 key and 89 key layouts. Code `$51` is pr
 
 ## Memory model
 
-In normal operation, the 64-bit address space is used as follows:
+In normal operation, the 64K address space is used as follows:
 
 ```
 ┌─────┬───────┬───────────┬─────────────┬───┬─────────┬───────────┬───┬────────────────────┬───┬∙∙∙
