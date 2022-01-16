@@ -192,7 +192,7 @@ In normal operation, the 64-bit address space is used as follows:
 
 ## Framebuffer
 
-The framebuffer is stored outside main RAM. In 80 column mode it is used as follows:
+The framebuffer is stored outside main RAM (bank 7). In 80 column mode it is used as follows:
 ```
 $FFFF ┬───────────────┬ 65535
       │ font          │
@@ -209,27 +209,22 @@ $D800 ┼───────────────┼ 55296
 $C000 ┴───────────────┴ 49152
 ```
 
-SE Basic IV 4.2 Cordelia
-FRAMEBUFFER (PAGE 7)
-$FFFF +------------+ 65535
-      | Font       |
-$F800 +------------+ 63488
-      | Attribute  |
-      | Map or Odd |
-      | Columns    |
-$E000 +------------+ 57344
-      | Palette    |
-$DFC0 +------------+ 57280
-      | Temporary  |
-      | stack      |
-$DF80 +------------+ 57216
-      | Character  |
-      | map        |
-$D800 +------------+ 55296
-      | Bitmap     |
-      | or Even    |
-      | Columns    |
-$C000 +------------+ 49152
+In 40 column mode it is used as followes:
+```
+$FFFF +---------------+ 65535
+      | font          |
+$F800 +---------------+ 63488
+      | attribute map |
+$E000 +---------------+ 57344
+      | palette       |
+$DFC0 +---------------+ 57280
+      | temp stack    |
+$DF80 +---------------+ 57216
+      | character map |
+$D800 +---------------+ 55296
+      | bitmap        |
+$C000 +---------------+ 49152
+```
 
 Having the temporary stack grow down towards the character map means that in a worst case scenario some incorrect characters would be read back from the screen in 80 column mode. In 40 column mode where the character map is half the size but there is more processing to do it will never get near the character map.
 
