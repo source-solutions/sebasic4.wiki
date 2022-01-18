@@ -8,7 +8,7 @@
   * [Arrays](#Arrays)
 * [Operators](#Operators)
 * [Functions](#Functions)
-  * [ABS](#ABS), [ACOS](#ACOS), [ASC](#ASC), [ASIN](#ASIN), [ATAN](#ATAN), [CHR$](#CHR), [COS](#COS), [EXP](#EXP), [FN](#FN), [HEX$](#HEX), [INKEY$](#INKEY), [INP](#INP), [LEN](#LEN), [LOG](#LOG), [PEEK](#PEEK), [RND](#RND), [SGN](#SGN), [SIN](#SIN), [SQR](#SQR), [STR$](#STR), [TAN](#TAN), [USR](#USR), [VAL](#VAL), [VAL$](#VAL-1)
+  * [ABS](#ABS), [ACOS](#ACOS), [ASC](#ASC), [ASIN](#ASIN), [ATAN](#ATAN), [CHR$](#CHR), [COS](#COS), [EXP](#EXP), [FN](#FN), [FIX](#FIX), [INKEY$](#INKEY), [INP](#INP), [LEFT$](#LEFT), [LEN](#LEN), [LOG](#LOG), [MID$](#MID), [MOD](#MOD), [PEEK](#PEEK), [RIGHT$](#RIGHT), [RND](#RND), [SGN](#SGN), [SIN](#SIN), [SQR](#SQR), [STR$](#STR), STRING$(#STRING), [TAN](#TAN), [USR](#USR), [VAL](#VAL), [VAL$](#VAL-1)
 * [Statements](#Statements)
   * [BLOAD](#BLOAD), [BSAVE](#BSAVE), [CALL](#CALL), [CLEAR](#CLEAR), [CLOSE](#CLOSE), [CLS](#CLS), [COLOR](#COLOR), [CONT](#CONT), [COPY](#COPY), [DATA](#DATA), [DEF FN](#DEF-FN), [DELETE](#DELETE), [DIM](#DIM), [EDIT](#EDIT), [END](#END), [ERROR](#ERROR), [FILES](#FILES), [FOR](#FOR), [GOSUB](#GOSUB), [GOTO](#GOTO), [IF](#IF), [INPUT](#INPUT), [KILL](#KILL), [LET](#LET), [LINE](#LINE), [LIST](#LIST), [LOAD](#LOAD), [LOCATE](#LOCATE), [MKDIR](#MKDIR), [NAME](#NAME), [NEW](#NEW), [NEXT](#NEXT), [ON ERROR](#ON-ERROR), [OPEN](#OPEN), [OUT](#OUT), [PALETTE](#PALETTE), [POKE](#POKE), [PRINT](#PRINT), [RANDOMIZE](#RANDOMIZE), [READ](#READ), [REM](#REM), [RENUM](#RENUM), [RMDIR](#RMDIR), [RUN](#RUN), [SAVE](#SAVE), [SCREEN](#SCREEN), [SOUND](#SOUND), [STOP](#STOP), [TRON](#TRON-and-TROFF), [TROFF](#TRON-and-TROFF), [WAIT](#WAIT) 
 * [Errors and messages](#Errors-and-messages)
@@ -209,6 +209,21 @@ Returns the exponential of <code><var>x</var></code>, that is `e` to the power <
 * <code><var>x</var></code> has a string value: <samp>Type mismatch</samp>.
 * <code><var>x</var></code> is larger than the natural logarithm of the maximum single-precision value: <samp>Overflow</samp>.
 
+### FIX
+***
+<code><var>whole</var> <b>= FIX(</b><var>number</var><b>)</b></code>
+
+Returns a <code><var>number</var></code> truncated towards zero.
+
+#### Parameters
+<code><var>number</var></code> is a numeric expression.
+
+#### Notes
+`FIX` truncates towards zero: it removes the fractional part. By contrast, [`INT`](#INT) truncates towards negative infinity.
+
+#### Errors
+* <code><var>number</var></code> is a string expression: <samp>Type mismatch</samp>.
+
 ### FN
 ***
 <code><var>result</var> <b>= FN</b>[ ]<var>name</var> [<b>(</b><var>arg_0</var> [<b>,</b> <var>arg_1</var>] ...<b>)</b></code>
@@ -229,23 +244,6 @@ In Microsoft BASIC, spaces between `FN` and <code><var>name</var></code> are opt
 * The return type is incompatible with the function name's sigil: <samp>Type mismatch</samp>.
 * The function being called is recursive or mutually recursive: <samp>Out of memory</samp>.
 
-### HEX$
-***
-<code><var>hex_repr</var> <b>= HEX$(</b><var>x</var><b>)</b></code>
-
-Returns a string with the hexadecimal representation of <code><var>x</var></code>.
-
-#### Parameters
-<code><var>x</var></code> is a numeric expression in `[0 to 65535]`.
-
-#### Notes
-In Microsoft BASIC, <code><var>x</var></code> is a numeric expression in `[-32768 to 65535]`. 
-
-#### Errors
-* <code><var>x</var></code> is not in `[-32768 to 65535]`: <samp>Overflow</samp>.
-* <code><var>x</var></code> has a string value: <samp>Type mismatch</samp>.
-INKEY$
-	
 ### INKEY$
 ***
 <code><var>key</var> <b>= INKEY$</b></code>
