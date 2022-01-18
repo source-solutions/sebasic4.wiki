@@ -282,6 +282,11 @@ Returns <code><var>number</var></code> truncated towards negative infinity.
 #### Errors
 <code><var>number</var></code> is a string expression, <samp>Type mismatch</samp> .
 
+### LEFT$
+***
+<code><var>child</var> <b>= LEFT$(</b><var>parent</var>, <var>num_chars</var><b>)</b></code>
+...
+
 ### LEN
 ***
 <code><var>length</var> <b>= LEN(</b><var>string</var><b>)</b></code>
@@ -307,6 +312,11 @@ Returns the natural logarithm of <code><var>x</var></code>.
 * <code><var>x</var></code> has a string value: <samp>Type mismatch</samp>.
 * <code><var>x</var></code> is zero or negative: <samp>Illegal function call</samp>.
 
+### MID$
+***
+<code><var>substring</var> <b>= MID$(</b><var>string</var>, <var>position</var> [, <var>length</var><b>)</b></code>
+...
+
 ### PEEK
 ***
 <code><var>value</var> <b>= PEEK(</b><var>address</var><b>)</b></code>
@@ -323,6 +333,11 @@ Currently PEEK only accepts values in the range `[0 to 65535]` and ignores `SEG`
 #### Errors
 * <code><var>address</var></code> has a string value: <samp>Type mismatch</samp>.
 * <code><var>address</var></code> is not in `[-32768 to 65535]`: <samp>Overflow</samp>.
+
+### RIGHT$
+***
+<code><var>child</var> <b>= RIGHT$(</b><var>parent</var>, <var>num_chars</var><b>)</b></code>
+...
 
 ### RND
 ***
