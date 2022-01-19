@@ -116,16 +116,16 @@ Multi-dimensional arrays are stored in column-major order, such that `A(2, 0)` i
 
 The order of precedence of operators is as follows, from tightly bound (high precedence) to loosely bound (low precedence):
 
-10. `^`
-9. `*` `/`
-8. `\`
-7. `MOD`
-6. `+` `-` (unary and binary)
-5. `=` `<>` `<` `>` `<=` `>=`
-4. `NOT` (unary)
-3. `AND`
-2. `OR`
-1. `XOR`
+10\. `^`
+9\. `*` `/`
+8\. `\`
+7\. `MOD`
+6\. `+` `-` (unary and binary)
+5\. `=` `<>` `<` `>` `<=` `>=`
+4\. `NOT` (unary)
+3\. `AND`
+2\. `OR`
+1\. `XOR`
 
 Unlike Microsoft BASIC, `EQV` and `IMP` are not currently supported. SE Basic IV does not support the alternates for _not equal_ (`><`), _greater than or equal_ (`=<`) or _less than or equal_ (`=>`).
 
