@@ -573,7 +573,7 @@ VAL
 ***
 <code><var>value</var> <b>= VAL(</b><var>string</var><b>)</b></code>
 
-Returns the numeric value of the string expression <code><var>string</var></code>. Parsing stops as soon as the first character is encountered that cannot be part of a number. If no characters are parsed, `VAL` returns zero. See the section on [numeric literals](#Numeric-literals) for the recognised number formats.
+Returns the numeric value of the string expression <code><var>string</var></code>. If no characters are parsed, `VAL` returns zero. See the section on [numeric literals](#Numeric-literals) for the recognised number formats.
 
 #### Notes
 Spaces before a number are ignored: `VAL(" 10")` returns `10`. But unlike Microsoft BASIC, spaces inside a number are not ignored.
