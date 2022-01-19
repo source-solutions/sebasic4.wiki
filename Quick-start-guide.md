@@ -32,6 +32,7 @@ Command | Effect
 `LOAD "PROGRAM.BAS"` | Loads the program file named `PROGRAM.BAS` into memory.
 `LIST` | Displays the BASIC code of the current program.
 `RUN` | Starts the current program.
+`RUN "APPLICATION"` | Opens an installed application named `APPLICATION`.
 `SAVE "PROGRAM.BAS"` | Saves the current program to a file named `PROGRAM.BAS`.
 `NEW` | Immediately deletes the current program from memory.
 
