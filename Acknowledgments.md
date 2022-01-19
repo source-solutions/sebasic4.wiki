@@ -20,12 +20,12 @@ SE Basic IV would not exist without those contributing code, reporting bugs, sen
 ### Development led by
 * __Source Solutions, Inc.__
 
+### Development, bug fixes and guidance
+* __Daniel A. Nagy__
+
 ### Testing
 * __Chris Young__
 * __Eduardo Llana Ugalde__
-
-### Bug fixes and guidance
-* __Daniel Nagy__
 
 ### Localization
 * Brazilian Portuguese: __Rodrigo Fernandes__, __Caroline Eira__
@@ -53,18 +53,28 @@ SE Basic IV would not exist without those contributing code, reporting bugs, sen
 * Vietnamese: __Subi Nga__
 
 ### Chloe 280SE project sponsors
-* __Andrew Stephen__
-* __APBDeveloper__
+* __Perifractic__
+* __Sebastian Braunert__
+* __Ricardo Clcagno__
 * __Bruno Silva__
-* __George Schizas__
-* __John Cook__
-* __Matt Myers__
 * __Nikolay Ivanchev__
+* __Andrew Stephen__
+* __John Cook__
+* __George Schizas__
+* __Matt Myers__
+* __APBDeveloper__
+* __Thomas Jager__
 * __Paul Becker__
 * __Robsoft__
-* __Sebastian Braunert__
-* __Thomas Jager__
+* __Ramon Martinez Palomares__
 * __Tom Wilson__
+* __John van der Vuurst__
+* __Igmar Palsenberg__
+* __Matthew Butch__
+* __Benjamin Kleiner__
+* __Gavin Haubelt__
+* __davidb__
+* __Guy Black__
 
 ## Shoulders of giants
 SE Basic IV incorporates code derived from other projects, in particular:
