@@ -35,6 +35,7 @@ Command | Effect
 `RUN "APPLICATION"` | Opens an installed application named `APPLICATION`.
 `SAVE "PROGRAM.BAS"` | Saves the current program to a file named `PROGRAM.BAS`.
 `NEW` | Immediately deletes the current program from memory.
+`OLD` | Restore the program to memory deleted by the last `NEW`. 
 
 Use <kbd>F0</kbd> (NMI) or <kbd>ESC</kbd> to interrupt a running program.
 
