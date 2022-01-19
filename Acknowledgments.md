@@ -15,7 +15,7 @@
 ***
 
 ## Contributors
-SE Basic IV would not exist without those contributing code, reporting bugs, sending in patches and documenting Microsoft BASIC's behavior.
+SE Basic IV would not exist without those contributing code, reporting bugs, sending in patches, documenting Microsoft BASIC's behavior, creating localization and sponsoring the project.
 
 ### Development led by
 * __Source Solutions, Inc.__
