@@ -594,7 +594,7 @@ Evaluates a <code><var>string</var></code> as a string expression. For example
 The string value assigned to `a$` should be an expression using `x$`. For example, `"x$+x$"`. A string value is then assigned to `x$`, for example `"yo"`. `VAL$` strips the quotes of the value of `a$` to get `x$+x$` and evaluates it using the value assigned to `x$` displaying the result `yoyo`.
 
 #### Notes
-This function is not present in Microsoft BASIC. It is seldom used and may be removed in a future release.
+This function is not present in Microsoft BASIC. It is very useful for creating recursive functions.
 
 ## Statements
 ### BLOAD
