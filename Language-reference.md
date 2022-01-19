@@ -1223,7 +1223,7 @@ Sets the value of the memory byte at <code><var>segment</var> * 16 + <var>addres
 ***
 <code><b>PRINT</b> [<b>#</b> <var>stream</var><b>,</b>] [<var>expr_0</var>|<b>;</b>|<b>,</b>|<b>SPC(</b> <var>n</var><b>)</b>|<b>TAB(</b> <var>n</var><b>)</b>] ... [<b>USING</b> <var>format</var><b>;</b> <var>uexpr_0</var> [{<b>;</b>|<b>,</b>} <var>uexpr_1</var>] ... [<b>;</b>|<b>,</b>]]</code>
 
-Writes expressions to the screen, a file or another device. If <code><var>stream</var></code> is specified, output goes to the file or device open under that number.
+Writes expressions to the screen, a file or another device. If <code><var>stream</var></code> is specified, output goes to the file or device open under that number. `?` is a shorthand for `PRINT`.
 
 When writing a string expression to the screen, the following control characters have special meaning. Other characters are shown as their corresponding glyph in the current [codepage]().
 
