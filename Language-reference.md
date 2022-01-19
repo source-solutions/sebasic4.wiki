@@ -355,14 +355,14 @@ Evaluates the user-defined function previously defined with [DEF FN](#DEF-FN) <v
 * <code><var>arg_0</var>, <var>arg_1</var>, ...</code> are expressions, given as parameters to the function.
 
 #### Notes
-In Microsoft BASIC, spaces between `FN` and <code><var>name</var></code> are optional.
+* In Microsoft BASIC, spaces between `FN` and <code><var>name</var></code> are optional.
+* Unlike Microsoft BASIC, in SE Basic IV, functions can be called recursively.
 
 #### Errors
 * No function named <code><var>name</var></code> is defined: <samp>Undefined user function</samp>.
 * The number of parameters differs from the function definition: <samp>Syntax error</samp>.
 * The type of one or more parameters differs from the function definition: <samp>Type mismatch</samp>.
 * The return type is incompatible with the function name's sigil: <samp>Type mismatch</samp>.
-* The function being called is recursive or mutually recursive: <samp>Out of memory</samp>.
 
 ### INKEY$
 ***
