@@ -46,7 +46,7 @@ CHAIN | Load a new program and run it, preserving common variables.
 [LOAD](Language-reference#LOAD) | Read a new program from file.
 MERGE | Overlay a program file onto the current program
 [NEW](Language-reference#NEW) | Clear the current program from memory.
-OLD | Restore the previously cleared program to memory.
+[OLD](Language-reference#OLD) | Restore the previously cleared program to memory.
 [RENUM](Language-reference#RENUM) | Replace the program's line numbers.
 [RUN](Language-reference#RUN) | Start the current program.
 [SAVE](Language-reference#SAVE) | Store the current program to file.
@@ -124,15 +124,14 @@ Function| Description
 --- | ---
 [ASC](Language-reference#ASC) | Character to ordinal value.
 [CHR$](Language-reference#CHR) | Ordinal value to character.
-[HEX$](Language-reference#HEX) | Integer to hexadecimal string representation.
-OCT$ | Integer to octal string representation.
-STR$ | Numeric value to decimal string representation.
+[STR$](Language-reference#STR) | Numeric value to string representation. Defaults to decimal but can support base 2 (BIN$), 8 (OCT$), 16 (HEX$)
 [VAL](Language-reference#VAL) | String representation to numeric value.
 [VAL$](Language-reference#VAL-1) | String representation to string value.
 
 ## String operations
 
 Statement | Description
+---|---
 LSET | Copy a left-justified value into a string buffer.
 MID$ | Copy a value into part of a string buffer.
 RSET | Copy a right-justified value into a string buffer.
@@ -140,12 +139,12 @@ RSET | Copy a right-justified value into a string buffer.
 Function | Description
 --- | ---
 INSTR | Find.
-LEFT$ | Left substring.
+[LEFT$](Language-reference#LEFT) | Left substring.
 [LEN](Language-reference#LEN) | String length.
-MID$ | Substring.
-RIGHT$ | Right substring.
+MID$(Language-reference#MID) | Substring.
+RIGHT$(Language-reference#RIGHT) | Right substring.
 SPACE$ | Repeat spaces.
-STRING$ | Repeat characters.
+STRING$(Language-reference#STRING | Repeat characters.
 
 ## Text and the screen
 
@@ -206,7 +205,7 @@ Function | Description
 [ASIN](Language-reference#ASIN) | Arcsine.
 [COS](Language-reference#COS) | Cosine.
 [EXP](Language-reference#EXP) | Exponential.
-FIX | Truncation.
+[FIX](Language-reference#FIX) | Truncation.
 [INT](Language-reference#INT) | Floor.
 [LOG](Language-reference#LOG) | Natural logarithm.
 [SIN](Language-reference#SIN) | Sine.
@@ -411,8 +410,8 @@ WAIT | Wait for a value on a machine port.
 Function | Description
 --- | ---
 FRE | Amount of free memory.
-INP | Byte at machine port.
-PEEK | Byte at memory address.
+[INP](Language-reference#INP) | Byte at machine port.
+[PEEK](Language-reference#PEEK) | Byte at memory address.
 VARPTR | Memory address of variable
 VARPTR$ | Byte representation of length and memory address of variable
 
