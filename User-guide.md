@@ -96,9 +96,9 @@ __Note__: This will change when tokens are reassigned in a forthcoming update
 
 The following keywords can be abbreviated with a period (`.`) omitting the remaining characters:
 
-`A.UTO` `B.SAVE` `C.OLOR` `D.ELETE` `E.DIT` `F.OR` `G.OSUB` `H.EX$` `K.ILL` `L.ET`
+`A.UTO` ...
 
-`M.KDIR` `N.EXT` `P.RINT` `R.EM` `S.CREEN` `T.ROFF` `U.SR` `V.AL` `W.AIT` `X.OR`
+The exact abbreviations will depend on the final code points of the tokens which have yet to be determined.
 
 ### Matrix keyboards
 It is possible to use SE Basic IV with computers that use simple matrix keyboards. These omit the function keys, but all other keys are accessible:
