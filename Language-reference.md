@@ -150,7 +150,7 @@ Code|Operation|Result
 `x ^ y`|Exponentiation|`x` raised to the power of `y`
 `x * y`|Multiplication|Product of `x` and `y`
 `x / y`|Division|Quotient of `x` and `y`
-`x \\ y`|Truncated division|Integer quotient of `x` and `y`
+`x \ y`|Truncated division|Integer quotient of `x` and `y`
 `x MOD y`|Modulo|Integer remainder of `x` by `y` (with the sign of `x`)
 `x + y`|Addition|Sum of `x` and `y`
 `x - y`|Subtraction|Difference of `x` and `y`
