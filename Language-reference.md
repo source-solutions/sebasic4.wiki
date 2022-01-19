@@ -1255,7 +1255,7 @@ Keyword | Effect
 --- | ---
 `;` | Attaches two expressions tight together; strings will be printed without any space in between, numbers will have one space separating them, in addition to the space or minus sign that indicate the sign of the number.
 `,` | The expression after will be positioned at the next available tab stop.
-`\` | Inserts a newline.
+`'` | Inserts a newline.
 <code>SPC(<var>n</var>)</code> | Produces _`n`_ spaces, where _`n`_ is a numeric expression. If _`n`_ is less than zero, it defaults to zero. If _`n`_ is greater than the file width, it is taken modulo the file width.
 <code>TAB(<var>n</var>)</code> | Moves to column _`n`_, where _`n`_ is a numeric expression. if _`n`_ is less than zero, it defaults to zero. If _`n`_ is greater than the file width, it is taken modulo the file width. If the current column is greater than _`n`_, `TAB` moves to column _`n`_ on the next line.
 
