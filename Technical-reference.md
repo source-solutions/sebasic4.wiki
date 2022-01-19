@@ -234,11 +234,13 @@ In 40 column mode the bitmap is stored in the `even columns` area and the attrib
 
 ## System variables
 ```
+MSTATE      23548   Mouse state.
+JSTATE      23549   Joystick state.
 K-HEAD      23550   Points to head of keyboard buffer.
 K-TAIL      23551   Points to tail of keyboard buffer.
 KSTATE      23552   (8) Keyboard state.
 REPDEL      23560   Delay before keys auto-repeat (in 50ths. of a second); normally 25.
-REPSPD      23561   Delay between key repeats (in 50ths. of a second); normally 2.
+REPPER      23561   Delay between key repeats (in 50ths. of a second); normally 2.
 DEFADD      23562   (2) DEF FN address (offset).
 ONERR       23564   (2) Status of ON ERROR and line to jump to.
 MASKADD     23566   (2) Address of user IM1 routine.
@@ -284,7 +286,7 @@ STRLEN      23666   (2) Used when variables are assigned to.
 T-ADDR      23668   (2) Address of next item in syntax table.
 SEED        23670   (2) Random number seed. Set by RANDOMIZE.
 FRAME       23672   Current frame (0-59).
-TIME_T      23673   (4) POSIX time (unsigned).
+TIME-T      23673   (4) POSIX time (unsigned).
 COORD-Y     23677   Y pixel co-ordinate (0-255).
 COORD-X     23678   X pixel co-ordinate (0-65535).
 NMIADD      23680   Address to jump to on non-maskable interrupt.
@@ -296,8 +298,8 @@ SPOSNL      23690   (2) Lower window position as column/row.
 SCR-CT      23692   (2) Counter used to give “Scroll?” prompt.  
 ATTR-P      23693   Attributes used by mode 0.  
 MASK-P      23694   Mask used by mode 0. Bits which are 1 make the corresponding attribute bit be taken from the screen, not ATTRP.  
-ATTR-T      23695   Temporary version of ATTRP.  
-MASK-T      23696   Temporary version of MASKP.  
+ATTR-T      23695   Temporary version of ATTR-P.  
+MASK-T      23696   Temporary version of MASK-P.  
 P-FLAG      23697   Bit 4 and 5 are set for paper 9, bit 6 and 7 for pen 9.  
 MEMBOT      23698   (30) Calculator’s memory area.  
 DOSVAR      23728   (2) Used by the operating system.  
@@ -327,7 +329,7 @@ The individual bits of certain system variables are flags as follows:
 `7`: Set if trace enabled.
 
 #### FLAGX
-`0`:- Set if handling a simple string.  
+`0`: Set if handling a simple string.  
 `1`: Set if handling a new variable.  
 `5`: Set if in input mode.  
 `7`: Set if handling INPUT LINE.
