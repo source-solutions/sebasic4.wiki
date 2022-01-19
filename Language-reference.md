@@ -127,14 +127,103 @@ The order of precedence of operators is as follows, from tightly bound (high pre
 2. `OR`
 1. `XOR`
 
-Unlike Microsoft BASIC, `EQV` and `IMP` are not currently supported. SE Basic IV does not support the alternates for not equal (`><`), greater than or equal (`=<`) or less than or equal (`=>`).
+Unlike Microsoft BASIC, `EQV` and `IMP` are not currently supported. SE Basic IV does not support the alternates for _not equal_ (`><`), _greater than or equal_ (`=<`) or _less than or equal_ (`=>`).
 
 Expressions within parentheses `()` are evaluated first. All binary operators are left-associative: operators of equal precedence are evaluated left to right.
 
 #### Examples
 
-*E xponentiation is more tightly bound than negation: -1^2 = -(1^2) = -1 but (-1)^2 = 1.
-E*xponentiation is left-associative: 2^3^4 = (2^3)^4 = 4096.
+* Exponentiation is more tightly bound than negation: `-1^2 = -(1^2) = -1` but `(-1)^2 = 1`.
+* Exponentiation is left-associative: `2^3^4 = (2^3)^4 = 4096`.
+
+#### Errors
+
+* If any operator other than `+`, `-` or `NOT` is used without a left operand, an error is raised.
+* At the end of a statement, if any operator is used without a right operand, an error is raised. If this occurs elsewhere inside a statement, such as within brackets, an error is raised.
+
+### Mathematical operators
+
+Mathematical operators operate on numeric expressions only. Note however that `+` can take the role of the [string concatenation](#string-concatenation) operator if both operands are strings.
+
+Code|Operation|Result
+---|---|----
+`x ^ y`|Exponentiation|`x` raised to the power of `y`
+`x * y`|Multiplication|Product of `x` and `y`
+`x / y`|Division|Quotient of `x` and `y`
+`x \\ y`|Truncated division|Integer quotient of `x` and `y`
+`x MOD y`|Modulo|Integer remainder of `x` by `y` (with the sign of `x`)
+`x + y`|Addition|Sum of `x` and `y`
+`x - y`|Subtraction|Difference of `x` and `y`
+`+ y`|Unary Plus|Value of `y`
+`- y`|Negation|Negative value of `y`
+
+#### Notes
+
+The expression `0^0` will return `1` and not raise an error, even though, mathematically, raising zero to the zeroeth power is undefined.
+
+#### Errors
+
+* If either operand is a string, an error will be raised. The exception is `+` which will only raise Type mismatch if either but not both operands are strings.
+* If `y=0`, `x / y`, `x MOD y` and `x \ y` will raise an error.
+* If `x=0` and `y<0`, `x^y` will raise an error.
+* If the result of any operation is too large to fit in a floating-point data type, an error is raised.
+* If operands or result of `\` or `MOD` are not in `[-32768 to 32767]`, an error is raised.
+
+### Relational operators
+
+Relational operators can operate on numeric as well as string operands; however, if one operand is string and the other numeric, an error is raised.
+
+Relational operators return either `0` (for false) or `-1` for true.
+
+
+Code|Operation|Result
+`=`|Equal|True if `a` equals `b`, false otherwise.
+`<>`|Not equal|False if `a` equals `b`, true otherwise.
+`<`|Less than|True if `a` is less than `b`, false otherwise.
+`>`|Greater than|True if `a` is greater than `b`, false otherwise.
+`<=`|Less than or equal|False if `a` is greater than `b`, true otherwise.
+`>=`|Greater than or equal|False if `a` is less than `b`, true otherwise.
+
+When operating on numeric operands, both operands are compared as floating-point numbers according to the usual ordering of numbers. The equals operator tests for equality to within machine precision for the highest-precision of the two operator types.
+
+When comparing strings, the ordering is as follows.
+
+* Two strings are equal only if they are of the same length and every character code of the first string agrees with the corresponding character code of the second. This includes any whitespace or unprintable characters.
+* Each character position of the strings is compared starting with the leftmost character. When a pair of different characters is encountered, the string with the character of lesser [code point](#code-poin) is less than the string with the character of greater code point.
+* If the strings are of different length, but equal up to the length of the shorter string, then the shorter string is less than the longer string.
+
+### Bitwise operators
+
+SE Basic IV has no Boolean type and does not implement Boolean operators. It does, however, implement bitwise operators. In direct mode, SE Basic IV enables characters to be used as a subsitute for typing the operator name.
+
+Character|Code
+---|---
+`~`|`NOT`
+`&`|`AND`
+`\|`|`OR`
+
+Bitwise operators operate on numeric expressions only. Floating-point operands are rounded to integers before being used.
+
+Code|Operation|Result
+---|---|---
+`NOT y`|Complement|`-y-1`
+`x AND y`|Bitwise conjunction|The bitwise `AND` of `x` and `y`
+`x OR y`|Bitwise disjunction|The bitwise `OR` of `x` and `y`
+`x XOR y`|Bitwise exclusive or|The bitwise `XOR` of `x` and `y`
+
+These operators can be used as Boolean operators only if `-1` is used to represent _true_ while `0` represents false. Note that SE Basic IV represents negative integers using the two's complement, so `NOT 0 = -1`. The Boolean interpretation of bitwise operators is given in the table below.
+
+Code|Operation|Result
+`NOT y`|Logical negation|True if `y` is false and vice versa
+`x AND y`|Conjunction|Only true if both `x` and `y` are true
+`x OR y`|Disjunction|Only false if both `x` and `y` are false
+`x XOR y`|Exclusive or|True if the truth values of `x` and `y` differ
+
+Be aware that when used on integers other than `0` and `-1`, bitwise operators can not be interpreted as Boolean operators. For example, `2 AND 1` returns `0`.
+
+#### Errors
+
+If either (but not both) operands to a concatenation are numeric, an error will be raised.
 
 ## Functions
 _Functions_ can only be used as part of an expression within a statement; they may take input values between parentheses and produce a return value. For example, in `PRINT ABS(-1)` the `ABS` function is used in an expression within a `PRINT` statement; in `Y = SQR(X) + 2` the `SQR` function is used in an expression within a `LET` statement.
