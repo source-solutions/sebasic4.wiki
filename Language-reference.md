@@ -118,7 +118,7 @@ The order of precedence of operators is as follows, from tightly bound (high pre
 
 10. `^`
 9. `*` `/`
-8. `\\`
+8. `\`
 7. `MOD`
 6. `+` `-` (unary and binary)
 5. `=` `<>` `<` `>` `<=` `>=`
