@@ -122,7 +122,7 @@ SE Basic IV is developed using [Git](https://git-scm.com/) source control and th
 
 The preferred IDE is _Visual Studio Code_ (https://code.visualstudio.com/) with Maziac's _Z80 Debugger_ extension (install from the app).
 
-The compiler is _RASM_, although Windows also requires the _Zeus Command Line_ assembler. The emulator is _ZEsarUX_. Binaries are included in the repository.
+The compiler is _RASM_, although Windows also requires the _Zeus Command Line_ assembler. The emulator is _ZEsarUX_ on macOS and Windows (binaries are included in the repository). On Linux, ZEsarUX has a bug which prevents mounting a folder as a file system. Therefore, we use Linux with the _FUSE_ emulator exclusively to develop the file system. You can run ZEsarUX on Linux, but you will need to create a suitable image file.
 
 These steps are valid for Linux, macOS and Windows:
 
@@ -135,6 +135,8 @@ You can now use the build scripts within Visual Studio Code to build the project
 ### macOS
 
 The Universal Mac/Windows application must be compressed on a Mac. Copy the `ChloeVM` application into a folder called `ChloeVM`. From the __Terminal__, navigate to the `ChloeVM` folder and enter `zip -r ChloeVM.zip . -x ".*" -x "__MACOSX"`. This creates a file suitable for distribution to Mac and Windows users that preserves the UNIX file permisisons.
+
+__Note__: Currently the VM binary is x64. This runs fine under Rosetta 2. The VM builds on ARM64, but we'll stick to distributing the x64 version until Apple drops support for Rosetta 2.
 
 ### Windows 
 
