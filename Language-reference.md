@@ -39,7 +39,7 @@ _`italic`_: Replace with appropriate metavariable.
 ## Definitions
 A _program line_ consists of a line number followed by a compound statement. Program lines are terminated by a `CR` or by the end of the file.
 
-A _line number_ is a whole number in the range `[1 to 16383]`. Note that Microsoft BASIC supports line numbers in the range [0 to 65529]. 
+A _line number_ is a whole number in the range `[1 to 16383]`. Note that Microsoft BASIC supports line numbers in the range `[0 to 65529]`. 
 
 A _compound statement_ consists of [statements](#Statements) separated by colons:
 
@@ -102,8 +102,39 @@ Currently, the array `A()` is separate from the scalar variables of the same nam
 SE Basic IV recognizes three variable types. Strings are indicated with a `$` suffix. Whole numbers in the range `-65536 to 65535` are stored as integers. All other numbers are stored as extended-precision floating-point numbers precise to ~9 significant figures.
 
 ### Arrays
+Arrays are indexed with round brackes. Multidimensional arrays are specified by separating the indeces with commas: `A(0, 0)`, `A(0, 0, 0)`, and so on.
+
+By default, arrays are indexed from `1`. In Microsoft BASIC arrays are indexed from `0`, but this can be changed using `OPTION BASE 1`.
+
+Arrays can be allocated by specifying the largets allowed index using [DIM](#DIM).  Unlike Microsoft BASIC, if all indeces of the array are `10` or less, they _must_ be explicitly allocated. Also, it is not necessary to perform any actions beofre re-allocating an array.
+
+Multi-dimensional arrays are stored in column-major order, such that `A(2, 0)` immediately follows `A(1,0)`.
 
 ## Operators
+
+### Order of precedence
+
+The order of precedence of operators is as follows, from tightly bound (high precedence) to loosely bound (low precedence):
+
+10. `^`
+9. `*` `/`
+8. `\\`
+7. `MOD`
+6. `+` `-` (unary and binary)
+5. `=` `<>` `<` `>` `<=` `>=`
+4. `NOT` (unary)
+3. `AND`
+2. `OR`
+1. `XOR`
+
+Unlike Microsoft BASIC, `EQV` and `IMP` are not currently supported. SE Basic IV does not support the alternates for not equal (`><`), greater than or equal (`=<`) or less than or equal (`=>`).
+
+Expressions within parentheses `()` are evaluated first. All binary operators are left-associative: operators of equal precedence are evaluated left to right.
+
+#### Examples
+
+*E xponentiation is more tightly bound than negation: -1^2 = -(1^2) = -1 but (-1)^2 = 1.
+E*xponentiation is left-associative: 2^3^4 = (2^3)^4 = 4096.
 
 ## Functions
 _Functions_ can only be used as part of an expression within a statement; they may take input values between parentheses and produce a return value. For example, in `PRINT ABS(-1)` the `ABS` function is used in an expression within a `PRINT` statement; in `Y = SQR(X) + 2` the `SQR` function is used in an expression within a `LET` statement.
