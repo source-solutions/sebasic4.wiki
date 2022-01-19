@@ -5,7 +5,7 @@
 
 ## SE Basic IV interpreter
 
-__Copyright © 1981-2020 Source Solutions, Inc.__
+__Copyright © 1981-2022 Source Solutions, Inc.__
 
 _Source code available at [https://github.com/cheveron/sebasic4](https://github.com/cheveron/sebasic4)_.
 
@@ -21,7 +21,7 @@ This program is derived in part from __T/S1000 BASIC__ by John Grant and Steven 
 
 __Copyright © 2014-2019 Rob Hagemans.__
 
-__Copyright © 2012-2020 Source Solutions, Inc.__
+__Copyright © 2012-2022 Source Solutions, Inc.__
 
 This work is licensed under a [Creative Commons Attribution-ShareAlike 4.0 International License](http://creativecommons.org/licenses/by-sa/4.0/legalcode).
 
