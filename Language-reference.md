@@ -356,7 +356,7 @@ Evaluates the user-defined function previously defined with [DEF FN](#DEF-FN) <v
 
 #### Notes
 * In Microsoft BASIC, spaces between `FN` and <code><var>name</var></code> are optional.
-* Unlike Microsoft BASIC, in SE Basic IV, functions can be called recursively.
+* Unlike Microsoft BASIC, in SE Basic IV, functions can be called recursively, albeit without tail call optimization.
 
 #### Errors
 * No function named <code><var>name</var></code> is defined: <samp>Undefined user function</samp>.
@@ -573,10 +573,12 @@ VAL
 ***
 <code><var>value</var> <b>= VAL(</b><var>string</var><b>)</b></code>
 
-Returns the numeric value of the string expression <code><var>string</var></code>. If no characters are parsed, `VAL` returns zero. See the section on [numeric literals](#Numeric-literals) for the recognised number formats.
+Returns the numeric value of the string expression <code><var>string</var></code>. See the section on [numeric literals](#Numeric-literals) for the recognised number formats.
 
 #### Notes
 Spaces before a number are ignored: `VAL(" 10")` returns `10`. But unlike Microsoft BASIC, spaces inside a number are not ignored.
+
+Unlike Microsoft BASIC, expressions inside the string expression are also evaluated. For example, `VAL "5+5"` returns 10 and `VAL "foo"` returns the value of variable `foo`.
 
 #### Errors
 <code><var>string</var></code> has a number value: <samp>Type mismatch</samp>.
@@ -594,7 +596,7 @@ Evaluates a <code><var>string</var></code> as a string expression. For example
 The string value assigned to `a$` should be an expression using `x$`. For example, `"x$+x$"`. A string value is then assigned to `x$`, for example `"yo"`. `VAL$` strips the quotes of the value of `a$` to get `x$+x$` and evaluates it using the value assigned to `x$` displaying the result `yoyo`.
 
 #### Notes
-This function is not present in Microsoft BASIC. It is very useful for creating recursive functions.
+This function is not present in Microsoft BASIC. It is very useful for creating recursive functions, if used together with `AND` applied to string arguments, allowing for selective evaluation.
 
 ## Statements
 ### BLOAD
