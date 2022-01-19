@@ -169,6 +169,14 @@ The expression `0^0` will return `1` and not raise an error, even though, mathem
 * If the result of any operation is too large to fit in a floating-point data type, an error is raised.
 * If operands or result of `\` or `MOD` are not in `[-32768 to 32767]`, an error is raised.
 
+### String operators
+
+Code|Operation|Result
+---|---|----
+`x$ + y$` | Concatenation | The contents of `x$` followed by the contents of `y$`
+`x$ * y` | Repetition | The contents of `x$` is repeated `y` times. If `y` is negative, the result is mirrored.
+`x$ AND y` | Selection | If `y` is zero, the result is an empty string, otherwise `x$`
+
 ### Relational operators
 
 Relational operators can operate on numeric as well as string operands; however, if one operand is string and the other numeric, an error is raised.
