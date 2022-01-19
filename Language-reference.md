@@ -185,6 +185,7 @@ Relational operators return either `0` (for false) or `-1` for true.
 
 
 Code|Operation|Result
+---|---|---
 `=`|Equal|True if `a` equals `b`, false otherwise.
 `<>`|Not equal|False if `a` equals `b`, true otherwise.
 `<`|Less than|True if `a` is less than `b`, false otherwise.
