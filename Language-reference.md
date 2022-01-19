@@ -9,6 +9,7 @@
 * [Operators](#Operators)
   * [Order of precedence](#order-of-precedence)
   * [Mathematical operators](#mathematical-operators)
+  * [String operators](#string-operators)
   * [Relational operators](#relational-operators)
   * [Bitwise operators](#bitwise-operators)
 * [Functions](#Functions)
