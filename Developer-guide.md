@@ -23,7 +23,7 @@
 
 # Build applications
 
-Applications are stored as a collection of files and folders within a folder in a top-level folder called `PROGRAMS`. Application names can be any length and contain any valid FAT32 filename character (including space). In SE Basic IV 4.2, applications are launched with `RUN "MY APP NAME"`. The application name is truncated to derive the folder and binary filenames and spaces are converted to underscores.
+Applications are stored as a collection of files and folders within a folder in a top-level folder called `PROGRAMS`. Application names can be any length and contain any valid FAT-32 filename character (including space). In SE Basic IV 4.2, applications are launched with `RUN "MY APP NAME"`. The application name is truncated to derive the folder and binary filenames and spaces are converted to underscores.
 ```
 PROGRAMS
 |----------- MY_APP_N.AME
