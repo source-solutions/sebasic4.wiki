@@ -340,25 +340,6 @@ Returns the 16-bit value of the memory at  <code><var>segment</var> * 16 + <var>
 #### Parameters
 <code><var>address</var></code> is a numeric expression in `[-32768 to 65535]`. Negative values are interpreted as their two's complement.
 
-### DPOKE
-***
-<code><b>DPOKE</b> <var>address</var><b>,</b> <var>value</var></code>
-
-Sets the 16-bit value of the memory byte pair at <code><var>segment</var> * 16 + <var>address</var></code> to <code><var>value</var></code>, where <code><var>segment</var></code> is the current segment set with [DEF SEG](#DEF-SEG).
-
-#### Parameters
-* <code><var>address</var></code> is a numeric expression in `[-32768 to 65535]`. Negative values are interpreted as their two's complement.
-* <code><var>value</var></code> is a numeric expression in <code>[0 to 255]</code>.
-
-#### Notes
-* `DEF SEG` is not yet implemented in SE Basic IV.
-
-#### Errors
-* <code><var>address</var></code> or <code><var>value</var></code> has a string value: <samp>Type mismatch</samp>.
-* <code><var>address</var></code> is not in `[-32768 to 65535]`: <samp>Overflow</samp>.
-* <code><var>value</var></code> is not in <code>[-32768 to 32767]</code>: <samp>Overflow</samp>.
-* <code><var>value</var></code> is not in <code>[0 to 65535]</code>: <samp>Illegal function call</samp>.
-
 ### EXP
 ***
 <code><var>y</var> <b>= EXP(</b><var>x</var><b>)</b></code>
@@ -885,6 +866,25 @@ Allocates memory for arrays. The `DIM` statement also fixes the number of indice
 * <code><var>limit_0</var>, <var>limit_1</var>, ...</code> are not within <code>[-32768 to 32767]</code>: <samp>Overflow</samp>.
 * <code><var>limit_0</var>, <var>limit_1</var>, ...</code> are negative: <samp>Illegal function call</samp>.
 * The array exceeds the size of available variable space: <samp>Out of memory</samp>.
+
+### DPOKE
+***
+<code><b>DPOKE</b> <var>address</var><b>,</b> <var>value</var></code>
+
+Sets the 16-bit value of the memory byte pair at <code><var>segment</var> * 16 + <var>address</var></code> to <code><var>value</var></code>, where <code><var>segment</var></code> is the current segment set with [DEF SEG](#DEF-SEG).
+
+#### Parameters
+* <code><var>address</var></code> is a numeric expression in `[-32768 to 65535]`. Negative values are interpreted as their two's complement.
+* <code><var>value</var></code> is a numeric expression in <code>[0 to 255]</code>.
+
+#### Notes
+* `DEF SEG` is not yet implemented in SE Basic IV.
+
+#### Errors
+* <code><var>address</var></code> or <code><var>value</var></code> has a string value: <samp>Type mismatch</samp>.
+* <code><var>address</var></code> is not in `[-32768 to 65535]`: <samp>Overflow</samp>.
+* <code><var>value</var></code> is not in <code>[-32768 to 32767]</code>: <samp>Overflow</samp>.
+* <code><var>value</var></code> is not in <code>[0 to 65535]</code>: <samp>Illegal function call</samp>.
 
 ### EDIT
 ***
