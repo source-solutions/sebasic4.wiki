@@ -874,8 +874,8 @@ Allocates memory for arrays. The `DIM` statement also fixes the number of indice
 Sets the 16-bit value of the memory byte pair at <code><var>segment</var> * 16 + <var>address</var></code> to <code><var>value</var></code>, where <code><var>segment</var></code> is the current segment set with [DEF SEG](#DEF-SEG).
 
 #### Parameters
-* <code><var>address</var></code> is a numeric expression in `[-32768 to 65535]`. Negative values are interpreted as their two's complement.
-* <code><var>value</var></code> is a numeric expression in <code>[0 to 255]</code>.
+* <code><var>address</var></code> is a numeric expression in `[0to 65535]`. Negative values are interpreted as their two's complement.
+* <code><var>value</var></code> is a numeric expression in <code>[0 to 65535]</code>.
 
 #### Notes
 * `DEF SEG` is not yet implemented in SE Basic IV.
