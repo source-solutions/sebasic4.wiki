@@ -74,17 +74,17 @@ Function key | Command
 <kbd>F0</kbd> | `NMI`
 <kbd>F1</kbd> | `LIST`
 <kbd>F2</kbd> | `RUN` <kbd>Return</kbd>
-<kbd>F3</kbd> | `LOAD"`
-<kbd>F4</kbd> | `SAVE"`
+<kbd>F3</kbd> | `LOAD "`
+<kbd>F4</kbd> | `SAVE "`
 <kbd>F5</kbd> | `CONT` <kbd>Return</kbd>
 <kbd>F6</kbd> | `COLOR 7,1` <kbd>Return</kbd>
 <kbd>F7</kbd> | `TRON` <kbd>Return</kbd>
 <kbd>F8</kbd> | `TROFF` <kbd>Return</kbd>
 <kbd>F9</kbd> | `EDIT`
 <kbd>F10</kbd> | `SCREEN`
-<kbd>F11</kbd> | `BLOAD"`
-<kbd>F12</kbd> | `BSAVE"`
-<kbd>F13</kbd> | `AUTO`
+<kbd>F11</kbd> | `BLOAD "`
+<kbd>F12</kbd> | `BSAVE "`
+<kbd>F13</kbd> | `GOSUB`
 <kbd>F14</kbd> | `GOTO`
 <kbd>F15</kbd> | `KEY`
 
