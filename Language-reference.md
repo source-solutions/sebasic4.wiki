@@ -717,8 +717,8 @@ Closes files. If no file numbers are specified, all open files are closed. The h
 * No error is raised if the specified file numbers were not open.
 
 #### Errors
-* <code><var>file_1</var>, <var>file_2</var>, ...</code> are not in <code>[-32768 to 32767]</code>: <samp>Overflow</samp>.
-* <code><var>file_1</var>, <var>file_2</var>, ...</code> are not in <code>[0 to 255]</code>: <samp>Illegal function call</samp>.
+* <code><var>file_1</var>, <var>file_2</var>, ...</code> are not in `[-32768 to 32767]`: <samp>Overflow</samp>.
+* <code><var>file_1</var>, <var>file_2</var>, ...</code> are not in `[0 to 255]`: <samp>Illegal function call</samp>.
 * <code><var>file_1</var>, <var>file_2</var>, ...</code> have a string value: <samp>Type mismatch</samp>.
 * The statement ends in a comma, <samp>Missing operand</samp>.
 * If an error occurs, only the files before the erratic value are closed.
@@ -737,8 +737,8 @@ Clears the screen or part of it. If <code><var>x</var></code> is not specified, 
 
 #### Errors
 * <code><var>x</var></code> is has a string value: <samp>Type mismatch</samp>.
-* <code><var>x</var></code> is not in <code>[-32768 to 32767]</code>: <samp>Overflow</samp> .
-* <code><var>x</var></code> is not in <code>[0, 1, 2]</code>: <samp>Illegal function call</samp>.
+* <code><var>x</var></code> is not in `[-32768 to 32767]`: <samp>Overflow</samp> .
+* <code><var>x</var></code> is not in `[0, 1, 2]`: <samp>Illegal function call</samp>.
 * If an error occurs, the screen is not cleared.
 
 ### COLOR
@@ -757,8 +757,8 @@ Changes the current foreground and background attributes. All new characters pri
 
 #### Errors
 * Any of the parameters has a string value: <samp>Type mismatch</samp>.
-* Any of the parameters is not in <code>[-32768 to 32767]</code>: <samp>Overflow</samp>.
-* <code><var>foreground</var></code> is not in <code>[0 to 31]</code>, <code><var>background</var></code> is not in <code>[0 to 15]</code> or <code><var>border</var></code> is not in <code>[0 to 15]</code>: <samp>Illegal function call</samp>.
+* Any of the parameters is not in `[-32768 to 32767]`: <samp>Overflow</samp>.
+* <code><var>foreground</var></code> is not in `[0 to 31]`, <code><var>background</var></code> is not in `[0 to 15]` or <code><var>border</var></code> is not in `[0 to 15]`: <samp>Illegal function call</samp>.
 * Statement is used in <code>SCREEN 2</code>: <samp>Illegal function call</samp>.
 
 ### COPY
@@ -833,7 +833,7 @@ Defines a function called [FN](#FN) <var>name</var></code> (or <code>FN<var> nam
 Deletes a range of lines from the program. Also stops program execution and returns control to the user.
 
 #### Parameters
-* <code><var>line_number_0</var></code> and <code><var>line_number_1</var></code> are line numbers in the range <code>[0 to 65529]</code>, specifying the inclusive range of line numbers to delete.
+* <code><var>line_number_0</var></code> and <code><var>line_number_1</var></code> are line numbers in the range `[0 to 65529]`, specifying the inclusive range of line numbers to delete.
 * A <code>.</code> indicates the last line edited.
 * If the start point is omitted, the range will start at the start of the program.
 * If the end point is omitted, the range will end at the end of the program.
@@ -863,7 +863,7 @@ Allocates memory for arrays. The `DIM` statement also fixes the number of indice
 * An index is empty: <samp>Syntax error</samp>.
 * An index is missing at the end: <samp>Missing operand</samp>.
 * <code><var>limit_0</var>, <var>limit_1</var>, ...</code> have a string value: <samp>Type mismatch</samp>.
-* <code><var>limit_0</var>, <var>limit_1</var>, ...</code> are not within <code>[-32768 to 32767]</code>: <samp>Overflow</samp>.
+* <code><var>limit_0</var>, <var>limit_1</var>, ...</code> are not within `[-32768 to 32767]`: <samp>Overflow</samp>.
 * <code><var>limit_0</var>, <var>limit_1</var>, ...</code> are negative: <samp>Illegal function call</samp>.
 * The array exceeds the size of available variable space: <samp>Out of memory</samp>.
 
@@ -874,8 +874,8 @@ Allocates memory for arrays. The `DIM` statement also fixes the number of indice
 Sets the 16-bit value of the memory byte pair at <code><var>segment</var> * 16 + <var>address</var></code> to <code><var>value</var></code>, where <code><var>segment</var></code> is the current segment set with [DEF SEG](#DEF-SEG).
 
 #### Parameters
-* <code><var>address</var></code> is a numeric expression in `[0to 65535]`. Negative values are interpreted as their two's complement.
-* <code><var>value</var></code> is a numeric expression in <code>[0 to 65535]</code>.
+* <code><var>address</var></code> is a numeric expression in `[0 to 65535]`. Negative values are interpreted as their two's complement.
+* <code><var>value</var></code> is a numeric expression in `[0 to 65535]`.
 
 #### Notes
 * `DEF SEG` is not yet implemented in SE Basic IV.
@@ -883,8 +883,8 @@ Sets the 16-bit value of the memory byte pair at <code><var>segment</var> * 16 +
 #### Errors
 * <code><var>address</var></code> or <code><var>value</var></code> has a string value: <samp>Type mismatch</samp>.
 * <code><var>address</var></code> is not in `[-32768 to 65535]`: <samp>Overflow</samp>.
-* <code><var>value</var></code> is not in <code>[-32768 to 32767]</code>: <samp>Overflow</samp>.
-* <code><var>value</var></code> is not in <code>[0 to 65535]</code>: <samp>Illegal function call</samp>.
+* <code><var>value</var></code> is not in `[-32768 to 32767]`: <samp>Overflow</samp>.
+* <code><var>value</var></code> is not in `[0 to 65535]`: <samp>Illegal function call</samp>.
 
 ### EDIT
 ***
@@ -895,7 +895,7 @@ Displays the specified program line with the cursor positioned for editing. <cod
 #### Errors
 * No line_number is specified: <samp>Undefined line number</samp>.
 * More characters are written after the line number: <samp>Illegal function call</samp>.
-* <code><var>line_number</var></code> is not in <code>[0 to 65529]</code>: <samp>Illegal function call</samp>.
+* <code><var>line_number</var></code> is not in `[0 to 65529]` <samp>Illegal function call</samp>.
 * The specified line number does not exist: <samp>Undefined line number</samp>.
 
 ### END
@@ -915,8 +915,8 @@ Raises the error with number <code><var>error_number</var></code>.
 
 #### Errors
 * <code><var>error_number</var></code> has a string value: <samp>Type mismatch</samp>.
-* <code><var>error_number</var></code> is not in  <code>[-32768 to 32767]</code>: <samp>Overflow</samp>.
-* <code><var>error_number</var></code> is not in <code>[1 to 255]</code>: <samp>Illegal function call</samp>.
+* <code><var>error_number</var></code> is not in  `[-32768 to 32767]`: <samp>Overflow</samp>.
+* <code><var>error_number</var></code> is not in `1 to 255]`: <samp>Illegal function call</samp>.
 
 ### FILES
 ***
@@ -951,7 +951,7 @@ Initially, <code><var>loop_var</var></code> is set to <code><var>start</var></co
 * No <code>NEXT</code> statement is found to match the <code>FOR</code> statement: <samp>FOR without NEXT</samp> occurs at the <code>FOR</code> statement.
 * <code><var>loop_var</var></code> is a string variable or <code><var>start</var></code>, <code><var>stop</var></code>, or <code><var>end</var></code> has a string value: <samp>Type mismatch</samp>.
 * <code><var>loop_var</var></code> is an array element: <samp>Syntax error</samp> .
-* <code><var>loop_var</var></code> is an integer variable and a <code><var>start</var></code>, <code><var>stop</var></code> or <code><var>step</var></code> is outside the range <code>[-32768, 32767]</code>: <samp>Overflow</samp> .
+* <code><var>loop_var</var></code> is an integer variable and a <code><var>start</var></code>, <code><var>stop</var></code> or <code><var>step</var></code> is outside the range `[-32768, 32767]`: <samp>Overflow</samp> .
 
 ### GOSUB
 ***
@@ -1077,7 +1077,7 @@ When listing to the screen, the same control characters are recognised as in the
 * There is no `LLIST` command. Instead, `LIST` can be directed to the printer stream using `LIST #`.
 
 #### Parameters
-* <code><var>line_number_0</var></code> and <code><var>line_number_1</var></code> are line numbers in the range <code>[0 to 65529]</code> or a <code>.</code> to indicate the last line edited. The line numbers do not need to exist; they specify a range. If the range is empty, nothing is printed.
+* <code><var>line_number_0</var></code> and <code><var>line_number_1</var></code> are line numbers in the range `[0 to 65529]` or a <code>.</code> to indicate the last line edited. The line numbers do not need to exist; they specify a range. If the range is empty, nothing is printed.
 * The string expression <code><var>file_spec</var></code> is a valid [file specification](#file-specification) indicating the file to list to. If this file already exists, it will be overwritten.
 
 #### Errors
@@ -1118,10 +1118,10 @@ Set the next print position to <code><var>row</var></code>, <code><var>col</var>
 
 #### Errors
 * Any parameter has a string value: <samp>Type mismatch</samp>.
-* Any parameter is not in <code>[-32768 to 32767]</code>: <samp>Overflow</samp>.
+* Any parameter is not in `[-32768 to 32767]`: <samp>Overflow</samp>.
 * <code><var>row</var></code> is outside the current view area: <samp>Illegal function call</samp>.
 * <code><var>col</var></code> is greater than the current width: <samp>Illegal function call</samp>.
-* <code><var>cursor_visible</var></code> is not in <code>[0, 1]</code> (<code>[0 to 255]</code> on Tandy/PCjr): <samp>Illegal function call</samp>.
+* <code><var>cursor_visible</var></code> is not in `[0, 1]` (`[0 to 255]` on Tandy/PCjr): <samp>Illegal function call</samp>.
 
 ### MKDIR
 ***
@@ -1174,7 +1174,7 @@ Iterates a <code>FOR to NEXT</code> loop: increments the loop variable and jumps
 #### Errors
 * No <code>FOR</code> statement is found to match the <code>NEXT</code> statement and variables: <samp>NEXT without FOR</samp>.
 * <code><var>var_0</var>, <var>var_1</var>, ...</code> are string variables: <samp>NEXT without FOR</samp>.
-* The (implicit or explicit) loop variable is an integer variable and is taken outside the range <code>[-32768, 32767]</code> when incremented after the final iteration: <samp>Overflow</samp>.
+* The (implicit or explicit) loop variable is an integer variable and is taken outside the range `[-32768, 32767]` when incremented after the final iteration: <samp>Overflow</samp>.
 
 ### OLD
 ***
@@ -1223,13 +1223,13 @@ Sends a byte to an emulated machine port.
 
 #### Parameters
 * <code><var>port</var></code> is a numeric expression in `[0 to 65535]`.
-* <code><var>value</var></code> is a numeric expression in <code>[0 to 255]</code>.
+* <code><var>value</var></code> is a numeric expression in `[0 to 255]`.
 
 #### Errors
 * <code><var>port</var></code> or <code><var>value</var></code> has a string value: <samp>Type mismatch</samp>.
 * <code><var>port</var></code> is not in `[0 to 65535]`: <samp>Overflow</samp>.
-* <code><var>value</var></code> is not in <code>[0 to 32767]</code>: <samp>Overflow</samp>.
-* <code><var>value</var></code> is not in <code>[0 to 255]</code>: <samp>Illegal function call</samp>.
+* <code><var>value</var></code> is not in `[0 to 32767]`: <samp>Overflow</samp>.
+* <code><var>value</var></code> is not in `[0 to 255]`: <samp>Illegal function call</samp>.
 
 ### PALETTE
 ***
@@ -1246,7 +1246,7 @@ Colors are entered in compressed RGB format (lowest to highest bit). The red and
 
 #### Errors
 * <code><var>attrib</var></code> or <code><var>colour</var></code> has a string value: <samp>Type mismatch</samp>.
-* <code><var>attrib</var></code> or <code><var>colour</var></code> is not in <code>[ to 32767]</code>: <samp>Overflow</samp>
+* <code><var>attrib</var></code> or <code><var>colour</var></code> is not in `[ to 32767]`: <samp>Overflow</samp>
 * <code><var>attrib</var></code> or <code><var>colour</var></code> is not in range: <samp>Illegal function call</samp>
 
 
@@ -1259,7 +1259,7 @@ Sets the value of the memory byte at <code><var>segment</var> * 16 + <var>addres
 
 #### Parameters
 * <code><var>address</var></code> is a numeric expression in `[-32768 to 65535]`. Negative values are interpreted as their two's complement.
-* <code><var>value</var></code> is a numeric expression in <code>[0 to 255]</code>.
+* <code><var>value</var></code> is a numeric expression in `[0 to 255]`.
 
 #### Notes
 * `DEF SEG` is not yet implemented in SE Basic IV.
@@ -1267,8 +1267,8 @@ Sets the value of the memory byte at <code><var>segment</var> * 16 + <var>addres
 #### Errors
 * <code><var>address</var></code> or <code><var>value</var></code> has a string value: <samp>Type mismatch</samp>.
 * <code><var>address</var></code> is not in `[-32768 to 65535]`: <samp>Overflow</samp>.
-* <code><var>value</var></code> is not in <code>[-32768 to 32767]</code>: <samp>Overflow</samp>.
-* <code><var>value</var></code> is not in <code>[0 to 255]</code>: <samp>Illegal function call</samp>.
+* <code><var>value</var></code> is not in `[-32768 to 32767]`: <samp>Overflow</samp>.
+* <code><var>value</var></code> is not in `[0 to 255]`: <samp>Illegal function call</samp>.
 
 ### PRINT
 ***
@@ -1321,7 +1321,7 @@ Seeds the random number generator with <code><var>expr</var></code>. If no seed 
 
 #### Errors
 * <code><var>expr</var></code> has a string value: <samp>Illegal function call</samp>.
-* The user provides a seed outside <code>[-32768 to 32767]</code> at the prompt: <samp>Overflow</samp>.
+* The user provides a seed outside `[-32768 to 32767]` at the prompt: <samp>Overflow</samp>.
 
 ### READ
 ***
@@ -1445,7 +1445,7 @@ The driver for `SCREEN 1` is stored in RAM and can be replaced with a driver for
 #### Errors
 * No parameters are specified: <samp>Missing operand</samp>.
 * Any parameter has a string value: <samp>Type mismatch</samp>.
-* Any parameter is not in <code>[-32768 to 32767]</code>: <samp>Overflow</samp>.
+* Any parameter is not in `[-32768 to 32767]`: <samp>Overflow</samp>.
 * <code><var>mode</var></code> is not an available video mode number for your video card setting: <samp>Illegal function call</samp>.
 
 ### SOUND
@@ -1457,8 +1457,8 @@ Produces a sound at <code><var>frequency</var></code> Hz for <code><var>duration
 If <code>PLAY "MB"</code> has been executed, <code>SOUND</code> plays in the background. If <code>PLAY "MF"</code> has been executed, sound plays in the foreground and the interpreter blocks until the sound is finished. Foreground mode is default. Unlike [](#PLAY">PLAY</a></code>, the sound played by the most recent <code>SOUND</code> statement always plays in the background, even if <code>PLAY "MF"</code> has been entered. In background mode, each <code>SOUND</code> statement counts as 1 toward the length of the queue reported by the [](#PLAY-function">PLAY</a></code> function.
 
 #### Parameters
-* <code><var>frequency</var></code> is a numeric expression in <code>[37 to 32767]</code> or <code>0</code> (for <code>syntax={advanced | pcjr}</code>) or in <code>[-32768 to 32767]</code> (for <code>syntax=tandy</code>).
-* <code><var>duration</var></code> is a numeric expression in <code>[0 to 65535]</code>.
+* <code><var>frequency</var></code> is a numeric expression in `[37 to 32767]` or `0` (for <code>syntax={advanced | pcjr}</code>) or in `[-32768 to 32767]` (for <code>syntax=tandy</code>).
+* <code><var>duration</var></code> is a numeric expression in `[0 to 65535]`.
 * <code><var>volume</var></code> is a numeric expression in [0, 15]. 0 is silent, 15 is full volume; every step less reduces the volume by 2 dB. (For <code>syntax={pcjr | tandy}</code>)
 * <code><var>voice</var></code> is a numeric expression in [0, 2], indicating which of the three tone voice channels is used for this sound. (For [](#--syntax">syntax</a>={pcjr | tandy}</code>)
 
@@ -1473,10 +1473,10 @@ If <code>PLAY "MB"</code> has been executed, <code>SOUND</code> plays in the bac
 * <code><var>frequency</var></code> is not in its allowed range, and <code><var>duration</var></code> is not zero: <samp>Illegal function call</samp>.
 * <code><var>duration</var></code> is zero and more than two arguments are specified: <samp>Syntax error</samp>.
 * [](#--syntax">syntax</a>={ pcjr | tandy }</code> is not set and more than two arguments are specified: <samp>Syntax error</samp>.
-* <code><var>frequency</var></code> is not in <code>[-32768 to 32767]</code>: <samp>Overflow</samp>.
-* <code><var>duration</var></code> is not in <code>[-65535 to 65535]</code>: <samp>Illegal function call</samp>.
-* <code><var>volume</var></code> is not in <code>[0 to 15]</code>: <samp>Illegal function call</samp>.
-* <code><var>voice</var></code> is not in <code>[0 to 2]</code>: <samp>Illegal function call</samp>.
+* <code><var>frequency</var></code> is not in `[-32768 to 32767]`: <samp>Overflow</samp>.
+* <code><var>duration</var></code> is not in `[-65535 to 65535]`: <samp>Illegal function call</samp>.
+* <code><var>volume</var></code> is not in `[0 to 15]`: <samp>Illegal function call</samp>.
+* <code><var>voice</var></code> is not in `[0 to 2]`: <samp>Illegal function call</samp>.
 
 ### STOP
 ***
