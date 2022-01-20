@@ -201,7 +201,7 @@ SE Basic IV supports a large number of legacy codepages that were common at the 
 Note that SE Basic IV does not implement the following features relevant to some of these codepages:
 
 #### Bidirectional text
-All text is printed left-to-right independent of the codepage selected. To write strings in a language that is written right-to-left, the logical character sequence must be inverted so that the order appears correct visually. While this is inconvenient, it is in line with the behaviour of Microsoft BASIC. This affects code pages marked with B in the table.
+By default, all text is printed left-to-right independent of the codepage selected. In Microsoft BASIC, to write strings in a language that is written right-to-left, the logical character sequence must be inverted so that the order appears correct visually. But in SE Basic IV, you can enter the logical character sequence from left-to-right in a string and then invert reverse the string with `PRINT a$*-1`. This affects code pages marked with B in the table.
 
 #### Combining characters
 SE Basic IV recognizes single-byte code points (where each glyph shows on a single cell on the screen) and double-byte code points (where a single glyph takes up two cells on the screen). Combining characters (such as the combining diacritics of codepages 874 and 1258) are therefore not shown correctly: instead of being combined with their preceding base character as a single combined glyph, such combinations will be shown as separate glyphs. Where available, alternative codepages with precomposed characters will give better results. This affects code pages marked with C in the table.
