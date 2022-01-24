@@ -1228,7 +1228,7 @@ In SE Basic IV, file support is provided using the OS kernel. UnoDOS 3 follows M
 
 A path starting with a forward slash is interpreted as an absolute path, starting at the root of the specified disk device. Otherwise, the path is interpreted as relative to the current folder on the specified device. The special folder name <code><b>..</b></code> refers to the parent folder of a preceding path, or the parent folder of the current folder if no path is given. The special folder name <code><b>.</b></code> refers to the same folder as given by the preceding path, or the current folder if no preceding path is given. 
 
-The [LOAD](#LOAD) and [SSAVE](#SAVE) statements do not currently implicitly add a default extension `.BAS` if no extension is specified..
+The [LOAD](#LOAD) and [SAVE](#SAVE) statements do not currently implicitly add a default extension `.BAS` if no extension is specified..
 
 #### Compatibility notes 
 
