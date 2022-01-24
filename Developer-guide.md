@@ -541,6 +541,7 @@ SE Basic IV beta releases have an incept date and codename based on characters f
   * Load BASIC programs from incompatible interpreters (must be modified to run).
   * KEY command to list (KEY LIST) and define (KEY n, f$) the 15 macros. These work in any program that uses the ROM keyboard routine, inlcuding apps.
   * Full file access from BASIC (append, input, output, random).
+  * Fixed file buffers replaced with temporary buffers in workspace.
 * _TBA_ [Freysa](https://bladerunner.fandom.com/wiki/Freysa_Sadeghpour)
 
 ### Alpha releases
