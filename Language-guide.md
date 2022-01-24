@@ -44,7 +44,7 @@ CHAIN | Load a new program and run it, preserving common variables.
 [LIST](Language-reference#LIST) | Print program lines to the screen.
 [LIST #](Language-reference#LIST-1) | Print program lines to another device.
 [LOAD](Language-reference#LOAD) | Read a new program from file.
-MERGE | Overlay a program file onto the current program
+[MERGE](Language-reference#MERGE) | Overlay a program file onto the current program
 [NEW](Language-reference#NEW) | Clear the current program from memory.
 [OLD](Language-reference#OLD) | Restore the previously cleared program to memory.
 [RENUM](Language-reference#RENUM) | Replace the program's line numbers.
