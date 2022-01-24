@@ -15,7 +15,7 @@
 * [Functions](#Functions)
   * [ABS](#ABS), [ACOS](#ACOS), [ASC](#ASC), [ASIN](#ASIN), [ATAN](#ATAN), [CHR$](#CHR), [COS](#COS), [DPEEK](#DPEEK), [EXP](#EXP), [FN](#FN), [FIX](#FIX), [INKEY$](#INKEY), [INP](#INP), [LEFT$](#LEFT), [LEN](#LEN), [LOG](#LOG), [MID$](#MID), [PEEK](#PEEK), [RIGHT$](#RIGHT), [RND](#RND), [SGN](#SGN), [SIN](#SIN), [SQR](#SQR), [STR$](#STR), [STRING$](#STRING), [TAN](#TAN), [USR](#USR), [VAL](#VAL), [VAL$](#VAL-1)
 * [Statements](#Statements)
-  * [BLOAD](#BLOAD), [BSAVE](#BSAVE), [CALL](#CALL), [CLEAR](#CLEAR), [CLOSE](#CLOSE), [CLS](#CLS), [COLOR](#COLOR), [CONT](#CONT), [COPY](#COPY), [DATA](#DATA), [DEF FN](#DEF-FN), [DELETE](#DELETE), [DIM](#DIM), [DPOKE](#DPOKE), [EDIT](#EDIT), [END](#END), [ERROR](#ERROR), [FILES](#FILES), [FOR](#FOR), [GOSUB](#GOSUB), [GOTO](#GOTO), [IF](#IF), [INPUT](#INPUT), [KILL](#KILL), [LET](#LET), [LINE](#LINE), [LIST](#LIST), [LOAD](#LOAD), [LOCATE](#LOCATE), [MKDIR](#MKDIR), [NAME](#NAME), [NEW](#NEW), [NEXT](#NEXT), [OLD](#OLD), [ON ERROR](#ON-ERROR), [OPEN](#OPEN), [OUT](#OUT), [PALETTE](#PALETTE), [POKE](#POKE), [PRINT](#PRINT), [RANDOMIZE](#RANDOMIZE), [READ](#READ), [REM](#REM), [RENUM](#RENUM), [RMDIR](#RMDIR), [RUN](#RUN), [SAVE](#SAVE), [SCREEN](#SCREEN), [SOUND](#SOUND), [STOP](#STOP), [TRON](#TRON-and-TROFF), [TROFF](#TRON-and-TROFF), [WAIT](#WAIT) 
+  * [BLOAD](#BLOAD), [BSAVE](#BSAVE), [CALL](#CALL), [CLEAR](#CLEAR), [CLOSE](#CLOSE), [CLS](#CLS), [COLOR](#COLOR), [CONT](#CONT), [COPY](#COPY), [DATA](#DATA), [DEF FN](#DEF-FN), [DELETE](#DELETE), [DIM](#DIM), [DPOKE](#DPOKE), [EDIT](#EDIT), [END](#END), [ERROR](#ERROR), [FILES](#FILES), [FOR](#FOR), [GOSUB](#GOSUB), [GOTO](#GOTO), [IF](#IF), [INPUT](#INPUT), [KILL](#KILL), [LET](#LET), [LINE](#LINE), [LIST](#LIST), [LOAD](#LOAD), [LOCATE](#LOCATE), [MERGE](#MERGE), [MKDIR](#MKDIR), [NAME](#NAME), [NEW](#NEW), [NEXT](#NEXT), [OLD](#OLD), [ON ERROR](#ON-ERROR), [OPEN](#OPEN), [OUT](#OUT), [PALETTE](#PALETTE), [POKE](#POKE), [PRINT](#PRINT), [RANDOMIZE](#RANDOMIZE), [READ](#READ), [REM](#REM), [RENUM](#RENUM), [RMDIR](#RMDIR), [RUN](#RUN), [SAVE](#SAVE), [SCREEN](#SCREEN), [SOUND](#SOUND), [STOP](#STOP), [TRON](#TRON-and-TROFF), [TROFF](#TRON-and-TROFF), [WAIT](#WAIT) 
 * [Errors and messages](#Errors-and-messages)
   * [Errors](#Errors)
   * [Other messages](#Other-messages)
@@ -1092,13 +1092,13 @@ When listing to the screen, the same control characters are recognised as in the
 
 Loads the program stored in a file into memory. Existing variables will be cleared and any program in memory will be erased. <code>LOAD</code> implies a [](#CLEAR">CLEAR</a></code>.
 
-If <code>,R</code> is specified, keeps all data files open and runs the specified file.
+If `,R` is specified, keeps all data files open and runs the specified file.
 
 #### Parameters
 * The string expression <code><var>file_spec</var></code> is a valid [file specification](#file-specification) indicating the file to read the program from.
 
 #### Notes
-* Refer to
+Unlike Microsoft BASIC, SE Basic IV always expects BASIC programs to be in plain text format.
 
 #### Errors
 * <code><var>file_spec</var></code> has a numeric value: <samp>Type mismatch</samp>.
@@ -1122,6 +1122,25 @@ Set the next print position to <code><var>row</var></code>, <code><var>col</var>
 * <code><var>row</var></code> is outside the current view area: <samp>Illegal function call</samp>.
 * <code><var>col</var></code> is greater than the current width: <samp>Illegal function call</samp>.
 * <code><var>cursor_visible</var></code> is not in `[0, 1]` (`[0 to 255]` on Tandy/PCjr): <samp>Illegal function call</samp>.
+
+### MERGE
+***
+<code><b>MERGE</b> <var>file_spec</var></code>
+
+Merges the program stored in a file into memory.
+
+#### Parameters
+The string expression <code><var>file_spec</var></code> is a valid [file specification](#file-specification) indicating the file to read the program from.
+
+#### Notes
+Unlike Microsoft BASIC, SE Basic IV always expects BASIC programs to be in plain text format.
+
+#### Errors
+* <code><var>file_spec</var></code> has a numeric value: <samp>Type mismatch</samp>.
+* <code><var>file_spec</var></code> contains disallowed characters: <samp>Bad file number</samp> (on <code>CAS1:</code>); <samp>Bad file name</samp> (on disk devices).
+* The file specified in <code><var>file_spec</var></code> cannot be found: <samp>File not found</samp>.
+* A loaded text file contains lines without line numbers: <samp>Direct statement in file</samp>.
+* A loaded text file contains lines longer than 255 characters: <samp>Line buffer overflow</samp>. Attempting to load a text file that has <code><i>LF</i></code> rather than <code><i>CR LF</i></code> line endings may cause this error.
 
 ### MKDIR
 ***
@@ -1417,7 +1436,7 @@ Stores the current program in a file.
 The string expression <code><var>file_spec</var></code> is a valid [file specification](#file-specification) indicating the file to store to.
 
 #### Notes
-In Microsofr BASIC you can append `, A` to save the file in plain text or `, P` to save a protected listing. Otherwise the file is saved in tokenized format. Currently in SE Basic IV the file is always saved in tokenized format, but in a future release this will be changed to plain text.
+In Microsofr BASIC you can append `, A` to save the file in plain text or `, P` to save a protected listing. Otherwise the file is saved in tokenized format. In SE Basic IV the file is always saved in plain text format.
 
 #### Errors
 * <code><var>file_spec</var></code> has a number value: <samp>Type mismatch</samp>.
