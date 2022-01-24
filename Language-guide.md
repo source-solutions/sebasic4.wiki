@@ -144,7 +144,7 @@ INSTR | Find.
 [MID$](Language-reference#MID) | Substring.
 [RIGHT$](Language-reference#RIGHT) | Right substring.
 SPACE$ | Repeat spaces.
-[STRING$](Language-reference#STRING | Repeat characters.
+[STRING$](Language-reference#STRING) | Repeat characters.
 
 ## Text and the screen
 
