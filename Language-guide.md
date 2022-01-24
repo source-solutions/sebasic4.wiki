@@ -141,10 +141,10 @@ Function | Description
 INSTR | Find.
 [LEFT$](Language-reference#LEFT) | Left substring.
 [LEN](Language-reference#LEN) | String length.
-MID$(Language-reference#MID) | Substring.
-RIGHT$(Language-reference#RIGHT) | Right substring.
+[MID$](Language-reference#MID) | Substring.
+[RIGHT$](Language-reference#RIGHT) | Right substring.
 SPACE$ | Repeat spaces.
-STRING$(Language-reference#STRING | Repeat characters.
+[STRING$](Language-reference#STRING | Repeat characters.
 
 ## Text and the screen
 
