@@ -17,6 +17,7 @@
   * [Comparison chart](#Comparison-chart)
 * [Releases](#Releases)
   * [Beta releases](#Beta-releases)
+  * [Alpha releases](#Alpha-releases)
   * [Earlier releases](#Earlier-releases)
 
 ***
@@ -382,17 +383,273 @@ Aside from Windows, which has gone back to using numbers, most operating systems
 
 ### Beta releases
 
-SE Basic IV has a release cycle of nine betas a year. They have an incept date and a codename based on replicants from Blade Runner. Codenames are reused with updated incept dates. The release schedule is:
-  
+SE Basic IV beta releases have an incept date and codename based on characters from Blade Runner.
+
 * 200214 [Pris](https://bladerunner.fandom.com/wiki/Pris)
+  * Frame interval now configured for 60Hz interrupt.
+  * Changes for compatibility with native file system under emulation.
+  * Fixed initialization bug affecting CLEAR command.
+  * BASIC bytes free now calculated from CLEAR address.
+  * Space now permitted as a substitute for underscore in file names.
+  * UnoDOS III moved into its own project.
+  * Updated UnoDOS III kernel to 3.1 Wolf.
+  * Hardened file commands to work around limitations in the kernel.
+  * LOCATE now works correctly for first 22 rows.
+  * BREAK clears the keyboard buffer.
+  * Updated system font.
+  * Code page support for 437 IBM English US, 1250 Central Europe, 1251 Cyrillic, 1252 Western Europe, 1253 Greek, 1254 Turkish, 1255 Hebrew, ATASCII (Atari 8-bit), Atari ST, MSX2+ (Japanese), PETSCII (Commodore 8-bit)
+  * Language support for German, English (US), Spanish, Finnish, French, Greek, Hungarian, Italian, Dutch, Portuguese, Russian, Turkish, Ukrainian
 * 200410 [Leon](https://bladerunner.fandom.com/wiki/Leon_Kowalski)
+  * CPU clock is increased to 28MHz on rev4.1 hardware with core EXP27.
+  * New MASKADD system variable enables users to have the maskable interrupt call a custom routine after the FRAME and 
+  * TIME system variables are updated but before the keyboard is read. This removes the need to use IM2 mode and tables in interrupt driven routines.
+  * Return of the detokenizer. On editing a line, tokens are now converted back into individual characters. This improves cursor movement in the edit line.
+  * Return of trace (TRON / TROFF). Reports the current line while executing BASIC.
+  * Return of renumbering (RENUM). Enables the user to renumber the program with an optional starting line and increment.
+  * Return of error trapping (ON ERROR CONT / GOTO / STOP). Enables the user to redirect the program when an error is detected.
+  * Return of extended LIST [<start>][,[<end>]]. Enables a range of lines to be listed where start and end lines are optional.
 * 200523 [Rachael](https://bladerunner.fandom.com/wiki/Rachael)
+  * Localization and code page support now works in the VM using the host file system.
+  * Default code page is now set to Western European (for regression testing). Default language is now set to French (for regression testing).
+  * Channels and streams subsystem update in anticipation of future BASIC file access support in the format OPEN #3,"O","/docs/output.txt".
+  * HEX$ function to convert an integer decimal to a hexadecimal string. Example: H$=HEX$ 16384.
+  * CAPS LOCK is now on by default. Very old BASIC programs written for systems with no lowercase character support fail if CAPS LOCK is off. SHIFT toggles the case of the character so that when CAPS LOCK is on it will produce lower case characters.
+  * Updated start screen.
+  * Cleaned up code comments and added new section headings.
 * 200612 [Zhora](https://bladerunner.fandom.com/wiki/Zhora)
+  * Changed timestamp message for intermediate builds.
+  * Removed double spacing after certain tokens.
+  * Restored setting background color on NEW.
+  * Moved channel code in preparation for extension.
+  * Fixed ASCIIZ message printing to ensure no tokens are printed.
+  * Fixed DEF FN bug (incorrect token prevented function discovery).
+  * Added two new calculator literals (unused at present).
+  * Faster random number generation.
+  * Functions can now be called recursively [10 DEF FN a(x,y)=x+y : PRINT FN a(2,FN a(1,1))=4].
+  * Fixed division bug [IF 1/4<> 0.25 THEN PRINT "BUG"].
+  * Fixed exponentiation [(-10)^5].
+  * Now passes Daniel Nagy's calculator test suite.
+  * Fixed note table (Zeus truncates so constants are hard coded again).
+  * Added vector table for frequently called routines.
+  * Added printing codes for cursor up and down.
+  * Minor optimizations to the file handling code.
+  * All editing keys can now be read.
+  * F-keys can now be read from BASIC (experimental).
+  * Combined table of operators and priorities.
+  * Updated copyright date.
+  * Source cleanup.
+  * Added Baltic (CP1257) and Vietnamese (CP1258) code pages.
+  * New HELP.CP code page with Serif, Italic and Bold.
 * 200715 [Morton](https://bladerunner.fandom.com/wiki/Sapper_Morton)
+  * Assembler switched from Zeus to RASM for everything except firmware update builds.
+  * Supports the final layout of the Chloe 280SE keyboard.
+  * Video is VGA / NTSC @ 60Hz.
+  * 15 function key macros for common commands.
+  * Support for loading keyboard maps at boot.
+  * US keyboard maps for rev2.1 and rev4.1 devkits.
+  * Chloe keyboard maps for rev2.1 and rev4.1 devkits.
+  * Printing character codes $07 to $1F now functions as in Microsoft BASIC.
+  * New JSTATE system variable for reading the joystick.
+  * New MSTATE system variable for reading the mouse.
+  * Added delay before error message printing on BREAK and NEW.
+  * Sets correct speed on Prism hardware.
+  * DB9 port defaults to Kempston (K-stick).
+  * Keyboard-mappable joystick switched off.
+  * Mouse initialized on boot.
+  * Key delay now closer to PC-BASIC.
+  * Raster interrupts enabled by default on scan line 201.
+  * Default IM2 routine at $00FF.
+  * New config.sys option sc= switches scan-doubler on or off for Uno hardware. This may improve the image on some monitors. If no image is displayed, use the other setting.
+  * Japanese localization.
+  * Lithuanian localization.
+  * Updated code pages.
+  * Boot ROM now explicitly sets all hardware settings.
+  * Source cleanup.
+  * Added Linux target.
+  * Fixed LIST bug.
+  * Restored line cursor in auto-listing.
+  * Fixed editor bugs; duplicate cursor, missing bell, edit non-existent line.
 * 200930 [Iggy](https://bladerunner.fandom.com/wiki/Iggy_Cygnus)
-* 201120 [Rick](https://bladerunner.fandom.com/wiki/Rick_Deckard)
-* 201221 [Freysa](https://bladerunner.fandom.com/wiki/Freysa_Sadeghpour)
-* 210107 [Roy](https://bladerunner.fandom.com/wiki/Roy_Batty)
+  * New keyboard support:
+    * Brazilian
+    * Spanish
+    * AZERTY (work in progress)
+    * QWERTZ (work in progress)
+  * Language support:
+    * New code pages:
+      * Windows 1257 (Baltic )
+      * Windows 1258 (Vietnamese)
+      * KOI-8R (Russian)
+      * Updated code page 437 (IBM) character definitions.
+    * Translation:
+      * Updated existing languages.
+      * Switched Russian translation to use KOI-8R to enable future JCUKEN keyboard support.
+    * New languages ​​​​added:
+      * Danish
+      * Polish
+      * Romanian
+  * Updates to the file system framework
+  * Raster interrupt examples.
+  * Removed all dependencies on Zeus assembler. Now builds on macOS, Linux and Windows using RASM assembler.
+* 210628 [Rick](https://bladerunner.fandom.com/wiki/Rick_Deckard)
+  * Refactoring and label improvements.
+  * Internal API for system calls.
+  * Localization extended:
+    * 9 keyboard maps (including Colemak and Dvorak).
+    * 15 code pages (mainly from the Windows 125x series).
+    * 25 language localization files (22 unique languages plus code page variants).
+  * Updated docs.
+* 220122 [Gaff](https://bladerunner.fandom.com/wiki/Gaff)
+  * Shortcuts
+    * & : AND
+    * ~ : NOT
+    * | : OR
+    * ? : PRINT
+    * ' : carriage return in PRINT statement (replaces \).
+  * New commands
+    * DPOKE: 16-bit POKE.
+    * OLD: Restore program to state before last NEW.
+  * New functions
+    * DPEEK: 16-bit PEEK.
+    * FIX: Truncate a number towards zero (remove fractional part).
+    * LEFT$, MID$, RIGHT$: Microsoft style string slicing (Timex style string slicing remains available).
+    * STR$: Now incorporates BIN$, HEX$ and OCT$ functionality (base 2 to 36).
+    * STRING$: Defines a string from a repeated character.
+  * New operators
+    * \ : Truncated division
+    * MOD : Module
+    * NOT: Bitwise NOT
+    * AND: Bitwise AND
+    * OR: Bitwise OR
+    * XOR: Bitwise XOR
+    * PRINT: Now supports string multiplication.
+  * Interpreter changes
+    * Order of precedence changed to match Microsoft BASIC.
+    * Timex style boolean operators replaced with Microsoft style 16-bit signed bitwise operators (true = -1, false =0).
+    * Unified detokenizer gives the same results in listings and in the editor.
+    * Long variable names are now supported.
+    * Various bug fixes and speed improvements.
+    * All calculator functions are assigned, and the calculator is now complete.
+    * Added /SYSTEM/TEMPORARY folder (used by NEW/OLD to store/retrieve a copy of the previous program).
+  * Build changes
+    * Changed the Linux build target to run with the FUSE emulator. Mounting a folder as the file system does not work on Linux with the ZEsarUX emulator.
+    * An SZX snapshot containing only the machine settings and a copy of UnoDOS 3 is provided for use with the FUSE emulator. After a build, a hard reset is required to mount the file system.
+    * A change in the location of the localization data necessitates a definition of the start location being set in boot.asm. This can be derived from the symbols.txt file generated when building the interpreter.
+* _TBA_ [Roy](https://bladerunner.fandom.com/wiki/Roy_Batty)
+  * Return of the MERGE command.
+  * LOAD, SAVE and MERGE now use plain text.
+  * Load BASIC programs from incompatible interpreters (must be modified to run).
+  * KEY command to list (KEY LIST) and define (KEY n, f$) the 15 macros. These work in any program that uses the ROM keyboard routine, inlcuding apps.
+  * Full file access from BASIC (append, input, output, random).
+* _TBA_ [Freysa](https://bladerunner.fandom.com/wiki/Freysa_Sadeghpour)
+
+### Alpha releases
+
+Prior to the first beta release, there were eight alpha releases:
+* Phase 1:
+  * Removed redundant code including tape and printer routines.
+  * Source broken into separate modules.
+  * Added a tokenizer with the ability to ignore external OS commands.
+  * Replaced the 7-bit character set with an 8-bit character set suitable for viewing at single and double height.
+  * New display code supports 8-bit code pages. The default is page 437.
+  * Boot ROM created. This initializes the palette, reads it back to the palette buffer, and copies the font to the frame buffer. It also copies the parts of the OS and BASIC that reside in RAM into the appropriate memory locations.
+  * Use % to prefix binary numbers.
+  * Moved almost all the data to a separate area of ​​memory starting at $3d00. This avoids the disk hardware trapping the PC for emulation purposes.
+  * Renamed commands based on Microsoft BASIC.
+  * Rewrote error messages based on Microsoft BASIC.
+  * New keyboard routines. Meta (set 7) and Control (set 7, res 6, res 5) modes enable entering characters 32 to 255 directly.
+  * New command tables.
+  * Initial version of COLOR command for text mode enables setting foreground and background from 16 palette registers. 
+* Phase 2 - added file system commands:
+   * BLOAD "filename.bin", to
+   * BSAVE "filename.bin", a, l
+   * COPY "filename.a" TO "filename.b"
+   * CHDIR "path"
+   * DLOAD "filename.dat"
+   * DSAVE "filename.dat"
+   * FILES "path"
+   * KILL "filename.ext"
+   * LOAD "filename.bas"
+   * MKDIR "foldername"
+   * NAME "filename.a" TO "filename.b"
+   * RMDIR "foldername"
+   * SAVE "filename.bas"
+* Phase 3:
+  * CP1254 - Turkish.
+  * Debugged calculator.
+  * Light optimization of file commands.
+  * Reorganized data.
+  * Tokens are now reserved words.
+  * LET is optional.
+  * Substitute ' for REM.
+  * Cleaned up restarts.
+  * Cleaned up SKIPS.
+  * Added POSIX time support.
+  * Updated keyboard handler.
+  * Swapped SOUND input parameters.
+  * CALL, DELETE, EDIT, END, ERROR, LOCATE and PALETTE commands.
+  * Removed redundant flag checks.
+  * Increased printable character range.
+  * ASCIIZ message printing.
+  * Optimized screen module.
+  * NMI fix.
+  * Added 37 tokens.
+  * Move up and down in an edit line.
+  * Delete, Home, End, Page Up, Page Down keys.
+  * Sym + Space / Enter now produces a separate character.
+  * NMI break.
+* Phase 4:
+  * Fixed a RETURN bug.
+  * Marked UnoDOS 3 entry points.
+  * Optimized arithmetic module.
+  * Renamed LN to LOG.
+  * Added empty comments to remaining modules.
+  * Keyboard buffer.
+  * System variable and ORG cleanup.
+  * Editor cleanup.
+  * Empty comments to remaining frameworks.
+  * Extended RUN to work as a file command.
+  * Overhauled reports.
+  * Three new command classes and shortened command parameter table.
+  * Style clean-up.
+  * Optimized command module.
+  * Fixed ORG offsets.
+  * Fixed a tokenizer bug.
+* Phase 5:
+  * Source formatting cleanup and comments.
+  * Removed unused ORGs.
+  * Moved expression tables to data module.
+  * bin, oct and hex digits.
+  * \ = newline.
+  * Updated bitwise operators.
+  * Optimized expression module.
+  * Fixed WAIT bug.
+  * Increased line range to 16383.
+  * Cleaned up streams.
+  * Fixed INPUT bug.
+* Phase 6:
+  * Added auto update feature for the ZX Uno. Warning: Replaces esxDOS with UnoDOS 3 and requires a 32K ROM in slot 1 to 2.
+  * FILES command now accepts a path.
+  * Boot chime is no-longer CPU speed dependent.
+  * Build scripts now produce a firmware file for use with the auto update mechanism.
+  * UnoDOS 3 is now mandatory (but supports a patched version of the Dr. Slump NMI menu when emulating a TC2048).
+* Phase 7:
+  * Auto-update consumes a "Firmware <yyyy-mm-dd> .bin" file at the root of the SD card on boot. The process includes three integrity checks. WARNING: Power off required before restart when transferring file wirelessly.
+  * Added a timestamp to the boot message. This provides a visual indicator that an update has been successful.
+  * COLOR command now supports the official ULAplus spec and the ZX-Uno implementation of palettes in hi-res mode.
+  * COLOR f,b sets the foreground and background color (from 0 to 15).
+  * PALETTE c, v sets a color (0-15) to a BGR value.
+  * You can use octal with PALETTE to choose the BGR color levels (bright white = @377, full blue = @300, full green = @070, full red = @007).
+  * Commented out remount code in FILES command as a precaution.
+* Phase 8:
+  * Localization support using a plain text CONFIG.SYS file in the SYSTEM folder.
+  * User configurable keyboard layout.
+  * User configurable error messages.
+  * Chloe keymap for ZX Uno.
+  * Windows code pages: 1250 to 1255.
+  * IBM, Atari ST, Atari 8-bit and Commodore 8-bit character sets.
+  * Enhanced FILES command (folders and files are grouped, folder names can be 11 characters, wide display).
+  * 256-byte COPY buffer.
 
 ### Earlier releases
 SE Basic IV was forked from the [OpenSE BASIC](https://sourceforge.net/projects/sebasic/) project. Version 4.0 (Anya) introduced 80 column mode. Version 4.1 (Buffy) was an unsusccessful attempt to refactor the code. Version 4.2 (Cordelia) was rebuilt from the ground up for the [Chloe 280SE](#Chloe-280SE-specification) hardware. Earlier versions used the Sinclair BASIC dialect, but this has been deprecated in favor of the Microsoft BASIC dialect.
