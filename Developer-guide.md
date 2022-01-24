@@ -653,7 +653,7 @@ Prior to the first beta release, there were eight alpha releases:
   * 256-byte COPY buffer.
 
 ### Earlier releases
-SE Basic IV was forked from the [OpenSE BASIC](https://sourceforge.net/projects/sebasic/) project. Version 4.0 (Anya) introduced 80 column mode. Version 4.1 (Buffy) was an unsusccessful attempt to refactor the code. Version 4.2 (Cordelia) was rebuilt from the ground up for the [Chloe 280SE](#Chloe-280SE-specification) hardware. Earlier versions used the Sinclair BASIC dialect, but this has been deprecated in favor of the Microsoft BASIC dialect.
+SE Basic IV was forked from the [OpenSE BASIC](https://sourceforge.net/projects/sebasic/) project. Version 4.0 (Anya) introduced 80 column mode. Version 4.1 (Buffy) was an unsusccessful attempt to refactor the code. Version 4.2 (Cordelia) was rebuilt from the ground up for the [Chloe 280SE](#Chloe-280SE-specification) hardware. Earlier versions used the T/S 2000 BASIC dialect, but this has been deprecated in favor of the Microsoft BASIC dialect.
 
 Here is the changelog for OpenSE BASIC the curious:
 
