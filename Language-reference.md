@@ -13,9 +13,9 @@
   * [Relational operators](#relational-operators)
   * [Bitwise operators](#bitwise-operators)
 * [Functions](#Functions)
-  * [ABS](#ABS), [ACOS](#ACOS), [ASC](#ASC), [ASIN](#ASIN), [ATAN](#ATAN), [CHR$](#CHR), [COS](#COS), [DPEEK](#DPEEK), [EXP](#EXP), [FN](#FN), [FIX](#FIX), [INKEY$](#INKEY), [INP](#INP), [LEFT$](#LEFT), [LEN](#LEN), [LOG](#LOG), [MID$](#MID), [PEEK](#PEEK), [RIGHT$](#RIGHT), [RND](#RND), [SGN](#SGN), [SIN](#SIN), [SQR](#SQR), [STR$](#STR), [STRING$](#STRING), [TAN](#TAN), [USR](#USR), [VAL](#VAL), [VAL$](#VAL-1)
+  * [ABS](#ABS), [ACOS](#ACOS), [ASC](#ASC), [ASIN](#ASIN), [ATAN](#ATAN), [CHR$](#CHR), [COS](#COS), [DEEK](#DEEK), [EXP](#EXP), [FN](#FN), [FIX](#FIX), [INKEY$](#INKEY), [INP](#INP), [LEFT$](#LEFT), [LEN](#LEN), [LOG](#LOG), [MID$](#MID), [PEEK](#PEEK), [RIGHT$](#RIGHT), [RND](#RND), [SGN](#SGN), [SIN](#SIN), [SQR](#SQR), [STR$](#STR), [STRING$](#STRING), [TAN](#TAN), [USR](#USR), [VAL](#VAL), [VAL$](#VAL-1)
 * [Statements](#Statements)
-  * [BLOAD](#BLOAD), [BSAVE](#BSAVE), [CALL](#CALL), [CLEAR](#CLEAR), [CLOSE](#CLOSE), [CLS](#CLS), [COLOR](#COLOR), [CONT](#CONT), [COPY](#COPY), [DATA](#DATA), [DEF FN](#DEF-FN), [DELETE](#DELETE), [DIM](#DIM), [DPOKE](#DPOKE), [EDIT](#EDIT), [END](#END), [ERROR](#ERROR), [FILES](#FILES), [FOR](#FOR), [GOSUB](#GOSUB), [GOTO](#GOTO), [IF](#IF), [INPUT](#INPUT), [KEY](#KEY), [KILL](#KILL), [LET](#LET), [LINE](#LINE), [LIST](#LIST), [LOAD](#LOAD), [LOCATE](#LOCATE), [MERGE](#MERGE), [MKDIR](#MKDIR), [NAME](#NAME), [NEW](#NEW), [NEXT](#NEXT), [OLD](#OLD), [ON ERROR](#ON-ERROR), [OPEN](#OPEN), [OUT](#OUT), [PALETTE](#PALETTE), [POKE](#POKE), [PRINT](#PRINT), [RANDOMIZE](#RANDOMIZE), [READ](#READ), [REM](#REM), [RENUM](#RENUM), [RMDIR](#RMDIR), [RUN](#RUN), [SAVE](#SAVE), [SCREEN](#SCREEN), [SOUND](#SOUND), [STOP](#STOP), [TRON](#TRON-and-TROFF), [TROFF](#TRON-and-TROFF), [WAIT](#WAIT) 
+  * [BLOAD](#BLOAD), [BSAVE](#BSAVE), [CALL](#CALL), [CLEAR](#CLEAR), [CLOSE](#CLOSE), [CLS](#CLS), [COLOR](#COLOR), [CONT](#CONT), [COPY](#COPY), [DATA](#DATA), [DEF FN](#DEF-FN), [DELETE](#DELETE), [DIM](#DIM), [DOKE](#DOKE), [EDIT](#EDIT), [END](#END), [ERROR](#ERROR), [FILES](#FILES), [FOR](#FOR), [GOSUB](#GOSUB), [GOTO](#GOTO), [IF](#IF), [INPUT](#INPUT), [KEY](#KEY), [KILL](#KILL), [LET](#LET), [LINE](#LINE), [LIST](#LIST), [LOAD](#LOAD), [LOCATE](#LOCATE), [MERGE](#MERGE), [MKDIR](#MKDIR), [NAME](#NAME), [NEW](#NEW), [NEXT](#NEXT), [OLD](#OLD), [ON ERROR](#ON-ERROR), [OPEN](#OPEN), [OUT](#OUT), [PALETTE](#PALETTE), [POKE](#POKE), [PRINT](#PRINT), [RANDOMIZE](#RANDOMIZE), [READ](#READ), [REM](#REM), [RENUM](#RENUM), [RMDIR](#RMDIR), [RUN](#RUN), [SAVE](#SAVE), [SCREEN](#SCREEN), [SOUND](#SOUND), [STOP](#STOP), [TRON](#TRON-and-TROFF), [TROFF](#TRON-and-TROFF), [WAIT](#WAIT) 
 * [Errors and messages](#Errors-and-messages)
   * [Errors](#Errors)
   * [Other messages](#Other-messages)
@@ -332,9 +332,9 @@ Returns the cosine of <code><var>angle</var></code>.
 #### Errors
 <code><var>angle</var></code> has a string value: <samp>Type mismatch</samp>.
 
-### DPEEK
+### DEEK
 ***
-<code><var>value</var> <b>= DPEEK(</b><var>address</var><b>)</b></code>
+<code><var>value</var> <b>= DEEK(</b><var>address</var><b>)</b></code>
 
 Returns the 16-bit value of the memory at  <code><var>segment</var> * 16 + <var>address</var></code> where <code><var>segment</var></code>
  is the current segment set with [DEF SEG](#DEF-SEG).
@@ -869,9 +869,9 @@ Allocates memory for arrays. The `DIM` statement also fixes the number of indice
 * <code><var>limit_0</var>, <var>limit_1</var>, ...</code> are negative: <samp>Illegal function call</samp>.
 * The array exceeds the size of available variable space: <samp>Out of memory</samp>.
 
-### DPOKE
+### DOKE
 ***
-<code><b>DPOKE</b> <var>address</var><b>,</b> <var>value</var></code>
+<code><b>DOKE</b> <var>address</var><b>,</b> <var>value</var></code>
 
 Sets the 16-bit value of the memory byte pair at <code><var>segment</var> * 16 + <var>address</var></code> to <code><var>value</var></code>, where <code><var>segment</var></code> is the current segment set with [DEF SEG](#DEF-SEG).
 
