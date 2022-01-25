@@ -15,7 +15,7 @@
 * [Functions](#Functions)
   * [ABS](#ABS), [ACOS](#ACOS), [ASC](#ASC), [ASIN](#ASIN), [ATAN](#ATAN), [CHR$](#CHR), [COS](#COS), [DPEEK](#DPEEK), [EXP](#EXP), [FN](#FN), [FIX](#FIX), [INKEY$](#INKEY), [INP](#INP), [LEFT$](#LEFT), [LEN](#LEN), [LOG](#LOG), [MID$](#MID), [PEEK](#PEEK), [RIGHT$](#RIGHT), [RND](#RND), [SGN](#SGN), [SIN](#SIN), [SQR](#SQR), [STR$](#STR), [STRING$](#STRING), [TAN](#TAN), [USR](#USR), [VAL](#VAL), [VAL$](#VAL-1)
 * [Statements](#Statements)
-  * [BLOAD](#BLOAD), [BSAVE](#BSAVE), [CALL](#CALL), [CLEAR](#CLEAR), [CLOSE](#CLOSE), [CLS](#CLS), [COLOR](#COLOR), [CONT](#CONT), [COPY](#COPY), [DATA](#DATA), [DEF FN](#DEF-FN), [DELETE](#DELETE), [DIM](#DIM), [DPOKE](#DPOKE), [EDIT](#EDIT), [END](#END), [ERROR](#ERROR), [FILES](#FILES), [FOR](#FOR), [GOSUB](#GOSUB), [GOTO](#GOTO), [IF](#IF), [INPUT](#INPUT), [KILL](#KILL), [LET](#LET), [LINE](#LINE), [LIST](#LIST), [LOAD](#LOAD), [LOCATE](#LOCATE), [MERGE](#MERGE), [MKDIR](#MKDIR), [NAME](#NAME), [NEW](#NEW), [NEXT](#NEXT), [OLD](#OLD), [ON ERROR](#ON-ERROR), [OPEN](#OPEN), [OUT](#OUT), [PALETTE](#PALETTE), [POKE](#POKE), [PRINT](#PRINT), [RANDOMIZE](#RANDOMIZE), [READ](#READ), [REM](#REM), [RENUM](#RENUM), [RMDIR](#RMDIR), [RUN](#RUN), [SAVE](#SAVE), [SCREEN](#SCREEN), [SOUND](#SOUND), [STOP](#STOP), [TRON](#TRON-and-TROFF), [TROFF](#TRON-and-TROFF), [WAIT](#WAIT) 
+  * [BLOAD](#BLOAD), [BSAVE](#BSAVE), [CALL](#CALL), [CLEAR](#CLEAR), [CLOSE](#CLOSE), [CLS](#CLS), [COLOR](#COLOR), [CONT](#CONT), [COPY](#COPY), [DATA](#DATA), [DEF FN](#DEF-FN), [DELETE](#DELETE), [DIM](#DIM), [DPOKE](#DPOKE), [EDIT](#EDIT), [END](#END), [ERROR](#ERROR), [FILES](#FILES), [FOR](#FOR), [GOSUB](#GOSUB), [GOTO](#GOTO), [IF](#IF), [INPUT](#INPUT), [KEY](#KEY) | [KILL](#KILL), [LET](#LET), [LINE](#LINE), [LIST](#LIST), [LOAD](#LOAD), [LOCATE](#LOCATE), [MERGE](#MERGE), [MKDIR](#MKDIR), [NAME](#NAME), [NEW](#NEW), [NEXT](#NEXT), [OLD](#OLD), [ON ERROR](#ON-ERROR), [OPEN](#OPEN), [OUT](#OUT), [PALETTE](#PALETTE), [POKE](#POKE), [PRINT](#PRINT), [RANDOMIZE](#RANDOMIZE), [READ](#READ), [REM](#REM), [RENUM](#RENUM), [RMDIR](#RMDIR), [RUN](#RUN), [SAVE](#SAVE), [SCREEN](#SCREEN), [SOUND](#SOUND), [STOP](#STOP), [TRON](#TRON-and-TROFF), [TROFF](#TRON-and-TROFF), [WAIT](#WAIT) 
 * [Errors and messages](#Errors-and-messages)
   * [Errors](#Errors)
   * [Other messages](#Other-messages)
@@ -1033,6 +1033,47 @@ Prints <code><var>prompt</var></code> to the screen and waits for the user to in
 #### Errors
 * If the value entered for a numeric variable is not a valid numeric literal, or the number of values entered does not match the number of variables in the statement, <samp>?Redo from start</samp> is printed and all values must be entered again.
 * A <samp>Syntax error</samp> that is caused after the prompt is printed is only raised after the value shave been entered. No values are stored.
+
+### KEY
+***
+<code><b>KEY</b> <var>key_id</var>, <var>string_value</var></code>
+Defines the string macro for functino key `key_id`. Only the first 15 characters of `string_value` are stored.
+
+#### Parameters
+* `key_id` is a numeric expression in the range `[1 to 15]`.
+* `string value` is a string expression.
+
+#### Notes
+* If `key_id` is not in the prescribed range, an error is raised.
+* If `string_value` is the empty string or the first character of `string_value` is `CHR$(0)`, the function key macro is switched off and subsequent catching of the associated function key with [INKEY$](#INKEY$) is enabled.
+
+#### Errors
+* `key_id` is not in `[-32768 to 32767]`: <sample>Overflow</sample>.
+* `key_id` is not in `[1 to 255]`: <sample>Illegal function call</sample>.
+* `key_id` has a string value: <sample>Type mismatch</sample>.
+
+
+### KEY LIST
+***
+<code><b>KEY LIST</b></code>
+
+Prints a list of the 15 functino keys with the functino-key macros defined for those keys to the console.
+
+Most characters are represented by their symbol equivalent in the current [codepage](#codepage). However, some characters get a different represenation, which is a symbolic representation of the effect as control characters on the screen.
+
+Code point | Replacement | Usual glyph
+---|---|---
+`$07` | `$0E` | ♫
+`$08` | `$FE` | ■
+`$09` | `$1A` | →
+`$0A` | `$1B` | ←
+`$0B` | `$7F` | ⌂
+`$0C` | `$16` | ▬
+`$0D` | `$1B` | ←
+`$1C` | `$10` | ►
+`$1D` | `$11` | ◄
+`$1E` | `$18` | ↑
+`$1F` | `$19` | ↓
 
 ### KILL
 ***
