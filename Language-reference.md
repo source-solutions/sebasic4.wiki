@@ -1037,6 +1037,7 @@ Prints <code><var>prompt</var></code> to the screen and waits for the user to in
 ### KEY
 ***
 <code><b>KEY</b> <var>key_id</var>, <var>string_value</var></code>
+
 Defines the string macro for functino key `key_id`. Only the first 15 characters of `string_value` are stored.
 
 #### Parameters
@@ -1057,7 +1058,7 @@ Defines the string macro for functino key `key_id`. Only the first 15 characters
 ***
 <code><b>KEY LIST</b></code>
 
-Prints a list of the 15 functino keys with the functino-key macros defined for those keys to the console.
+Prints a list of the 15 function keys with the functino-key macros defined for those keys to the console.
 
 Most characters are represented by their symbol equivalent in the current [codepage](#codepage). However, some characters get a different represenation, which is a symbolic representation of the effect as control characters on the screen.
 
