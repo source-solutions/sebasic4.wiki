@@ -195,7 +195,7 @@ Code|Operation|Result
 `<>` (`><`)|Not equal|False if `a` equals `b`, true otherwise.
 `<`|Less than|True if `a` is less than `b`, false otherwise.
 `>`|Greater than|True if `a` is greater than `b`, false otherwise.
-`<=` (`=>`)|Less than or equal|False if `a` is greater than `b`, true otherwise.
+`<=` (`=<`)|Less than or equal|False if `a` is greater than `b`, true otherwise.
 `>=` (`=>`)|Greater than or equal|False if `a` is less than `b`, true otherwise.
 
 When operating on numeric operands, both operands are compared as floating-point numbers according to the usual ordering of numbers. The equals operator tests for equality to within machine precision for the highest-precision of the two operator types.
