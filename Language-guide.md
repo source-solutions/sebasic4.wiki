@@ -192,7 +192,7 @@ INPUT$ | Blocking read from keyboard.
 
 Statement | Description
 --- | ---
-KEY | Define a function-key macro.
+[KEY](Language-reference#KEY) | Define a function-key macro.
 
 ## Calculations and maths
 ### Mathematical functions
