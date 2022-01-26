@@ -549,6 +549,7 @@ SE Basic IV beta releases have an incept date and codename based on characters f
   * Renamed DPOKE and DPEEK to DOKE and DEEK for consistency with other 16-bit BASICs.
   * =<, => and >< enabled as substitutions for <=, >= and <> in the tokenizer.
   * Square brackets enabled as substitutions for parenthesis in the tokenizer.
+  * Refactored the way prefix operators are handled in expression scanning.
 * _TBA_ [Freysa](https://bladerunner.fandom.com/wiki/Freysa_Sadeghpour)
 
 ### Alpha releases
