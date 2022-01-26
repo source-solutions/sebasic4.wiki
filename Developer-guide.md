@@ -542,6 +542,8 @@ SE Basic IV beta releases have an incept date and codename based on characters f
   * KEY command to list (KEY LIST) and define (KEY n, f$) the 15 macros. These work in any program that uses the ROM keyboard routine, inlcuding apps.
   * Full file access from BASIC (append, input, output, random).
   * Fixed file buffers replaced with temporary buffers in workspace.
+  * Reorganized token table and reallocated unassigned tokens before commands in the table.
+  * Renamed DPOKE and DPEEK to DOKE and DEEK for consistency with other 16-bit BASICs.
 * _TBA_ [Freysa](https://bladerunner.fandom.com/wiki/Freysa_Sadeghpour)
 
 ### Alpha releases
