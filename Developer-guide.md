@@ -539,7 +539,7 @@ SE Basic IV beta releases have an incept date and codename based on characters f
   * Return of the MERGE command.
   * LOAD, SAVE and MERGE now use plain text.
   * Load BASIC programs from incompatible interpreters (must be modified to run).
-  * KEY command to list (KEY LIST) and define (KEY n, f$) the 15 macros. These work in any program that uses the ROM keyboard routine, inlcuding apps.
+  * KEY command to list (KEY LIST) and define (KEY n, f$) the 15 macros. These work in any program that uses the ROM keyboard routine, including apps.
   * Full file access from BASIC (append, input, output, random).
   * Fixed file buffers replaced with temporary buffers in workspace.
   * Reorganized token table and reallocated unassigned tokens before commands in the table.
