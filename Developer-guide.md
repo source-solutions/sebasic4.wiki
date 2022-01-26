@@ -48,6 +48,9 @@ The Chloe 280SE, and some other SE Basic IV target platforms, support a programm
 
 Unless you are already experienced with Vortex, we recommend using Arkos. For more information, refer to the [manual](http://www.julien-nevo.com/arkostracker/index.php/user-interface-overview/).
 
+### Import MIDI
+Arkos Tracker II enables you to import `.MID` files. Even unmodified files can often give good results. However, for the best results you should edit each channel so that a maximum of one note is playing at a time per channel. The easiest way to do that is with [Aria Maestosa](https://ariamaestosa.github.io/ariamaestosa/docs/index.html). If there is no drum track, you can use up to six channels for music. Otherwise, for simplicity you can use five channels for music and the sixth channel for drums. If you don't mind editing the tune in Arkos Trakcer II you can merge the simplest music channel with the drum track and change the instrument on the notes that are not drum sounds to get a full six channels of music plus drums. 
+
 ### Configure song properties
 1. Select __Edit__ > __Song properties__.
 2. In the __Replay rate__ section, select the __Custom (Hz)__ check box and enter `60` in the box.
