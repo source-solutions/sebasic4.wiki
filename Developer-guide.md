@@ -357,9 +357,9 @@ The primary target for SE Basic IV is the Chloe 280SE, a personal color computer
 
 Aside from Windows, which has gone back to using numbers, most operating systems now have some kind of naming convention. For example, Debian is named after characters from _Toy Story_ while Ubuntu is named after animals in alphabetical order. Because of the usenet:comp.sys.sinclair obsession with _Buffy the Vampire Slayer_, it seemed appropriate to name future releases of SE Basic after female characters from the Buffyverse. It seems unlikely that SE Basic will ever get as far as a 6.5 release, but just in case here is the canonical list of version names:
 
-* `4.0` [Anya](https://buffy.fandom.com/wiki/Anya_Jenkins) Released in 2011 as a fork of OpenSE BASIC 3.1 with 80 column support. 
-* `4.1` [Buffy](https://buffy.fandom.com/wiki/Buffy_Summers) Released in 2013 as a failed attempt to refactor the entire codebase in one go.
-* `4.2` [Cordelia](https://buffy.fandom.com/wiki/Cordelia_Chase) In development since 2019 with ongoing beta releases. 
+* `4.0` [Anya](https://buffy.fandom.com/wiki/Anya_Jenkins) - released in 2011 as a fork of OpenSE BASIC 3.1 with 80 column support. 
+* `4.1` [Buffy](https://buffy.fandom.com/wiki/Buffy_Summers) - released in 2013 as a failed attempt to refactor the entire codebase in one go.
+* `4.2` [Cordelia](https://buffy.fandom.com/wiki/Cordelia_Chase) - in development since 2019 with ongoing beta releases. 
 * `4.3` [Drusilla](https://buffy.fandom.com/wiki/Drusilla)
 * `4.4` [Eve](https://buffy.fandom.com/wiki/Eve_(Potential_Slayer))
 * `4.5` [Faith](https://buffy.fandom.com/wiki/Faith_Lehane)
