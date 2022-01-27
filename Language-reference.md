@@ -15,7 +15,7 @@
 * [Functions](#Functions)
   * [ABS](#ABS), [ACOS](#ACOS), [ASC](#ASC), [ASIN](#ASIN), [ATAN](#ATAN), [CHR$](#CHR), [COS](#COS), [DEEK](#DEEK), [EXP](#EXP), [FN](#FN), [FIX](#FIX), [INKEY$](#INKEY), [INP](#INP), [LEFT$](#LEFT), [LEN](#LEN), [LOG](#LOG), [MID$](#MID), [PEEK](#PEEK), [RIGHT$](#RIGHT), [RND](#RND), [SGN](#SGN), [SIN](#SIN), [SQR](#SQR), [STR$](#STR), [STRING$](#STRING), [TAN](#TAN), [USR](#USR), [VAL](#VAL), [VAL$](#VAL-1)
 * [Statements](#Statements)
-  * [BLOAD](#BLOAD), [BSAVE](#BSAVE), [CALL](#CALL), [CLEAR](#CLEAR), [CLOSE](#CLOSE), [CLS](#CLS), [COLOR](#COLOR), [CONT](#CONT), [COPY](#COPY), [DATA](#DATA), [DEF FN](#DEF-FN), [DELETE](#DELETE), [DIM](#DIM), [DOKE](#DOKE), [EDIT](#EDIT), [END](#END), [ERROR](#ERROR), [FILES](#FILES), [FOR](#FOR), [GOSUB](#GOSUB), [GOTO](#GOTO), [IF](#IF), [INPUT](#INPUT), [KEY](#KEY), [KILL](#KILL), [LET](#LET), [LINE](#LINE), [LIST](#LIST), [LOAD](#LOAD), [LOCATE](#LOCATE), [MERGE](#MERGE), [MKDIR](#MKDIR), [NAME](#NAME), [NEW](#NEW), [NEXT](#NEXT), [OLD](#OLD), [ON ERROR](#ON-ERROR), [OPEN](#OPEN), [OUT](#OUT), [PALETTE](#PALETTE), [POKE](#POKE), [PRINT](#PRINT), [RANDOMIZE](#RANDOMIZE), [READ](#READ), [REM](#REM), [RENUM](#RENUM), [RMDIR](#RMDIR), [RUN](#RUN), [SAVE](#SAVE), [SCREEN](#SCREEN), [SOUND](#SOUND), [STOP](#STOP), [TRON](#TRON-and-TROFF), [TROFF](#TRON-and-TROFF), [WAIT](#WAIT) 
+  * [BLOAD](#BLOAD), [BSAVE](#BSAVE), [CALL](#CALL), [CLEAR](#CLEAR), [CLOSE](#CLOSE), [CLS](#CLS), [COLOR](#COLOR), [CONT](#CONT), [COPY](#COPY), [DATA](#DATA), [DEF FN](#DEF-FN), [DELETE](#DELETE), [DIM](#DIM), [DOKE](#DOKE), [EDIT](#EDIT), [ELSE](#ELSE), [END](#END), [ERROR](#ERROR), [FILES](#FILES), [FOR](#FOR), [GOSUB](#GOSUB), [GOTO](#GOTO), [IF](#IF), [INPUT](#INPUT), [KEY](#KEY), [KILL](#KILL), [LET](#LET), [LINE](#LINE), [LIST](#LIST), [LOAD](#LOAD), [LOCATE](#LOCATE), [MERGE](#MERGE), [MKDIR](#MKDIR), [NAME](#NAME), [NEW](#NEW), [NEXT](#NEXT), [OLD](#OLD), [ON ERROR](#ON-ERROR), [OPEN](#OPEN), [OUT](#OUT), [PALETTE](#PALETTE), [POKE](#POKE), [PRINT](#PRINT), [RANDOMIZE](#RANDOMIZE), [READ](#READ), [REM](#REM), [RENUM](#RENUM), [RMDIR](#RMDIR), [RUN](#RUN), [SAVE](#SAVE), [SCREEN](#SCREEN), [SOUND](#SOUND), [STOP](#STOP), [TRON](#TRON-and-TROFF), [TROFF](#TRON-and-TROFF), [WAIT](#WAIT) 
 * [Errors and messages](#Errors-and-messages)
   * [Errors](#Errors)
   * [Other messages](#Other-messages)
@@ -905,6 +905,13 @@ Displays the specified program line with the cursor positioned for editing. <cod
 * More characters are written after the line number: <samp>Illegal function call</samp>.
 * <code><var>line_number</var></code> is not in `[0 to 65529]` <samp>Illegal function call</samp>.
 * The specified line number does not exist: <samp>Undefined line number</samp>.
+
+### ELSE
+***
+<code><b>ELSE</b> [<var>anything</var>]</code>
+
+Unless part of an <code>[IF](#IF)</code> statement on the same line, anything after `ELSE` is ignored in the same way as after `'` or <code>:[REM](#REM)</code>. A colon `:` preceding the `ELSE` statement is required. However, if you enter a space before `ELSE` the tokenizer will add the colon for you. See `IF` for normal usage.
+
 
 ### END
 ***
