@@ -819,7 +819,7 @@ Defines a function called [FN](#FN) <var>name</var></code> (or <code>FN<var> nam
 ### Example
 Create the recursive function `FN F(n)` to calculate the factorial for `n`:
 
-`10 DEF FN F(N)=VAL (({N*FN F(N-1)} AND N)+({1} AND (N=0)))`
+`DEF FN F(N)=VAL (({N*FN F(N-1)} AND N)+({1} AND (N=0)))`
 
 #### Notes
 * This statement may only be used on a program line.
