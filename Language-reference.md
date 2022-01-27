@@ -602,9 +602,9 @@ VAL
 Returns the numeric value of the string expression <code><var>string</var></code>. See the section on [numeric literals](#Numeric-literals) for the recognised number formats.
 
 #### Notes
-Spaces before a number are ignored: `VAL(" 10")` returns `10`. But unlike Microsoft BASIC, spaces inside a number are not ignored.
-
-Unlike Microsoft BASIC, expressions inside the string expression are also evaluated. For example, `VAL "5+5"` returns 10 and `VAL "foo"` returns the value of variable `foo`.
+* Spaces before a number are ignored: `VAL(" 10")` returns `10`. But unlike Microsoft BASIC, spaces inside a number are not ignored.
+* Unlike Microsoft BASIC, expressions inside the string expression are also evaluated. For example, `VAL "5+5"` returns 10 and `VAL "foo"` returns the value of variable `foo`.
+* Expressions between curly braces `{` and `}` are not evaluated, but their syntax is checked upon entering. They are interpreted as strings that can be passed to VAL for actual evaluation.
 
 #### Errors
 <code><var>string</var></code> has a number value: <samp>Type mismatch</samp>.
@@ -622,7 +622,8 @@ Evaluates a <code><var>string</var></code> as a string expression. For example
 The string value assigned to `a$` should be an expression using `x$`. For example, `"x$+x$"`. A string value is then assigned to `x$`, for example `"yo"`. `VAL$` strips the quotes of the value of `a$` to get `x$+x$` and evaluates it using the value assigned to `x$` displaying the result `yoyo`.
 
 #### Notes
-This function is not present in Microsoft BASIC. It is very useful for creating recursive functions, if used together with `AND` applied to string arguments, allowing for selective evaluation.
+* This function is not present in Microsoft BASIC. It is very useful for creating recursive functions, if used together with `AND` applied to string arguments, allowing for selective evaluation.
+* Expressions between curly braces `{` and `}` are not evaluated, but their syntax is checked upon entering. They are interpreted as strings that can be passed to VAL$ for actual evaluation.
 
 ## Statements
 ### BLOAD
