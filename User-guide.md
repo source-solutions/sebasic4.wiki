@@ -94,7 +94,7 @@ The function key shortcuts can be redefined with the `KEY` statement.
 
 __Note__: This will change when tokens are reassigned in a forthcoming update
 
-Many keywords can be abbreviated with a period (`.`) omitting the remaining characters. Other keywords have alternative shortcuts, shown in parenthesis. These are the shortest abbrevations for each keyword.
+Many keywords can be abbreviated with a period (`.`) omitting the remaining characters. Other keywords have alternative shortcuts, shown in parentheses. These are the shortest abbrevations for each keyword.
 
 `ABS` `AC.OS` `A.ND (&)` `ASC` `AS.IN` `AT.AN` `BL.OAD` `B.SAVE` `CA.LL` `C.OPY` `CH.DIR` `CHR$` `CLE.AR` `CLO.SE #` `CLS` `COL.OR` `CONT` `COS` `DA.TA` `DEEK` `DEF. FN #` `DE.LETE` `DIM` `D.OKE` `ED.IT` `EL.SE` `END` `EO.F #` `E.RROR` `EXP` `FI.LES` `FIX` `FN` `F.OR` `G.OTO` `GOS.UB` `IF` `INK.EY$` `INP` `I.NPUT` `INT` `KEY` `K.ILL` `LINE` `L.OCATE` `LEF.T$` `LEN` `LET` `LI.ST` `LOAD` `LOC#` `LOF#` `LOG` `M.KDIR` `ME.RGE` `MI.D$` `MOD` `NA.ME` `NEXT` `N.EW` `NOT (~)` `OLD` `ON` `OP.EN #` `OR (|)` `O.UT` `PA.LLETTE` `P.RINT (?)` `PE.EK` `PI` `PO.KE` `RA.NDOMIZE` `READ` `R.EM (‘)` `REN.UM` `RES.TORE` `RET.URN` `RI.GHT$` `RM.DIR` `RUN` `SA.VE` `SC.REEN` `SGN` `SIN` `SO.UND` `SPC` `SQR` `STEP` `S.TOP` `STR$` `STR.ING$` `TAB` `TAN` `TH.EN` `TO` `TROFF` `T.RON` `U.SR` `VAL` `V.AL$` `WA.IT` `WE.ND` `W.HILE` `X.OR`
 
