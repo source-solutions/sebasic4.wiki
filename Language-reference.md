@@ -823,7 +823,7 @@ Create the recursive function `FN F(n)` to calculate the factorial for `n`:
 
 #### Notes
 * This statement may only be used on a program line.
-* As the function must be a single expression and SE Basic IV does not have a ternary operator, the only way to define a recursive function that actually terminates is by using [VAL$](#VAL-1).
+* As the function must be a single expression and SE Basic IV does not have a ternary operator, the only way to define a recursive function that actually terminates is by using [VAL](#VAL) or [VAL$](#VAL-1).
 
 #### Parameters
 * <code><var>name</var></code> must be a legal variable name.
