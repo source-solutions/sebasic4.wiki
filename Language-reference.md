@@ -816,6 +816,11 @@ If the type of the literal does not match that of the corresponding [READ](#READ
 
 Defines a function called [FN](#FN) <var>name</var></code> (or <code>FN<var> name</var></code>: spaces between <code>FN</code> and <code><var>name</var></code> are optional). On calling <code>FN<var>name</var>( ... )</code>, <code><var>expression</var></code> is evaluated with the supplied parameters substituted. Any variable names used in the function that are not in the argument list refer to the corresponding global variables. The result of the evaluation is the return value of <code>FN<var>name</var></code>. The type of the return value must be compatible with the type indicated by <code><var>name</var></code>.
 
+### Example
+Create the recursive function `FN F(n)` to calculate the factorial for `n`:
+
+`10 DEF FN F(N)=VAL (({N*FN F(N-1)} AND N)+({1} AND (N=0)))`
+
 #### Notes
 * This statement may only be used on a program line.
 * As the function must be a single expression and SE Basic IV does not have a ternary operator, the only way to define a recursive function that actually terminates is by using [VAL$](#VAL-1).
