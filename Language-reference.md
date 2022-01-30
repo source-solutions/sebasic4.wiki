@@ -1584,7 +1584,6 @@ In Microsoft BASIC, `WAIT` waits for input from a given port.
 #### Errors
 Any parameter has a string value: <samp>Type mismatch</samp>.
 
-
 ### WEND
 ***
 <code><b>WEND</b></code>
@@ -1693,19 +1692,27 @@ Initiates a `WHILE—WEND` loop. If expr evaluates to zero, `WHILE` jumps to the
 
     There is not enough memory space left to enter the new program line.
 
-20. `FOR Without NEXT`
+20. `FOR without NEXT`
 
     A `FOR` statement has been encountered for which no matching `NEXT` statement can be found.
 
-21. `File not found`
+22. `WHILE without WEND'
+
+    A `WHILE` statement has been encountered for which no matching `WEND` statement can be found.
+
+22. `WEND without WHILE'
+
+    A `WEND` statement has been encountered for which no matching `WHILE` statement can be found.
+
+23. `File not found`
 
     A named file on a disk device cannot be found.
 
-22. `Input past end`
+24. `Input past end`
 
     An attempt is made to retrieve input from a file that has passed its end of file.
 
-23. `Path not found`
+25. `Path not found`
 
     An `OPEN`, `MKDIR`, `RMDIR`, or `CHDIR` statement is executed referring to a (parent) path that does not exist on the disk device.
 
