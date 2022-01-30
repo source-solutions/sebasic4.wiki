@@ -1696,11 +1696,11 @@ Initiates a `WHILE—WEND` loop. If expr evaluates to zero, `WHILE` jumps to the
 
     A `FOR` statement has been encountered for which no matching `NEXT` statement can be found.
 
-22. `WHILE without WEND'
+22. `WHILE without WEND`
 
     A `WHILE` statement has been encountered for which no matching `WEND` statement can be found.
 
-22. `WEND without WHILE'
+22. `WEND without WHILE`
 
     A `WEND` statement has been encountered for which no matching `WHILE` statement can be found.
 
