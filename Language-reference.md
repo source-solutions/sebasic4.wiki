@@ -15,7 +15,7 @@
 * [Functions](#Functions)
   * [ABS](#ABS), [ACOS](#ACOS), [ASC](#ASC), [ASIN](#ASIN), [ATAN](#ATAN), [CHR$](#CHR), [COS](#COS), [DEEK](#DEEK), [EXP](#EXP), [FN](#FN), [FIX](#FIX), [INKEY$](#INKEY), [INP](#INP), [LEFT$](#LEFT), [LEN](#LEN), [LOG](#LOG), [MID$](#MID), [PEEK](#PEEK), [RIGHT$](#RIGHT), [RND](#RND), [SGN](#SGN), [SIN](#SIN), [SQR](#SQR), [STR$](#STR), [STRING$](#STRING), [TAN](#TAN), [USR](#USR), [VAL](#VAL), [VAL$](#VAL-1)
 * [Statements](#Statements)
-  * [BLOAD](#BLOAD), [BSAVE](#BSAVE), [CALL](#CALL), [CLEAR](#CLEAR), [CLOSE](#CLOSE), [CLS](#CLS), [COLOR](#COLOR), [CONT](#CONT), [COPY](#COPY), [DATA](#DATA), [DEF FN](#DEF-FN), [DELETE](#DELETE), [DIM](#DIM), [DOKE](#DOKE), [EDIT](#EDIT), [ELSE](#ELSE), [END](#END), [ERROR](#ERROR), [FILES](#FILES), [FOR](#FOR), [GOSUB](#GOSUB), [GOTO](#GOTO), [IF](#IF), [INPUT](#INPUT), [KEY](#KEY), [KILL](#KILL), [LET](#LET), [LINE](#LINE), [LIST](#LIST), [LOAD](#LOAD), [LOCATE](#LOCATE), [MERGE](#MERGE), [MKDIR](#MKDIR), [NAME](#NAME), [NEW](#NEW), [NEXT](#NEXT), [OLD](#OLD), [ON ERROR](#ON-ERROR), [OPEN](#OPEN), [OUT](#OUT), [PALETTE](#PALETTE), [POKE](#POKE), [PRINT](#PRINT), [RANDOMIZE](#RANDOMIZE), [READ](#READ), [REM](#REM), [RENUM](#RENUM), [RMDIR](#RMDIR), [RUN](#RUN), [SAVE](#SAVE), [SCREEN](#SCREEN), [SOUND](#SOUND), [STOP](#STOP), [TRON](#TRON-and-TROFF), [TROFF](#TRON-and-TROFF), [WAIT](#WAIT) 
+  * [BLOAD](#BLOAD), [BSAVE](#BSAVE), [CALL](#CALL), [CLEAR](#CLEAR), [CLOSE](#CLOSE), [CLS](#CLS), [COLOR](#COLOR), [CONT](#CONT), [COPY](#COPY), [DATA](#DATA), [DEF FN](#DEF-FN), [DELETE](#DELETE), [DIM](#DIM), [DOKE](#DOKE), [EDIT](#EDIT), [ELSE](#ELSE), [END](#END), [ERROR](#ERROR), [FILES](#FILES), [FOR](#FOR), [GOSUB](#GOSUB), [GOTO](#GOTO), [IF](#IF), [INPUT](#INPUT), [KEY](#KEY), [KILL](#KILL), [LET](#LET), [LINE](#LINE), [LIST](#LIST), [LOAD](#LOAD), [LOCATE](#LOCATE), [MERGE](#MERGE), [MKDIR](#MKDIR), [NAME](#NAME), [NEW](#NEW), [NEXT](#NEXT), [OLD](#OLD), [ON ERROR](#ON-ERROR), [OPEN](#OPEN), [OUT](#OUT), [PALETTE](#PALETTE), [POKE](#POKE), [PRINT](#PRINT), [RANDOMIZE](#RANDOMIZE), [READ](#READ), [REM](#REM), [RENUM](#RENUM), [RMDIR](#RMDIR), [RUN](#RUN), [SAVE](#SAVE), [SCREEN](#SCREEN), [SOUND](#SOUND), [STOP](#STOP), [TRON](#TRON-and-TROFF), [TROFF](#TRON-and-TROFF), [WAIT](#WAIT), [WEND](#WEND), [WHILE](#WHILE) 
 * [Errors and messages](#Errors-and-messages)
   * [Errors](#Errors)
   * [Other messages](#Other-messages)
@@ -1583,6 +1583,35 @@ In Microsoft BASIC, `WAIT` waits for input from a given port.
 
 #### Errors
 Any parameter has a string value: <samp>Type mismatch</samp>.
+
+
+### WEND
+***
+<code><b>WEND</b></code>
+
+Iterates a `WHILE—WEND` loop: jumps to the matching `WHILE` statement, where its condition can be checked.
+
+#### Notes
+* `WHILE—WEND` loops can be nested. `WEND` jumps to the most recent `WHILE` statement that has not been closed by another `WEND`.
+
+#### Errors
+All previous `WHILE` statements have been closed by another `WEND` or no `WHILE` statement has been executed before: <sample>WEND without WHILE.</sample>
+
+### WHILE
+***
+<code><b>WHILE</b> <var>expr</var></code>
+
+Initiates a `WHILE—WEND` loop. If expr evaluates to zero, `WHILE` jumps to the statement immediately after the matching `WEND`. If not, execution continues.
+
+#### Parameters
+
+`expr` is a numeric expression.
+
+#### Errors
+
+* No matching `WEND` is found: <sample>WHILE without WEND</sample>.
+* `expr` has a string value: <sample>Type mismatch</sample>.
+
 
 ## Errors and messages
 
