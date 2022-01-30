@@ -552,6 +552,7 @@ SE Basic IV beta releases have an incept date and codename based on characters f
   * Added a substitution table to the tokenizer and refactored the substitution code.
   * Refactored the way prefix operators are handled in expression scanning.
   * Expressions between curly braces { and } are not evaluated, but their syntax is checked upon entering. They are interpreted as strings that can be passed to VAL or VAL$ for actual evaluation.
+  * IF / THEN / ELSE directive.
   * WHILE / WEND loops.
   * Revised function key handling. 
 * _TBA_ [Roy](https://bladerunner.fandom.com/wiki/Roy_Batty)
