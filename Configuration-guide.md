@@ -1,4 +1,4 @@
-SE Basic IV can be configured using an optional `CONFIG.SYS` file in the `/SYSTEM/` folder. This file accepts line endings in Macintosh (`CR`), UNIX (`LF`) and Windows (`CRLF`) line endings.
+SE Basic IV can be configured using an optional `SYSTEM.PRF` file in the `/SYSTEM/PREFEREN.CES` folder. This file accepts line endings in Macintosh (`CR`), UNIX (`LF`) and Windows (`CRLF`) line endings.
 
 The config file currently supports three settings:
 
