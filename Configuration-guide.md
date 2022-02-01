@@ -4,7 +4,7 @@ The config file currently supports three settings:
 
 * `cp`: code page (2K bitmap font file)
 * `kb`: keyboard (4K or 16K keymap file depending on Uno hardware version)
-* `ln`: language (576 byte message file with required code page in file name)
+* `ln`: language (608 byte message file with required code page in file name)
 * `sc`: scan-doubler control (Uno hardware specific)
 
 #### Example: Spanish language / Western European code page / V4 US keyboard enabled
@@ -118,3 +118,11 @@ kb=USV4
 
 # sc=off
 ```
+
+If no `SYSTEM` folder is provided, the computer will boot with the default US English settings. The `SYSTEM` folder may contain these subfolders:
+* `EXTENSIO.NS` - Firmware modules that can be loaded in RAM at boot time.
+* `FONTS` - System code pages and other fonts.
+* `KEYBOARD.S` - Keyboard layout files.
+* `LANGUAGE.S` - Error message in various languages for specific code pages.
+* `PREFEREN.CES` - System and application preferences.
+* `TEMPORAR.Y` - A location for temporary files. Automatically erased during a cold boot.
