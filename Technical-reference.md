@@ -303,7 +303,7 @@ MASK-T      23696   Temporary version of MASK-P.
 P-FLAG      23697   Bit 4 and 5 are set for paper 9, bit 6 and 7 for pen 9.  
 MEMBOT      23698   (30) Calculator’s memory area.  
 DOSVAR      23728   (2) Used by the operating system.  
-RAMPTOP     23730   (2) Address of last byte of BASIC system area.  
+RAMTOP     23730   (2) Address of last byte of BASIC system area.  
 P-RAMT      23732   (2) Address of last byte of physical RAM.
 ```
 ### Flags
