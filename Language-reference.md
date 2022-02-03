@@ -1722,7 +1722,3 @@ Initiates a `WHILE—WEND` loop. If expr evaluates to zero, `WHILE` jumps to the
 
 `Ok` Progam execution finished.
 
-`Ready` Restart is complete
-
-
-
