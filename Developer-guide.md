@@ -547,14 +547,13 @@ SE Basic IV beta releases have an incept date and codename based on characters f
   * Fixed file buffers replaced with temporary buffers in workspace.
   * Reorganized token table and reallocated unassigned tokens before commands in the table.
   * Renamed DPOKE and DPEEK to DOKE and DEEK for consistency with other 16-bit BASICs.
-  * =<, => and >< enabled as substitutions for <=, >= and <> in the tokenizer.
   * Square brackets enabled as substitutions for parenthesis in the tokenizer.
   * Added a substitution table to the tokenizer and refactored the substitution code.
   * Refactored the way prefix operators are handled in expression scanning.
   * Expressions between curly braces { and } are not evaluated, but their syntax is checked upon entering. They are interpreted as strings that can be passed to VAL or VAL$ for actual evaluation.
   * IF / THEN / ELSE directive.
   * WHILE / WEND loops.
-  * Revised function key handling. 
+  * Fixed function key repeat bug. 
 * _TBA_ [Roy](https://bladerunner.fandom.com/wiki/Roy_Batty)
 
 ### Alpha releases
