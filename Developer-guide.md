@@ -480,8 +480,6 @@ SE Basic IV beta releases have an incept date and codename based on characters f
     * QWERTZ (work in progress)
   * Language support:
     * New code pages:
-      * Windows 1257 (Baltic )
-      * Windows 1258 (Vietnamese)
       * KOI-8R (Russian)
       * Updated code page 437 (IBM) character definitions.
     * Translation:
@@ -553,7 +551,8 @@ SE Basic IV beta releases have an incept date and codename based on characters f
   * Expressions between curly braces { and } are not evaluated, but their syntax is checked upon entering. They are interpreted as strings that can be passed to VAL or VAL$ for actual evaluation.
   * IF / THEN / ELSE directive.
   * WHILE / WEND loops.
-  * Fixed function key repeat bug. 
+  * Fixed function key repeat bug.
+  * New languages: Czech, Estonian, Irish, Maltese, Slovene, Spanish (Latin America), Welsh
 * _TBA_ [Roy](https://bladerunner.fandom.com/wiki/Roy_Batty)
 
 ### Alpha releases
