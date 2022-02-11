@@ -552,7 +552,8 @@ SE Basic IV beta releases have an incept date and codename based on characters f
   * IF / THEN / ELSE directive.
   * WHILE / WEND loops.
   * Fixed function key repeat bug.
-  * New languages: Czech, Estonian, Irish, Maltese, Slovene, Spanish (Latin America), Welsh
+  * New languages: Czech, Estonian, Irish, Maltese, Slovene, Spanish (Latin America), Welsh.
+  * Fixed incorrect code pages.
 * _TBA_ [Roy](https://bladerunner.fandom.com/wiki/Roy_Batty)
 
 ### Alpha releases
