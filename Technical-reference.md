@@ -133,21 +133,21 @@ Key | Code | Notes
 
 Key | Code | Notes
 --- | --- | --- 
-<kbd>F1</kbd> | $05
-<kbd>F2</kbd> | $06
-<kbd>F3</kbd> | $04
-<kbd>F4</kbd> | $0C
-<kbd>F5</kbd> | $03
-<kbd>F6</kbd> | $0B
-<kbd>F7</kbd> | $83
-<kbd>F8</kbd> | $0A
-<kbd>F9</kbd> | $01
-<kbd>F10</kbd> | $09
-<kbd>F11</kbd> | $1B
-<kbd>F12</kbd> | $78
-<kbd>F13</kbd> | $7C | Ext
-<kbd>F14</kbd> | $7E
-<kbd>F15</kbd> | $77 | Ext
+<kbd>F1</kbd> | `$05`
+<kbd>F2</kbd> | `$06`
+<kbd>F3</kbd> | `$04`
+<kbd>F4</kbd> | `$0C`
+<kbd>F5</kbd> | `$03`
+<kbd>F6</kbd> | `$0B`
+<kbd>F7</kbd> | `$83`
+<kbd>F8</kbd> | `$0A`
+<kbd>F9</kbd> | `$01`
+<kbd>F10</kbd> | `$09`
+<kbd>F11</kbd> | `$78`
+<kbd>F12</kbd> | `$07`
+<kbd>F13</kbd> | `$2F`
+<kbd>F14</kbd> | `$37`
+<kbd>F15</kbd> | `$3F`
 
 #### Set 2 scancodes
 ```
