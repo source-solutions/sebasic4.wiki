@@ -62,7 +62,7 @@ This is a list of the American Standard Code for Information Interchange (ASCII)
 **4_** | @ | A | B | C | D | E | F | G | H | I | J | K | L | M | N | O
 **5_** | P | Q | R | S | T | U | V | W | X | Y | Z | [ | \ | ] | ^ | _
 **6_** | ` | a | b | c | d | e | f | g | h | i | j | k | l | m | n | o
-**7_** | p | q | r | s | t | u | v | w | x | y | z | { | | &verbar; | } | ~ | DEL
+**7_** | p | q | r | s | t | u | v | w | x | y | z | { |\| | } | ~ | DEL
 
 ### Codepage 437
 This table shows the characters that are produced by the 256 single-byte code points when the DOS Latin USA code page 437 is loaded, which is the default. Other code pages can be loaded to assign other characters to these code points.
@@ -95,39 +95,39 @@ SE Basic IV primarily reads the keyboard using a 40-key matrix. However, the top
 
 Key | Code | Notes
 --- | --- | --- 
-<kbd>Esc</kbd>| $20 | + `SHIFT`
-<kbd>Backspace</kbd> | $0C
-<kbd>Tab</kbd> | $06
-<kbd>Return</kbd> | $0D
+<kbd>Esc</kbd>| `$20` | + `SHIFT`
+<kbd>Backspace</kbd> | `$0C`
+<kbd>Tab</kbd> | `$06`
+<kbd>Return</kbd> | `$0D`
 <kbd>F0</kbd> | | Not stored in keyboard buffer. Must be read using a user NMI routine.
-<kbd>F1</kbd> | $11
-<kbd>F2</kbd> | $12
-<kbd>F3</kbd> | $13
-<kbd>F4</kbd> | $14
-<kbd>F5</kbd> | $15
-<kbd>F6</kbd> | $16
-<kbd>F7</kbd> | $17
-<kbd>F8</kbd> | $18
-<kbd>F9</kbd> | $19
-<kbd>F10</kbd> | $1A
-<kbd>F11</kbd> | $1B
-<kbd>F12</kbd> | $1C
-<kbd>F13</kbd> | $1D
-<kbd>F14</kbd> | $1E
-<kbd>F14</kbd> | $1E
-<kbd>F15</kbd> | $1F
-<kbd>Home</kbd> | $02
-<kbd>End</kbd> | $03
-<kbd>Page Up</kbd> | $04
-<kbd>Page Down</kbd> | $05
-<kbd>↑</kbd> | $0B
-<kbd>←</kbd> | $08
-<kbd>→</kbd> | $09
-<kbd>↓</kbd> | $0A
-<kbd>Insert</kbd> | $00
-<kbd>Delete</kbd> | $7F
-<kbd>Help</kbd> | $10
-<kbd>Clr</kbd> | $01
+<kbd>F1</kbd> | `$11`
+<kbd>F2</kbd> | `$12`
+<kbd>F3</kbd> | `$13`
+<kbd>F4</kbd> | `$14`
+<kbd>F5</kbd> | `$15`
+<kbd>F6</kbd> | `$16`
+<kbd>F7</kbd> | `$17`
+<kbd>F8</kbd> | `$18`
+<kbd>F9</kbd> | `$19`
+<kbd>F10</kbd> | `$1A`
+<kbd>F11</kbd> | `$1B`
+<kbd>F12</kbd> | `$1C`
+<kbd>F13</kbd> | `$1D`
+<kbd>F14</kbd> | `$1E`
+<kbd>F14</kbd> | `$1E`
+<kbd>F15</kbd> | `$1F`
+<kbd>Home</kbd> | `$02`
+<kbd>End</kbd> | `$03`
+<kbd>Page Up</kbd> | `$04`
+<kbd>Page Down</kbd> | `$05`
+<kbd>↑</kbd> | `$0B`
+<kbd>←</kbd> | `$08`
+<kbd>→</kbd> | `$09`
+<kbd>↓</kbd> | `$0A`
+<kbd>Insert</kbd> | `$00`
+<kbd>Delete</kbd> | `$7F`
+<kbd>Help</kbd> | `$10`
+<kbd>Clr</kbd> | `$01`
 
 ### Scancodes
 
