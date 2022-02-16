@@ -95,7 +95,7 @@ Control flow is also affected by [event](#Event-handling) and [error](#Error-han
 Statement | Description
 --- | ---
 [CONT](Language-reference#CONT) | Continue interrupted program.
-ELSE | Ignore the remainder of the line (standalone `ELSE`).
+[ELSE](Language-reference#ELSE) | Ignore the remainder of the line (standalone `ELSE`).
 [END](Language-reference#END) | Stop execution of the program.
 [FOR](Language-reference#FOR) | Start a for-loop.
 [GOSUB](Language-reference#GOSUB) | Call a subroutine.
