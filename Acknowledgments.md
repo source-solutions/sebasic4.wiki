@@ -116,3 +116,4 @@ Building SE Basic IV would have been impossible without the immense amounts of t
 ## Emulators
 * __Juan Carlos González Amestoy__'s [RVM](https://www.retrovirtualmachine.org/en/)
 * __César Hernández Bañó__'s [ZEsarUX](https://github.com/chernandezba/zesarux)
+* __Philip Kendall__'s [FUSE](http://fuse-emulator.sourceforge.net/)
