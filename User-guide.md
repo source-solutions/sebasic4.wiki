@@ -72,21 +72,21 @@ The function keys can be used as keyboard shortcuts for some keywords. The defau
 Function key | Command
 --- | ---
 <kbd>F0</kbd> | `NMI`
-<kbd>F1</kbd> | `LIST`
+<kbd>F1</kbd> | `LIST `
 <kbd>F2</kbd> | `RUN` <kbd>Return</kbd>
-<kbd>F3</kbd> | `LOAD "`
-<kbd>F4</kbd> | `SAVE "`
+<kbd>F3</kbd> | `LOAD ".BAS"`
+<kbd>F4</kbd> | `SAVE ".BAS"`
 <kbd>F5</kbd> | `CONT` <kbd>Return</kbd>
-<kbd>F6</kbd> | `COLOR 7,1` <kbd>Return</kbd>
-<kbd>F7</kbd> | `TRON` <kbd>Return</kbd>
-<kbd>F8</kbd> | `TROFF` <kbd>Return</kbd>
-<kbd>F9</kbd> | `EDIT`
-<kbd>F10</kbd> | `SCREEN`
-<kbd>F11</kbd> | `BLOAD "`
-<kbd>F12</kbd> | `BSAVE "`
-<kbd>F13</kbd> | `GOSUB`
-<kbd>F14</kbd> | `GOTO`
-<kbd>F15</kbd> | `KEY`
+<kbd>F6</kbd> | `TRACE `
+<kbd>F7</kbd> | `BLOAD "",`
+<kbd>F8</kbd> | `BSAVE "",,`
+<kbd>F9</kbd> | `KEY `
+<kbd>F10</kbd> | `SCREEN `
+<kbd>F11</kbd> | `FILES` <kbd>Return</kbd>
+<kbd>F12</kbd> | `CHDIR ""`
+<kbd>F13</kbd> | `FILES "/PROGRAMS"` <kbd>Return</kbd>
+<kbd>F14</kbd> | `COLOR 7,1` <kbd>Return</kbd>
+<kbd>F15</kbd> | `KEY LIST` <kbd>Return</kbd>
 
 The function key shortcuts can be redefined with the `KEY` statement.
 
@@ -212,16 +212,20 @@ The following codepages are available. SE Basic IV uses the Microsoft OEM codepa
 
 ID | Codepage | Languages | Notes
 --- | --- | --- | --- 
-437 | DOS Latin USA | English | IBM default
-932 | Shift-JIS (variant) | Japanese | MSX2+ compatible
-1250 | Central European | Central European languages
-1251 | Cyrillic | Cyrillic languages
-1252 | Western European | Western European languages
-1253 | Greek  | Greek  
-1254 | Turkish | Turkish
-1255 | Hebrew | Hebrew | B
-1257 | Baltic | Baltic languages
-1258 | Vietnamese| Vietnamese | C
+0437-IBM | DOS Latin USA | English | IBM default
+0932-JAP | Shift-JIS (variant) | Japanese | MSX2+ compatible
+1250-EUC | Central European | Central European languages
+1251-CYR | Cyrillic | Cyrillic languages
+1252-EUW | Western European | Western European languages
+1253-GRE | Greek  | Greek  
+1254-TUR | Turkish | Turkish
+1255-HEB | Hebrew | Hebrew | B
+1256-ARA | Arabic | Arabic script languages| B
+1257-BAL | Baltic | Baltic languages
+1258-VIE | Vietnamese| Vietnamese | C
+KOI8-R | Cyrillic | Russian | for use with JCUKEN keyboard layout
+IR-109 | ISO-8559-3 | Turkish, Maltese and Esperanto | Latin 3 - South European
+IR-226 | ISO-8559-16 | Albanian, Croatian, Hungarian, Polish, Romanian, Serbia and Slovenian | Latin 10 - South-Eastern European
 
 ### Fonts
 In SE Basiv IV, codepages and fonts are equivalent. A font is a 2KB file containing a raster definition for each of the 256 characters. Characters are six pixels wide by eight characters tall. They are encoded in eight bytes using only the middle six bits of each byte. Fonts are stored in the `/SYSTEM/FONTS` folder.
@@ -230,8 +234,12 @@ The following fonts available to display text created on other systems:
 
 ID | System | Notes
 --- | --- | --- 
+APPLE-II | Apple II
 ATARI-ST | Atari ST | English, Hebrew
 ATASCII | Atari 8=bit
+MACROMAN | Macintosh | Roman
+NEXT | NeXT
 PETSCII  | Commodore 8-bit
+RISC-OS | RISC OS
 
 A special `HELP` font is also included for use in English help systems that includes `Roman`, _`Italic`_ and __`Bold`__ definitions in a single font.
