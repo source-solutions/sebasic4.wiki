@@ -105,11 +105,13 @@ Building SE Basic IV would have been impossible without the immense amounts of t
 * __Chris Smith__'s [How to Design a Microcomputer](https://www.amazon.com/ZX-Spectrum-Ula-Microcomputer-Computer/dp/0956507107/)
 
 ## Development tools
+* __Rebecca G. Bettencourt__'s [BitsNPicas](https://github.com/kreativekorp/bitsnpicas)
 * [Git](https://git-scm.com/)
 * [Perl](https://www.perl.org/)
 * __Édouard Bergé__'s [RASM](https://www.cpcwiki.eu/forum/programming/rasm-z80-assembler-in-beta/)
 * [Visual Studio Code](https://code.visualstudio.com/)
 * __Simon Brattel__'s [ZCL](https://desdes.com/products/oldfiles/index.htm)
+* [Weblate](https://weblate.org/)
 
 ## Emulators
 * __Juan Carlos González Amestoy__'s [RVM](https://www.retrovirtualmachine.org/en/)
