@@ -105,8 +105,8 @@ ELSE | Ignore the remainder of the line (standalone `ELSE`).
 ON | Calculated jump or subroutine call.
 [RETURN](Language-reference#RETURN) | Return from subroutine.
 [STOP](Language-reference#STOP) | Interrupt program execution.
-WEND | Iterate a while-loop.
-WHILE |Enter a while-loop.
+[WEND](Language-reference#WEND) | Iterate a while-loop.
+[WHILE](Language-reference#WHILE) |Enter a while-loop.
 
 ## Arrays and variables
 
