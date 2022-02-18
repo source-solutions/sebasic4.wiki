@@ -13,7 +13,7 @@
   * [Relational operators](#relational-operators)
   * [Bitwise operators](#bitwise-operators)
 * [Functions](#Functions)
-  * [ABS](#ABS), [ACOS](#ACOS), [ASC](#ASC), [ASIN](#ASIN), [ATAN](#ATAN), [CHR$](#CHR), [COS](#COS), [DEEK](#DEEK), [EXP](#EXP), [FN](#FN), [FIX](#FIX), [INKEY$](#INKEY), [INP](#INP), [LEFT$](#LEFT), [LEN](#LEN), [LOG](#LOG), [MID$](#MID), [PEEK](#PEEK), [RIGHT$](#RIGHT), [RND](#RND), [SGN](#SGN), [SIN](#SIN), [SQR](#SQR), [STR$](#STR), [STRING$](#STRING), [TAN](#TAN), [USR](#USR), [VAL](#VAL), [VAL$](#VAL-1)
+  * [ABS](#ABS), [ACOS](#ACOS), [ASC](#ASC), [ASIN](#ASIN), [ATAN](#ATAN), [CHR$](#CHR), [COS](#COS), [DEEK](#DEEK), [EXP](#EXP), [FN](#FN), [FIX](#FIX), [INKEY$](#INKEY), [INP](#INP), [INSTR](#INSTR), [LEFT$](#LEFT), [LEN](#LEN), [LOG](#LOG), [MID$](#MID), [PEEK](#PEEK), [RIGHT$](#RIGHT), [RND](#RND), [SGN](#SGN), [SIN](#SIN), [SQR](#SQR), [STR$](#STR), [STRING$](#STRING), [TAN](#TAN), [USR](#USR), [VAL](#VAL), [VAL$](#VAL-1)
 * [Statements](#Statements)
   * [BLOAD](#BLOAD), [BSAVE](#BSAVE), [CALL](#CALL), [CLEAR](#CLEAR), [CLOSE](#CLOSE), [CLS](#CLS), [COLOR](#COLOR), [CONT](#CONT), [COPY](#COPY), [DATA](#DATA), [DEF FN](#DEF-FN), [DELETE](#DELETE), [DIM](#DIM), [DOKE](#DOKE), [EDIT](#EDIT), [ELSE](#ELSE), [END](#END), [ERROR](#ERROR), [FILES](#FILES), [FOR](#FOR), [GOSUB](#GOSUB), [GOTO](#GOTO), [IF](#IF), [INPUT](#INPUT), [KEY](#KEY), [KILL](#KILL), [LET](#LET), [LINE](#LINE), [LIST](#LIST), [LOAD](#LOAD), [LOCATE](#LOCATE), [MERGE](#MERGE), [MKDIR](#MKDIR), [NAME](#NAME), [NEW](#NEW), [NEXT](#NEXT), [OLD](#OLD), [ON ERROR](#ON-ERROR), [OPEN](#OPEN), [OUT](#OUT), [PALETTE](#PALETTE), [POKE](#POKE), [PRINT](#PRINT), [RANDOMIZE](#RANDOMIZE), [READ](#READ), [REM](#REM), [RENUM](#RENUM), [RMDIR](#RMDIR), [RUN](#RUN), [SAVE](#SAVE), [SCREEN](#SCREEN), [SOUND](#SOUND), [STOP](#STOP), [TRON](#TRON-and-TROFF), [TROFF](#TRON-and-TROFF), [WAIT](#WAIT), [WEND](#WEND), [WHILE](#WHILE) 
 * [Errors and messages](#Errors-and-messages)
@@ -400,19 +400,42 @@ Returns one key-press from the keyboard buffer. If the keyboard buffer is empty,
 * This function takes no arguments.
 * When a function key <kbd>F1</kbd> to <kbd>F15</kbd> is pressed, `INKEY$` will return the letters of the associated macro  to  unless this macro has been set to empty with the [KEY](#KEY) statement, in which case it returns the e-ASCII code for the function key.
 	
-### INP
+### INSTR
 ***
-<code><var>code</var> <b>= INP(</b><var>port</var><b>)</b></code>
+<code><var>position</var> <b>= INSTR</b>([<var>start</var>,] <var>parent</var>, <var>chlid</var>)</code>
 
-Returns the value of an emulated machine port.
+Returns the location of the first occurrence of the substring <var>chlid</var> in <var>parent</var>.
 
 #### Parameters
-<code><var>port</var></code> is a numeric expression in `[0 to 65535]`.
+* <var>parent</var> and <var>child</var> are string expressions.
+* <var>start</var> is a numeric expression in `[1 to 255]`, specifying the starting position from where to look; if not specified, the search starts at character 1.
+
+#### Notes
+* If <var>child</var> is not a substring of <var>parent</var> occurring at or before start, `INSTR` returns `0`.
+* If the <var>start</var> index is `0` (instead of `1`), it still searches from the beginning.
+* If <var>child</var> is empty, it is found right away at the <var>start</var> index.
 
 #### Errors
-* <code><var>port</var></code> is not in `[-32768 to 65535]`: <samp>Overflow</samp>.
-* <code><var>port</var></code> has a string value: <samp>Type mismatch</samp>.
-	
+* <var>start</var> has a string value or parent or child have numeric values: <samp>Type mismatch</samp>.
+* <var>start</var> is not in `[-32768 to 32767]`: <samp>Overflow</samp>.
+* <var>start</var> is not in `[1 to 255]`: <samp>Illegal function call</samp>.
+
+### INT
+***
+<code><var>whole</var> <b>= INT(</b><var>number</var><b>)</b></code>
+
+Returns <code><var>number</var></code> truncated towards negative infinity.
+
+#### Parameters
+<code><var>number</var></code> is a numeric expression.
+
+#### Notes
+[FIX](#FIX) truncates towards zero: it removes the fractional part. By contrast, `INT` truncates towards negative infinity.
+
+#### Errors
+<code><var>number</var></code> is a string expression, <samp>Type mismatch</samp> .
+
+
 ### INT
 ***
 <code><var>whole</var> <b>= INT(</b><var>number</var><b>)</b></code>
