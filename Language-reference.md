@@ -399,7 +399,16 @@ Returns one key-press from the keyboard buffer. If the keyboard buffer is empty,
 #### Notes
 * This function takes no arguments.
 * When a function key <kbd>F1</kbd> to <kbd>F15</kbd> is pressed, `INKEY$` will return the letters of the associated macro  to  unless this macro has been set to empty with the [KEY](#KEY) statement, in which case it returns the e-ASCII code for the function key.
-	
+
+### INP
+***
+<code><var>key</var> <b>= INP</b>(<var>port</var>)</code>
+
+Returns the value of a machine port.
+
+#### Parameters
+<var>port</var> is a numeric expression in `[0 to 65535]`.
+
 ### INSTR
 ***
 <code><var>position</var> <b>= INSTR</b>([<var>start</var>,] <var>parent</var>, <var>chlid</var>)</code>
@@ -419,22 +428,6 @@ Returns the location of the first occurrence of the substring <var>chlid</var> i
 * <var>start</var> has a string value or parent or child have numeric values: <samp>Type mismatch</samp>.
 * <var>start</var> is not in `[-32768 to 32767]`: <samp>Overflow</samp>.
 * <var>start</var> is not in `[1 to 255]`: <samp>Illegal function call</samp>.
-
-### INT
-***
-<code><var>whole</var> <b>= INT(</b><var>number</var><b>)</b></code>
-
-Returns <code><var>number</var></code> truncated towards negative infinity.
-
-#### Parameters
-<code><var>number</var></code> is a numeric expression.
-
-#### Notes
-[FIX](#FIX) truncates towards zero: it removes the fractional part. By contrast, `INT` truncates towards negative infinity.
-
-#### Errors
-<code><var>number</var></code> is a string expression, <samp>Type mismatch</samp> .
-
 
 ### INT
 ***
