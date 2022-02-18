@@ -138,7 +138,7 @@ RSET | Copy a right-justified value into a string buffer.
 
 Function | Description
 --- | ---
-INSTR | Find.
+[INSTR](Language-reference#INSTR) | Find.
 [LEFT$](Language-reference#LEFT) | Left substring.
 [LEN](Language-reference#LEN) | String length.
 [MID$](Language-reference#MID) | Substring.
