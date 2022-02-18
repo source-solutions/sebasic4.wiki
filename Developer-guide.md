@@ -557,6 +557,7 @@ SE Basic IV beta releases have an incept date and codename based on characters f
   * New languages: Albanian, Arabic, Bosnian, Czech, Estonian, Icelandic, Indonesian, Irish, Maltese, Norweigan, Slovak, Slovene, Spanish (Latin America), Swahili, Welsh. This brings the total number of localizations to 44.
   * Updated code pages: CP437, CP1250, CP1251, CP1252, CP1253, CP1254, CP1255, CP1257, ATARI-ST, ATASCII, KOI8-R, PETSCII.
   * New code pages: CP1256 (incomplete), APPLE-II, ISO-8859-3, ISO-8859-16, RISC-OS. This brings the total number of code pages to 20.
+  * INSTR function.
 * _TBA_ [Roy](https://bladerunner.fandom.com/wiki/Roy_Batty)
 
 ### Alpha releases
