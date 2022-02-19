@@ -50,8 +50,7 @@ CHAIN | Load a new program and run it, preserving common variables.
 [RENUM](Language-reference#RENUM) | Replace the program's line numbers.
 [RUN](Language-reference#RUN) | Start the current program.
 [SAVE](Language-reference#SAVE) | Store the current program to file.
-[TRON](Language-reference#TRON) | Enable line number tracing.
-[TROFF](Language-reference#TROFF) | Disable line number tracing.
+[TRACE](Language-reference#TRACE) | Toggle line number tracing.
 
 ## Control flow
 
