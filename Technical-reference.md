@@ -20,7 +20,139 @@ During startup, UnoDOS 3 prints a logo in the standard screen (in page 5). After
 clears page 5 (which will not be cleared by the BASIC startup code when running on the Chloe 280SE). Then it copies the last 7K of BASIC to $4000 (which will be DOCK or page 5 depending on the machine), sets the page in the top 16K to page 0, and passees control to the BASIC ROM. The BASIC ROM's NEW routine then sets hi-res mode and clears from $5C00 to $FFFF, displays the copyright notice, and passes control to the user.
 
 ## Keyword tokens
-The final code points of the tokens have not yet been determined.
+The final code points of the tokens have not yet been determined. BASIC is stored in plain text format, so changes to the token arrangement will not break existing programs. These are the current assignments"
+
+Code | Token
+--- | ---
+`$80` | `EOF #`
+`$81` | `FN`
+`$82` | `INKEY$`
+`$83` | `LOC #`
+`$84` | `LOF #`
+`$85` | `PI`
+`$86` | `RND`
+`$87` | `INSTR`
+`$88` | `LEFT$`
+`$89` | `MID$`
+`$8A` | `RIGHT$`
+`$8B` | `STR$`
+`$8C` | `STRING$`
+`$8D` | `SPC`
+`$8E` | `TAB`
+`$8F` | `USING`
+`$90` | `ABS`
+`$91` | `ACOS`
+`$92` | `ASC`
+`$93` | `ASIN`
+`$94` | `ATAN`
+`$95` | `CHR$`
+`$96` | `COS`
+`$97` | `DEEK`
+`$98` | `EXP`
+`$99` | `FIX`
+`$9A` | `INP`
+`$9B` | `INT`
+`$9C` | `LEN`
+`$9D` | `LOG`
+`$9E` | `NOT`
+`$9F` | `PEEK`
+`$A0` | `SIN`
+`$A1` | `SGN`
+`$A2` | `SQR`
+`$A3` | `TAN`
+`$A4` | `USR`
+`$A5` | `VAL`
+`$A6` | `VAL$`
+`$A7` | `MOD`
+`$A8` | `<>`
+`$A9` | `<=`
+`$AA` | `>=`
+`$AB` | `AND`
+`$AC` | `OR`
+`$AD` | `XOR`
+`$AE` | `LINE`
+`$AF` | `OFF`
+`$B0` | `STEP`
+`$B1` | `THEN`
+`$B2` | `TO`
+`$B3` | `_B3`
+`$B4` | `_B4`
+`$B5` | `_B5`
+`$B6` | `_B6`
+`$B7` | `_B7`
+`$B8` | `_B8`
+`$B9` | `_B3`
+`$BA` | `_BA`
+`$BB` | `_BB`
+`$BC` | `_BC`
+`$BD` | `_BD`
+`$BE` | `_BE`
+`$BF` | `_BF`
+`$C0` | `_C0`
+`$C1` | `_C1`
+`$C2` | `_C2`
+`$C3` | `_C3`
+`$C4` | `_C4`
+`$C5` | `BLOAD`
+`$C6` | `BSAVE`
+`$C7` | `CALL`
+`$C8` | `CHDIR`
+`$C9` | `CLEAR`
+`$CA` | `CLOSE #`
+`$CB` | `CLS`
+`$CC` | `COLOR`
+`$CD` | `CONT`
+`$CE` | `COPY`
+`$CF` | `DATA`
+`$D0` | `DEF FN`
+`$D1` | `DELETE`
+`$D2` | `DIM`
+`$D3` | `DOKE`
+`$D4` | `EDIT`
+`$D5` | `ELSE`
+`$D6` | `END`
+`$D7` | `ERROR`
+`$D8` | `FILES`
+`$D9` | `FOR`
+`$DA` | `GOSUB`
+`$DB` | `GOTO`
+`$DC` | `IF`
+`$DD` | `INPUT`
+`$DE` | `KEY`
+`$DF` | `KILL`
+`$E0` | `LET`
+`$E1` | `LIST`
+`$E2` | `LOAD`
+`$E3` | `LOCATE`
+`$E4` | `MERGE`
+`$E5` | `MKDIR`
+`$E6` | `NAME`
+`$E7` | `NEXT`
+`$E8` | `NEW`
+`$E9` | `OLD`
+`$EA` | `ON`
+`$EB` | `OPEN #`
+`$EC` | `OUT`
+`$ED` | `PALETTE`
+`$EE` | `POKE`
+`$EF` | `PRINT`
+`$F0` | `RANDOMIZE`
+`$F1` | `READ`
+`$F2` | `REM`
+`$F3` | `RENUM`
+`$F4` | `RESTORE`
+`$F5` | `RETURN`
+`$F6` | `RMDIR`
+`$F7` | `RUN`
+`$F8` | `SAVE`
+`$F9` | `SCREEN`
+`$FA` | `SOUND`
+`$FB` | `STOP`
+`$FC` | `TRACE`
+`$FD` | `WAIT`
+`$FE` | `WEND`
+`$FF` | `WHILE`
+
 
 ## Microsoft Binary Format
 
