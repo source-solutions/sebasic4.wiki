@@ -1578,7 +1578,7 @@ Breaks program execution, prints a <samp>Break</samp> message on the console and
 
 ### TRACE
 ***
-<code>{<b>TRACE ON</b>|<b>OFF</b>}</code>
+<code><b>TRACE</b> {<b>ON</b>|<b>OFF</b>}</code>
 
 Turns line number tracing on or off. If line number tracing is on, BASIC prints a tag <samp>[100]</samp> to the console when program line <code>100</code> is executed, and so forth.
 
