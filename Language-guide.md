@@ -24,6 +24,7 @@
 * [Date and time](#Date-and-time)
 * [Including data in a program](#Including-data-in-a-program)
 * [Memory and machine ports](#Memory-and-machine-ports)
+* [Legacy feature support](#Legacy-feature-support)
 * [Features not yet implemented](#Features-not-yet-implemented)
 * [Unsupported features](#Unsupported-features)
 
@@ -413,6 +414,25 @@ FRE | Amount of free memory.
 [PEEK](Language-reference#PEEK) | Byte at memory address.
 VARPTR | Memory address of variable
 VARPTR$ | Byte representation of length and memory address of variable
+
+## Legacy feature support
+
+To imporve compatibility with legacy programs, SE Basic IV includes a preprocessor that attempts to convert MS BASIC syntax into SE Basic IV syntax. It applies the following conversions:
+
+MS BASIC | SE Basic IV | Description
+--- | --- | ---
+`><`, `=>`, `=<`|`<>`, `<=`, `>=`| not equal to, less than or equal to, greater than or equal to.
+`[`, `]` | `(`, `)` | used when defining arrays.
+`&H`,`&O`|`$`,`@`| hexadecimal and octal notation.
+`COLOUR`|`COLOR`| alternative spelling. 
+`ELSE`|`:ELSE`| a colon is required before an `ELSE` except if it is the first statement in a line.
+`FNa`|`FN a`| a space is required after `FN`.
+`HEX$(n)`, `OCT$(n)`|`STR$(n, {16\|8})`| hexadecimal or octal string.
+`RND(n)`|`RND`| parameters are not accepted with `RND`.
+`SPACE$(n)`|`STRING$(n,32)`|string of `n` spaces.
+`THEN n`|`THEN GOTO n`| n cannot be an expression.
+`TRON`, `TROFF`|`TRACE {ON\|OFF}`|
+
 
 ## Features not yet implemented
 
