@@ -431,7 +431,7 @@ MS BASIC | SE Basic IV | Description
 `HEX$(n)`, `OCT$(n)`|`STR$(n, {16\|8})`| hexadecimal or octal string.
 `RND(n)`|`RND`| parameters are not accepted with `RND`.
 `SPACE$(n)`|`STRING$(n,32)`|string of `n` spaces.
-`THEN n`|`THEN GOTO n`| n cannot be an expression.
+`THEN n`|`THEN GOTO n`| `n` cannot be an expression.
 `TRON`, `TROFF`|`TRACE {ON\|OFF}`|
 
 
