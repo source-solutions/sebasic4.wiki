@@ -560,16 +560,17 @@ SE Basic IV beta releases have an incept date and codename based on characters f
   * `INSTR` function.
   * `TRACE` {`ON`|`OFF`} replaces {`TRON`|`TROFF`}.
   * BASIC pre-processor converts:
-    * `RND(n)` to `RND` where `n` is any single digit value.
-    * `ELSE` to `:ELSE` except if it is the first statement in a line.
     * `=>` to `>=`, `=<` to `<=` and `><` to `<>`.
-    * `FNa` to `FN a` where `a` is an alphabetical character.
-    * `THEN n` to `THEN GOTO n` where `n` is a numerical character.
-    * `&H` to `$` and `&O` to `@`.
     * `[` to `(` and `]` to `)`.
-    * `TRON` to `TRACE ON` and `TROFF` to `TRACE OFF`.
-    * `HEX$(n)` to `STR$(n, 16)` and `OCT$(n)` to `STR$(n, 8)`.
+    * `&H` to `$` and `&O` to `@`.
+    * `ATN(n)` to `ATAN(n)`
     * `COLOUR` to `COLOR`
+    * `ELSE` to `:ELSE` except if it is the first statement in a line.
+    * `FNa` to `FN a` where `a` is an alphabetical character.
+    * `HEX$(n)` to `STR$(n, 16)` and `OCT$(n)` to `STR$(n, 8)`.
+    * `RND(n)` to `RND` where `n` is any single digit value.
+    * `THEN n` to `THEN GOTO n` where `n` is a numerical character.
+    * `TRON` to `TRACE ON` and `TROFF` to `TRACE OFF`.
     * `SPACE$(n)` to `STRING$(n,32)`.
   * Quick launch applications with `!<application_name>`.
 * _TBA_ [Roy](https://bladerunner.fandom.com/wiki/Roy_Batty)
