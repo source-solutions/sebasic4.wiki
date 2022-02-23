@@ -537,30 +537,30 @@ SE Basic IV beta releases have an incept date and codename based on characters f
     * An SZX snapshot containing only the machine settings and a copy of UnoDOS 3 is provided for use with the FUSE emulator. After a build, a hard reset is required to mount the file system.
     * A change in the location of the localization data necessitates a definition of the start location being set in boot.asm. This can be derived from the symbols.txt file generated when building the interpreter.
 * _TBA_ [Freysa](https://bladerunner.fandom.com/wiki/Freysa_Sadeghpour)
-  * Return of the MERGE command.
-  * LOAD, SAVE and MERGE now use plain text.
+  * Return of the `MERGE` command.
+  * `LOAD`, `SAVE` and `MERGE` now use plain text.
   * Load BASIC programs from incompatible interpreters (must be modified to run).
-  * KEY command to list (KEY LIST) and define (KEY n, f$) the 15 macros. These work in any program that uses the ROM keyboard routine, including apps.
+  * `KEY` command to list (`KEY LIST`) and define (`KEY n, f$`) the 15 macros. These work in any program that uses the ROM keyboard routine, including apps.
   * New default set of macros (`LIST`,`RUN`,`LOAD ".BAS"`,`SAVE ".BAS`,`CONT`,`TRACE`,`BLOAD "",`,`BSAVE "",,`,`KEY`,`SCREEN`,`FILES`,`CHDIR ""`,`FILES "\PROGRAMS"`,`COLOR 7,1`,`KEY LIST`)
   * Full file access from BASIC (append, input, output, random).
   * Fixed file buffers replaced with temporary buffers in workspace.
   * Reorganized token table and reallocated unassigned tokens before commands in the table.
-  * Renamed DPOKE and DPEEK to DOKE and DEEK for consistency with other 16-bit BASICs.
+  * Renamed DPOKE and DPEEK to `DOKE` and `DEEK` for consistency with other 16-bit BASICs.
   * Square brackets enabled as substitutions for parenthesis in the tokenizer.
   * Added a substitution table to the tokenizer and refactored the substitution code.
   * Refactored the way prefix operators are handled in expression scanning.
-  * Expressions between curly braces { and } are not evaluated, but their syntax is checked upon entering. They are interpreted as strings that can be passed to VAL or VAL$ for actual evaluation.
-  * IF / THEN / ELSE directive.
-  * WHILE / WEND loops.
+  * Expressions between curly braces `{` and `}` are not evaluated, but their syntax is checked upon entering. They are interpreted as strings that can be passed to `VAL` or `VAL$` for actual evaluation.
+  * `IF`/`THEN`/`ELSE` directive.
+  * `WHILE`/`WEND` loops.
   * Fixed function key repeat bug.
   * Combined code pages into unified base Unicode font to generate required code pages with BitsNPicas.
   * New languages: Albanian, Arabic, Bosnian, Catalan, Chinese (Pinyin), Czech, Esperanto, Estonian, Icelandic, Indonesian, Irish, Korean, Maltese, Norweigan, Slovak, Slovene, Spanish (Latin America), Swahili, Welsh. This brings the total number of localizations to 48.
   * Updated code pages: CP437, CP1250, CP1251, CP1252, CP1253, CP1254, CP1255, CP1257, ATARI-ST, ATASCII, KOI8-R, PETSCII.
   * New code pages: CP1256 (incomplete), APPLE-II, ISO-8859-3, ISO-8859-16, PINYIN, RISC-OS. This brings the total number of code pages to 23.
-  * INSTR function.
-  * TRACE {ON|OFF} replaces {TRON|TROFF}.
+  * `INSTR` function.
+  * `TRACE` {`ON`|`OFF`} replaces {`TRON`|`TROFF`}.
   * BASIC pre-processor converts:
-    * `RND(`_`n`_`)` to `RND` where `n` is any single digit value.
+    * `RND(n)` to `RND` where `n` is any single digit value.
     * `ELSE` to `:ELSE` except if it is the first statement in a line.
     * `=>` to `>=`, `=<` to `<=` and `><` to `<>`.
     * `FNa` to `FN a` where `a` is an alphabetical character.
