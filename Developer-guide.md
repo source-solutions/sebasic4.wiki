@@ -391,32 +391,31 @@ SE Basic IV beta releases have an incept date and codename based on characters f
 * 200214 [Pris](https://bladerunner.fandom.com/wiki/Pris)
   * Frame interval now configured for 60Hz interrupt.
   * Changes for compatibility with native file system under emulation.
-  * Fixed initialization bug affecting CLEAR command.
-  * BASIC bytes free now calculated from CLEAR address.
+  * Fixed initialization bug affecting `CLEAR` command.
+  * BASIC bytes free now calculated from `CLEAR` address.
   * Space now permitted as a substitute for underscore in file names.
-  * UnoDOS III moved into its own project.
-  * Updated UnoDOS III kernel to 3.1 Wolf.
+  * UnoDOS 3 moved into its own project.
+  * Updated UnoDOS 3 kernel to 3.1 Wolf.
   * Hardened file commands to work around limitations in the kernel.
-  * LOCATE now works correctly for first 22 rows.
-  * BREAK clears the keyboard buffer.
+  * `LOCATE` now works correctly for first 22 rows.
+  * `BREAK` clears the keyboard buffer.
   * Updated system font.
   * Code page support for 437 IBM English US, 1250 Central Europe, 1251 Cyrillic, 1252 Western Europe, 1253 Greek, 1254 Turkish, 1255 Hebrew, ATASCII (Atari 8-bit), Atari ST, MSX2+ (Japanese), PETSCII (Commodore 8-bit)
   * Language support for German, English (US), Spanish, Finnish, French, Greek, Hungarian, Italian, Dutch, Portuguese, Russian, Turkish, Ukrainian
 * 200410 [Leon](https://bladerunner.fandom.com/wiki/Leon_Kowalski)
   * CPU clock is increased to 28MHz on rev4.1 hardware with core EXP27.
-  * New MASKADD system variable enables users to have the maskable interrupt call a custom routine after the FRAME and 
-  * TIME system variables are updated but before the keyboard is read. This removes the need to use IM2 mode and tables in interrupt driven routines.
+  * New `MASKADD` system variable enables users to have the maskable interrupt call a custom routine after the `FRAME` and `TIME` system variables are updated but before the keyboard is read. This removes the need to use IM2 mode and tables in interrupt driven routines.
   * Return of the detokenizer. On editing a line, tokens are now converted back into individual characters. This improves cursor movement in the edit line.
-  * Return of trace (TRON / TROFF). Reports the current line while executing BASIC.
-  * Return of renumbering (RENUM). Enables the user to renumber the program with an optional starting line and increment.
-  * Return of error trapping (ON ERROR CONT / GOTO / STOP). Enables the user to redirect the program when an error is detected.
+  * Return of trace (`TRON`/`TROFF`). Reports the current line while executing BASIC.
+  * Return of renumbering (`RENUM`). Enables the user to renumber the program with an optional starting line and increment.
+  * Return of error trapping (`ON ERROR {CONT|GOTO|STOP}`). Enables the user to redirect the program when an error is detected.
   * Return of extended LIST [<start>][,[<end>]]. Enables a range of lines to be listed where start and end lines are optional.
 * 200523 [Rachael](https://bladerunner.fandom.com/wiki/Rachael)
   * Localization and code page support now works in the VM using the host file system.
   * Default code page is now set to Western European (for regression testing). Default language is now set to French (for regression testing).
   * Channels and streams subsystem update in anticipation of future BASIC file access support in the format OPEN #3,"O","/docs/output.txt".
-  * HEX$ function to convert an integer decimal to a hexadecimal string. Example: H$=HEX$ 16384.
-  * CAPS LOCK is now on by default. Very old BASIC programs written for systems with no lowercase character support fail if CAPS LOCK is off. SHIFT toggles the case of the character so that when CAPS LOCK is on it will produce lower case characters.
+  * HEX$ function to convert an integer decimal to a hexadecimal string. Example: `H$=HEX$ 16384`.
+  * CAPS LOCK is now on by default. Very old BASIC programs written for systems with no lowercase character support fail if `CAPS LOCK` is off. `SHIFT` toggles the case of the character so that when `CAPS LOCK` is on it will produce lower case characters.
   * Updated start screen.
   * Cleaned up code comments and added new section headings.
 * 200612 [Zhora](https://bladerunner.fandom.com/wiki/Zhora)
@@ -425,12 +424,12 @@ SE Basic IV beta releases have an incept date and codename based on characters f
   * Restored setting background color on NEW.
   * Moved channel code in preparation for extension.
   * Fixed ASCIIZ message printing to ensure no tokens are printed.
-  * Fixed DEF FN bug (incorrect token prevented function discovery).
+  * Fixed `DEF FN` bug (incorrect token prevented function discovery).
   * Added two new calculator literals (unused at present).
   * Faster random number generation.
-  * Functions can now be called recursively [10 DEF FN a(x,y)=x+y : PRINT FN a(2,FN a(1,1))=4].
-  * Fixed division bug [IF 1/4<> 0.25 THEN PRINT "BUG"].
-  * Fixed exponentiation [(-10)^5].
+  * Functions can now be called recursively: `10 DEF FN a(x,y)=x+y : PRINT FN a(2,FN a(1,1))=4`.
+  * Fixed division bug: `IF 1/4<> 0.25 THEN PRINT "BUG"`.
+  * Fixed exponentiation: `(-10)^5`.
   * Now passes Daniel Nagy's calculator test suite.
   * Fixed note table (Zeus truncates so constants are hard coded again).
   * Added vector table for frequently called routines.
@@ -469,7 +468,7 @@ SE Basic IV beta releases have an incept date and codename based on characters f
   * Boot ROM now explicitly sets all hardware settings.
   * Source cleanup.
   * Added Linux target.
-  * Fixed LIST bug.
+  * Fixed `LIST` bug.
   * Restored line cursor in auto-listing.
   * Fixed editor bugs; duplicate cursor, missing bell, edit non-existent line.
 * 200930 [Iggy](https://bladerunner.fandom.com/wiki/Iggy_Cygnus)
@@ -502,28 +501,28 @@ SE Basic IV beta releases have an incept date and codename based on characters f
   * Updated docs.
 * 220122 [Gaff](https://bladerunner.fandom.com/wiki/Gaff)
   * Shortcuts
-    * & : AND
-    * ~ : NOT
-    * | : OR
-    * ? : PRINT
-    * ' : carriage return in PRINT statement (replaces \).
+    * `&` : `AND`
+    * `~` : `NOT`
+    * `|` : `OR`
+    * `?` : `PRINT`
+    * `'` : carriage return in `PRINT` statement (replaces `\`).
   * New commands
-    * DPOKE: 16-bit POKE.
-    * OLD: Restore program to state before last NEW.
+    * `DPOKE`: 16-bit POKE.
+    * `OLD`: Restore program to state before last NEW.
   * New functions
-    * DPEEK: 16-bit PEEK.
-    * FIX: Truncate a number towards zero (remove fractional part).
-    * LEFT$, MID$, RIGHT$: Microsoft style string slicing (Timex style string slicing remains available).
-    * STR$: Now incorporates BIN$, HEX$ and OCT$ functionality (base 2 to 36).
-    * STRING$: Defines a string from a repeated character.
+    * `DPEEK`: 16-bit PEEK.
+    * `FIX`: Truncate a number towards zero (remove fractional part).
+    * `LEFT$`, MID$, RIGHT$: Microsoft style string slicing (Timex style string slicing remains available).
+    * `STR$`: Now incorporates BIN$, HEX$ and OCT$ functionality (base 2 to 36).
+    * `STRING$`: Defines a string from a repeated character.
   * New operators
-    * \ : Truncated division
-    * MOD : Module
-    * NOT: Bitwise NOT
-    * AND: Bitwise AND
-    * OR: Bitwise OR
-    * XOR: Bitwise XOR
-    * PRINT: Now supports string multiplication.
+    * `\`: Truncated division
+    * `MOD`: Module
+    * `NOT`: Bitwise NOT
+    * `AND`: Bitwise AND
+    * `OR`: Bitwise OR
+    * `XOR`: Bitwise XOR
+    * `PRINT`: Now supports string multiplication.
   * Interpreter changes
     * Order of precedence changed to match Microsoft BASIC.
     * Timex style boolean operators replaced with Microsoft style 16-bit signed bitwise operators (true = -1, false =0).
@@ -531,7 +530,7 @@ SE Basic IV beta releases have an incept date and codename based on characters f
     * Long variable names are now supported.
     * Various bug fixes and speed improvements.
     * All calculator functions are assigned, and the calculator is now complete.
-    * Added /SYSTEM/TEMPORARY folder (used by NEW/OLD to store/retrieve a copy of the previous program).
+    * Added `/SYSTEM/TEMPORARY` folder (used by `NEW`/`OLD` to store/retrieve a copy of the previous program).
   * Build changes
     * Changed the Linux build target to run with the FUSE emulator. Mounting a folder as the file system does not work on Linux with the ZEsarUX emulator.
     * An SZX snapshot containing only the machine settings and a copy of UnoDOS 3 is provided for use with the FUSE emulator. After a build, a hard reset is required to mount the file system.
@@ -545,7 +544,7 @@ SE Basic IV beta releases have an incept date and codename based on characters f
   * Full file access from BASIC (append, input, output, random).
   * Fixed file buffers replaced with temporary buffers in workspace.
   * Reorganized token table and reallocated unassigned tokens before commands in the table.
-  * Renamed DPOKE and DPEEK to `DOKE` and `DEEK` for consistency with other 16-bit BASICs.
+  * Renamed `DPOKE` and `DPEEK` to `DOKE` and `DEEK` for consistency with other 16-bit BASICs.
   * Square brackets enabled as substitutions for parenthesis in the tokenizer.
   * Added a substitution table to the tokenizer and refactored the substitution code.
   * Refactored the way prefix operators are handled in expression scanning.
