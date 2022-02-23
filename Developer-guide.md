@@ -559,6 +559,19 @@ SE Basic IV beta releases have an incept date and codename based on characters f
   * New code pages: CP1256 (incomplete), APPLE-II, ISO-8859-3, ISO-8859-16, PINYIN, RISC-OS. This brings the total number of code pages to 23.
   * INSTR function.
   * TRACE {ON|OFF} replaces {TRON|TROFF}.
+  * BASIC pre-processor converts:
+    * `RND(`_`n`_`)` to `RND` where `n` is any single digit value.
+    * `ELSE` to `:ELSE` except if it is the first statement in a line.
+    * `=>` to `>=`, `=<` to `<=` and `><` to `<>`.
+    * `FNa` to `FN a` where `a` is an alphabetical character.
+    * `THEN n` to `THEN GOTO n` where `n` is a numerical character.
+    * `&H` to `$` and `&O` to `@`.
+    * `[` to `(` and `]` to `)`.
+    * `TRON` to `TRACE ON` and `TROFF` to `TRACE OFF`.
+    * `HEX$(n)` to `STR$(n, 16)` and `OCT$(n)` to `STR$(n, 8)`.
+    * `COLOUR` to `COLOR`
+    * `SPACE$(n)` to `STRING$(n,32)`.
+  * Quick launch applications with `!<application_name>`.
 * _TBA_ [Roy](https://bladerunner.fandom.com/wiki/Roy_Batty)
 
 ### Alpha releases
