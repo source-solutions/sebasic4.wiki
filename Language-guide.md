@@ -424,6 +424,7 @@ MS BASIC | SE Basic IV | Description
 `><`, `=>`, `=<`|`<>`, `<=`, `>=`| not equal to, less than or equal to, greater than or equal to.
 `[`, `]` | `(`, `)` | used when defining arrays.
 `&H`,`&O`|`$`,`@`| hexadecimal and octal notation.
+`ATN(n)`|`ATAN(n)`|
 `COLOUR`|`COLOR`| alternative spelling. 
 `ELSE`|`:ELSE`| a colon is required before an `ELSE` except if it is the first statement in a line.
 `FNa`|`FN a`| a space is required after `FN`.
