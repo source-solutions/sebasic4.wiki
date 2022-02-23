@@ -451,8 +451,8 @@ SE Basic IV beta releases have an incept date and codename based on characters f
   * US keyboard maps for rev2.1 and rev4.1 devkits.
   * Chloe keyboard maps for rev2.1 and rev4.1 devkits.
   * Printing character codes $07 to $1F now functions as in Microsoft BASIC.
-  * New JSTATE system variable for reading the joystick.
-  * New MSTATE system variable for reading the mouse.
+  * New `JSTATE` system variable for reading the joystick.
+  * New `MSTATE` system variable for reading the mouse.
   * Added delay before error message printing on BREAK and NEW.
   * Sets correct speed on Prism hardware.
   * DB9 port defaults to Kempston (K-stick).
