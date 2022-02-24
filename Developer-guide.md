@@ -572,6 +572,7 @@ SE Basic IV beta releases have an incept date and codename based on characters f
     * `TRON` to `TRACE ON` and `TROFF` to `TRACE OFF`.
     * `SPACE$(n)` to `STRING$(n,32)`.
   * Quick launch applications with `!<application_name>`.
+  * `ON n {GOTO|GOSUB} n1, n2...` command.
 * _TBA_ [Roy](https://bladerunner.fandom.com/wiki/Roy_Batty)
 
 ### Alpha releases
