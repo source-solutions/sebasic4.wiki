@@ -143,7 +143,7 @@ Function | Description
 [LEN](Language-reference#LEN) | String length.
 [MID$](Language-reference#MID) | Substring.
 [RIGHT$](Language-reference#RIGHT) | Right substring.
-SPACE$ | Repeat spaces.
+[SPACE$](Legacy-feature-support) | Repeat spaces.
 [STRING$](Language-reference#STRING) | Repeat characters.
 
 ## Text and the screen
