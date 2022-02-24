@@ -1558,13 +1558,13 @@ The driver for `SCREEN 1` is stored in RAM and can be replaced with a driver for
 
 ### SEEK
 ***
-<code><b>SEEK #</b><var>file_num</var>,<var>file_pos</var></code>
+<code><b>SEEK #</b><var>file_num</var>, <var>file_pos</var></code>
 
 Moves the current position in _`file_num`_ to _`file_pos`_.
 
 #### Parameters
-* <code><var>file_num</var><code> is a numeric expressions yielding a file number.
-* <code><var>file_pos</var><code> is a numeric expressions.
+* <code><var>file_num</var></code> is a numeric expressions yielding a file number.
+* <code><var>file_pos</var></code> is a numeric expressions.
 
 #### Notes
 * No error is raised if the specified file number is not open.
