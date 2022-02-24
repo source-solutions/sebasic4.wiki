@@ -1276,9 +1276,9 @@ Loads a backup from disk of the program that was in memory the last time a `NEW`
 
 ### ON
 ***
-<code><b>ON</b> <var>n</var> {<b>GOTO</b>|<b>GOSUB</b>}<var>line_number_0</var> [, <var>line_number_1</var>] ...</code>
+<code><b>ON</b> <var>n</var> {<b>GOTO</b>|<b>GOSUB</b>} <var>line_number_0</var> [, <var>line_number_1</var>] ...</code>
 
-Jumps to the _`n`_th line number specified in the list. If _`n`_ is `0` or greater than the number of line numbers in the list, no jump is performed. If `GOTO` is specified, the jump is unconditional; if `GOSUB` is specified, jumps to a subroutine.
+Jumps to the `n`th line number specified in the list. If _`n`_ is `0` or greater than the number of line numbers in the list, no jump is performed. If `GOTO` is specified, the jump is unconditional; if `GOSUB` is specified, jumps to a subroutine.
 
 #### Parameters
 * _`n`_ is a numeric expression in `[0 to 255]`.
