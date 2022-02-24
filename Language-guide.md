@@ -102,7 +102,7 @@ Statement | Description
 [GOTO](Language-reference#GOTO) | Jump to another location in the program.
 [IF](Language-reference#IF) | Branch on a condition.
 [NEXT](Language-reference#NEXT) | Iterate a for-loop.
-ON | Calculated jump or subroutine call.
+[ON](Language-reference#ON) | Calculated jump or subroutine call.
 [RETURN](Language-reference#RETURN) | Return from subroutine.
 [STOP](Language-reference#STOP) | Interrupt program execution.
 [WEND](Language-reference#WEND) | Iterate a while-loop.
