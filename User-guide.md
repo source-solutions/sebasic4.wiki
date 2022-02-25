@@ -136,7 +136,7 @@ This behvaior will change in a future release. Programs will be stored in plain 
 
 There are no plans to support Microsoft tokenized or protected formats. These can be converted with [PC-BASIC](http://robhagemans.github.io/pcbasic/) which can also be used to renumber programs.
 
-In a future release, you will be able to auto-run a program using `LOAD "MYPROG.BAS","R"`. This differs slightly from the Microsoft BASIC syntax because SE Basic IV would treat `r` as an undefined variable.
+You can auto-run a program using `LOAD "MYPROG.BAS","R"`. This differs slightly from the Microsoft BASIC syntax because SE Basic IV would treat `r` as an undefined variable.
 
 ### Accessing your drive
 SE Basic IV uses UnoDOS III conventions for filename and paths.
