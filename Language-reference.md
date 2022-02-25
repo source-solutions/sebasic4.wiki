@@ -1161,17 +1161,18 @@ When listing to the screen, the same control characters are recognised as in the
 
 ### LOAD
 ***
-<code><b>LOAD</b> <var>file_spec</var> [<b>, R</b>]</code>
+<code><b>LOAD</b> <var>file_spec</var> [<b>, "R"</b>]</code>
 
-Loads the program stored in a file into memory. Existing variables will be cleared and any program in memory will be erased. <code>LOAD</code> implies a [](#CLEAR">CLEAR</a></code>.
+Loads the program stored in a file into memory. Existing variables will be cleared and any program in memory will be erased. `LOAD` implies a `[CLEAR](#CLEAR)`.
 
-If `,R` is specified, keeps all data files open and runs the specified file.
+If `,"R"` is specified, keeps all data files open and runs the specified file.
 
 #### Parameters
-* The string expression <code><var>file_spec</var></code> is a valid [file specification](#file-specification) indicating the file to read the program from.
+The string expression <code><var>file_spec</var></code> is a valid [file specification](#file-specification) indicating the file to read the program from.
 
 #### Notes
-Unlike Microsoft BASIC, SE Basic IV always expects BASIC programs to be in plain text format.
+* Unlike Microsoft BASIC, SE Basic IV always expects BASIC programs to be in plain text format.
+* Unlike Microsoft BASIC, the `R` directive must be in quotes. Otherwise SE Basic IV would treat it as a variable.
 
 #### Errors
 * <code><var>file_spec</var></code> has a numeric value: <samp>Type mismatch</samp>.
