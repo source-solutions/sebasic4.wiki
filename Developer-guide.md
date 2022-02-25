@@ -575,6 +575,7 @@ SE Basic IV beta releases have an incept date and codename based on characters f
   * Quick launch applications with `!<application_name>`.
   * `ON n {GOTO|GOSUB} n1, n2...` command.
   * `RUNBASIC` app provides a framework for packaging BASIC programs as applications.
+  * An `AUTOEXEC.BAS` program stored in the root path will run automatically on a cold boot or hard reset.
 * _TBA_ [Roy](https://bladerunner.fandom.com/wiki/Roy_Batty)
 
 ### Alpha releases
