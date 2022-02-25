@@ -1161,7 +1161,7 @@ When listing to the screen, the same control characters are recognised as in the
 
 ### LOAD
 ***
-<code><b>LOAD</b> <var>file_spec</var> [<b>, "R"</b>]</code>
+<code><b>LOAD</b> <var>file_spec</var> [<b>,"R"</b>]</code>
 
 Loads the program stored in a file into memory. Existing variables will be cleared and any program in memory will be erased. `LOAD` implies a `[CLEAR](#CLEAR)`.
 
