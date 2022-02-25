@@ -124,7 +124,7 @@ To run the program, type the command `RUN`. SE Basic IV will now execute all pro
 
 A program can be stored on a drive by using the `SAVE "MYPROG.BAS"` command. The program will be written to the current working directory with the name specified in the command.
 
-You can read a program file into memory with `LOAD "MYPROG.BAS"`. This will erase the program currently in memory and replace it with the one read from the current working directory. To access files in a different directory, specify a path from the current directory. The path specification follows UnoDOS III conventions. The only valid path separator is the slash /. For example, `LOAD "BASIC/MYPROG.BAS"`.
+You can read a program file into memory with `LOAD "MYPROG.BAS"`. This will erase the program currently in memory and replace it with the one read from the current working directory. To access files in a different directory, specify a path from the current directory. The path specification follows UnoDOS 3 conventions. The only valid path separator is the slash /. For example, `LOAD "BASIC/MYPROG.BAS"`.
 
 The current behaviour of SE Basic IV is as follows:
 * The `.BAS` extension is not included automatically if it is ommitted from the filename.
@@ -139,7 +139,7 @@ You can auto-run a program using `LOAD "MYPROG.BAS","R"`. This differs slightly 
 If you save a program called `AUTOEXEC.BAS` in the root folder, it will run automatically when you power on or hard reset your computer.
 
 ### Accessing your drive
-SE Basic IV uses UnoDOS III conventions for filename and paths.
+SE Basic IV uses UnoDOS 3 conventions for filename and paths.
 
 ### Compatible BASIC files
 When plain text support is added, SE Basic IV should be able to load any `.BAS` file with a valid line range. However, the more it diverges from the Microsoft BASIC dialect, the more work it will require to get it to run. The aim is to gracefully handle various line endings, as is currently done with the `CONFIG.SYS` file.
