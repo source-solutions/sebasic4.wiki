@@ -132,7 +132,7 @@ The order of precedence of operators is as follows, from tightly bound (high pre
 2\. `OR` \
 1\. `XOR`
 
-Unlike Microsoft BASIC, `EQV` and `IMP` are not currently supported. SE Basic IV does not support the alternates for _not equal_ (`><`), _greater than or equal_ (`=<`) or _less than or equal_ (`=>`).
+Unlike Microsoft BASIC, `EQV` and `IMP` are not currently supported. SE Basic IV converts the alternates for _not equal_ (`><`), _greater than or equal_ (`=<`) or _less than or equal_ (`=>`) to standard notation.
 
 Expressions within parentheses `()` are evaluated first. All binary operators are left-associative: operators of equal precedence are evaluated left to right.
 
