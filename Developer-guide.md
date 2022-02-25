@@ -538,6 +538,7 @@ SE Basic IV beta releases have an incept date and codename based on characters f
 * _TBA_ [Freysa](https://bladerunner.fandom.com/wiki/Freysa_Sadeghpour)
   * Return of the `MERGE` command.
   * `LOAD`, `SAVE` and `MERGE` now use plain text.
+  * `LOAD f$,"R"` autoruns program `f$`.
   * Load BASIC programs from incompatible interpreters (must be modified to run).
   * `KEY` command to list (`KEY LIST`) and define (`KEY n, f$`) the 15 macros. These work in any program that uses the ROM keyboard routine, including apps.
   * New default set of macros (`LIST`,`RUN`,`LOAD ".BAS"`,`SAVE ".BAS`,`CONT`,`TRACE`,`BLOAD "",`,`BSAVE "",,`,`KEY`,`SCREEN`,`FILES`,`CHDIR ""`,`FILES "\PROGRAMS"`,`COLOR 7,1`,`KEY LIST`)
@@ -573,6 +574,7 @@ SE Basic IV beta releases have an incept date and codename based on characters f
     * `SPACE$(n)` to `STRING$(n,32)`.
   * Quick launch applications with `!<application_name>`.
   * `ON n {GOTO|GOSUB} n1, n2...` command.
+  * `RUNBASIC` app provides a framework for packaging BASIC programs as applications.
 * _TBA_ [Roy](https://bladerunner.fandom.com/wiki/Roy_Batty)
 
 ### Alpha releases
