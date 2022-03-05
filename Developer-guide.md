@@ -576,6 +576,7 @@ SE Basic IV beta releases have an incept date and codename based on characters f
   * `ON n {GOTO|GOSUB} n1, n2...` command.
   * `RUNBASIC` app provides a framework for packaging BASIC programs as applications.
   * An `AUTOEXEC.BAS` program stored in the root path will run automatically on a cold boot or hard reset.
+  * User-defined channels: `OPEN #s,c$` with the channel creation address in the `open_x` system variable where `s` is a stream `[3 to 15]` and `c$` is an alphabetic character excluding `A`, `F`, `I`, `K`, `O`, `R`, `S` and `W`. `CLOSE #s` with the channel close routine following the channel letter in the channel descriptor.
 * _TBA_ [Roy](https://bladerunner.fandom.com/wiki/Roy_Batty)
 
 ### Alpha releases
