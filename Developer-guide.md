@@ -539,10 +539,11 @@ SE Basic IV beta releases have an incept date and codename based on characters f
   * Return of the `MERGE` command.
   * `LOAD`, `SAVE` and `MERGE` now use plain text.
   * `LOAD f$,"R"` autoruns program `f$`.
+  * `LOAD f$,"T"` and `SAVE f$,"T"` load and save programs in tokenized form.
   * Load BASIC programs from incompatible interpreters (must be modified to run).
   * `KEY` command to list (`KEY LIST`) and define (`KEY n, f$`) the 15 macros. These work in any program that uses the ROM keyboard routine, including apps.
   * New default set of macros (`LIST`,`RUN`,`LOAD ".BAS"`,`SAVE ".BAS`,`CONT`,`TRACE`,`BLOAD "",`,`BSAVE "",,`,`KEY`,`SCREEN`,`FILES`,`CHDIR ""`,`FILES "\PROGRAMS"`,`COLOR 7,1`,`KEY LIST`)
-  * File access from BASIC (input, output, append).
+  * File access from BASIC (input, output, append, experimental random).
   * Fixed file buffers replaced with temporary buffers in workspace.
   * Reorganized token table and reallocated unassigned tokens before commands in the table.
   * Renamed `DPOKE` and `DPEEK` to `DOKE` and `DEEK` for consistency with other 16-bit BASICs.
@@ -574,9 +575,10 @@ SE Basic IV beta releases have an incept date and codename based on characters f
     * `SPACE$(n)` to `STRING$(n,32)`.
   * Quick launch applications with `!<application_name>`.
   * `ON n {GOTO|GOSUB} n1, n2...` command.
-  * `RUNBASIC` app provides a framework for packaging BASIC programs as applications.
-  * An `AUTOEXEC.BAS` program stored in the root path will run automatically on a cold boot or hard reset.
+  * `RUNBASIC` app provides a framework for packaging tokenized BASIC programs as applications.
+  * An `AUTOEXEC.BAS` program in tokenized format stored in the root path will run automatically on a cold boot or hard reset.
   * User-defined channels: `OPEN #s,c$` with the channel creation address in the `open_x` system variable where `s` is a stream `[3 to 15]` and `c$` is an alphabetic character excluding `A`, `F`, `I`, `K`, `O`, `R`, `S` and `W`. `CLOSE #s` with the channel close routine following the channel letter in the channel descriptor.
+  * File commands no-longer use fixed buffers.
 * _TBA_ [Roy](https://bladerunner.fandom.com/wiki/Roy_Batty)
 
 ### Alpha releases
