@@ -1161,11 +1161,12 @@ When listing to the screen, the same control characters are recognised as in the
 
 ### LOAD
 ***
-<code><b>LOAD</b> <var>file_spec</var> [<b>,"R"</b>]</code>
+<code><b>LOAD</b> <var>file_spec</var> [<b>,{"R"|"T"}</b>]</code>
 
 Loads the program stored in a file into memory. Existing variables will be cleared and any program in memory will be erased. `LOAD` implies a `[CLEAR](#CLEAR)`.
 
 If `,"R"` is specified, keeps all data files open and runs the specified file.
+If `,"T"` is specified, loads a tokenized program.
 
 #### Parameters
 The string expression <code><var>file_spec</var></code> is a valid [file specification](#file-specification) indicating the file to read the program from.
@@ -1549,9 +1550,11 @@ Executes a program. Existing variables will be cleared and any program in memory
 
 ### SAVE
 ***
-<code><b>SAVE</b> <var>file_spec</var> </code>
+<code><b>SAVE</b> <var>file_spec</var> [<b>,"T"</b>]</code>
 
 Stores the current program in a file.
+
+If `,"T"` is specified, saves a tokenized program.
 
 #### Parameters
 The string expression <code><var>file_spec</var></code> is a valid [file specification](#file-specification) indicating the file to store to.
