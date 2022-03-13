@@ -128,7 +128,7 @@ You can read a program file into memory with `LOAD "MYPROG.BAS"`. This will eras
 
 The current behaviour of SE Basic IV is as follows:
 * The `.BAS` extension is not included automatically if it is ommitted from the filename.
-* Programs are stored in plain text (non-tokenized) format.
+* Programs are stored in plain text (non-tokenized) format unless otherwise specified.
 
 When loading a program, syntax checking occurs for each line. If the line fails syntax checking, it is added as plain text for you to correct. However, programs must have a valid line range so you may have to renumber them before using them with SE Basic IV.
 
@@ -136,7 +136,9 @@ There are no plans to support Microsoft tokenized or protected formats. These ca
 
 You can auto-run a program using `LOAD "MYPROG.BAS","R"`. This differs slightly from the Microsoft BASIC syntax because SE Basic IV would treat `r` as an undefined variable.
 
-If you save a program called `AUTOEXEC.BAS` in the root folder, it will run automatically when you power on or hard reset your computer.
+You can load and save programs in tokenized format with `{LOAD|SAVE} "MYPROG.BAS","T"`. Because the tokens are not finalized, you should keep a copy of your program in plain text format.
+
+If you save a program called `AUTOEXEC.BAS` in tokenized format in the root folder, it will run automatically when you power on or hard reset your computer.
 
 ### Accessing your drive
 SE Basic IV uses UnoDOS 3 conventions for filename and paths.
