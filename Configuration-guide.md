@@ -48,7 +48,7 @@ The config file currently supports three settings:
 ln=ES-1252
 
 ## Spanish (Latin America)
-ln=ESLA1252
+# ln=ESLA1252
 
 ## Estonian
 # ln=ET-1252
