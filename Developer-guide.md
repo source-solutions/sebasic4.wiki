@@ -233,7 +233,7 @@ RST28H	FWAIT		cpu wait
 16	FCPS	.EQ	string compare (equal)
 17	FCAT		string concatenate
 18	FVALS		VAL$
-19	FUSRS		USR$
+19	FMULS		string by number multiplication
 1A	FREAD		read in
 1B	FNEG		negate
 1C	FASC		character ASCII value
@@ -252,7 +252,7 @@ RST28H	FWAIT		cpu wait
 29	FSGN		signum
 2A	FABS		absolute magnitude
 2B	FPEEK		PEEK
-2C	FIN		IN
+2C	FINP		INP
 2D	FUSR		USR
 2E	FSTRS		STR$
 2F	FCHRS		CHR$
@@ -268,14 +268,10 @@ RST28H	FWAIT		cpu wait
 39	FGET		get argument
 3A	FTRN		truncate
 3B	FSGL		single operation 
-3C	FETOF		e to floating-point
+3C	FDEEK		DEEK
 3D	FRSTK		restack
-
-The following two opcodes can be used to add new instructions, not present in the
-original implementation.
-
-3E	double byte instruction in the form 0x3Exx
-3F	double byte instruction in the form 0x3Fxx
+3E	FXOR		XOR
+3F	FQUOT		integer quotient
 
 A0	FSTK0		stack zero
 A1	FSTK1		stack one
