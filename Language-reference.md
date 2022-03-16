@@ -1556,9 +1556,8 @@ In Microsofr BASIC you can append `, A` to save the file in plain text or `, P` 
 
 #### Errors
 * <code><var>file_spec</var></code> has a number value: <samp>Type mismatch</samp>.
-* <code><var>file_spec</var></code> is an empty string: <samp>Bad file number</samp>.
-* <code><var>file_spec</var></code> contains disallowed characters: <samp>Bad file number</samp> (on <code>CAS1:</code>); <samp>Bad file name</samp> (on disk devices).
-* [](#--strict-protect">strict-protect</a></code> is enabled, the current program is protected and <code>,P</code> is not specified: <samp>Illegal function call</samp>.
+* <code><var>file_spec</var></code> is an empty string: <samp>Bad I/O device</samp>.
+* <code><var>file_spec</var></code> is too long: <samp>Bad I/O device</samp>.
 
 ### SCREEN
 ***
