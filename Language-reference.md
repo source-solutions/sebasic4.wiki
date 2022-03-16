@@ -1137,11 +1137,11 @@ Assigns the value of <code><var>expression</var></code> to the variable or array
 
 ### LIST
 ***
-<code><b>LIST</b> [<var>line_number_0</var>|<b>.</b>] [<b>-</b>[<var>line_number_1</var>|<b>.</b>]] [<b>,</b> <var>file_spec</var> [<var>anything</var>]]</code>
+<code><b>LIST</b> [#</b> <var>file_num</var><b>;</b>] [<var>line_number_0</var>][<b>, </b>][<var>line_number_1</var>]</code>
 
-Prints the program to the screen or a file, starting with <code><var>line_number_0</var></code> up to and including <code><var>line_number_1</var></code>. Also stops program execution and returns control to the user. If the <code>LIST</code> statement ends with a file specification, anything further is ignored. In all cases, any further statements in a compound after <code>LIST</code> will be ignored, both in a program and in direct mode.
+Prints the program to the screen or a file, starting with <code><var>line_number_0</var></code> up to and including <code><var>line_number_1</var></code>. Also stops program execution and returns control to the user. In all cases, any further statements in a compound after <code>LIST</code> will be ignored, both in a program and in direct mode.
 
-When listing to the screen, the same control characters are recognised as in the [](#PRINT">PRINT</a></code> statement.
+When listing to the screen, the same control characters are recognised as in the <code>[PRINT](#PRINT)</code> statement.
 
 #### Notes
 * In Microsoft BASIC, `LIST` will not show line numbers `65531` to `65535` inclusive.
@@ -1150,13 +1150,11 @@ When listing to the screen, the same control characters are recognised as in the
 
 #### Parameters
 * <code><var>line_number_0</var></code> and <code><var>line_number_1</var></code> are line numbers in the range `[0 to 65529]` or a <code>.</code> to indicate the last line edited. The line numbers do not need to exist; they specify a range. If the range is empty, nothing is printed.
-* The string expression <code><var>file_spec</var></code> is a valid [file specification](#file-specification) indicating the file to list to. If this file already exists, it will be overwritten.
+* The string expression <code><var>file_num</var></code> is a valid stream indicating the file to list to.
 
 #### Errors
 * A line number is greater than <code>65529</code>: <samp>Syntax error</samp>.
-* <code><var>file_spec</var></code> has a numeric value: <samp>Type mismatch</samp>.
-* <code><var>file_spec</var></code> ends in a colon but is not a device name or drive letter: <samp>Bad file number</samp>.
-* <code><var>file_spec</var></code> contains disallowed characters: <samp>Bad file number</samp> (on <code>CAS1:</code>); <samp>Bad file name</samp> (on disk devices).
+* <code><var>file_spec</var></code> has a string value: <samp>Type mismatch</samp>.
 
 ### LOAD
 ***
