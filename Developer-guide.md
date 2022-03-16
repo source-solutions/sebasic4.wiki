@@ -531,7 +531,7 @@ SE Basic IV beta releases have an incept date and codename based on characters f
     * Changed the Linux build target to run with the FUSE emulator. Mounting a folder as the file system does not work on Linux with the ZEsarUX emulator.
     * An SZX snapshot containing only the machine settings and a copy of UnoDOS 3 is provided for use with the FUSE emulator. After a build, a hard reset is required to mount the file system.
     * A change in the location of the localization data necessitates a definition of the start location being set in boot.asm. This can be derived from the symbols.txt file generated when building the interpreter.
-* _TBA_ [Freysa](https://bladerunner.fandom.com/wiki/Freysa_Sadeghpour)
+* 220422 [Freysa](https://bladerunner.fandom.com/wiki/Freysa_Sadeghpour)
   * Return of the `MERGE` command.
   * `LOAD`, `SAVE` and `MERGE` now use plain text.
   * `LOAD f$,"R"` autoruns program `f$`.
