@@ -707,7 +707,7 @@ Change the current folder on a disk device to <code><var>dir_spec</var></code>. 
 ***
 <code><b>CLEAR</b> [<var>mem_limit</var>]</code>
 
-Clears all variables, arrays, [DEF FN](#DEF-FN) user functions. Closes all files. Turns off all sound. Resets [PLAU](#PLAY) state and sets music to foreground. Clears all [ON ERROR](#ON-ERROR) traps. Resets [ERR](#ERR) and [ERL](#ERL) to zero. Switches off all events. Turns [MOUSE](#MOUSE) and [STRIG](#STRIG) off. Resets the random number generator. Clears the loop stack. Resets the [DRAM](#DRAW) state and the current graphics position.
+Clears all variables, arrays, [DEF FN](#DEF-FN) user functions. Closes all files. Turns off all sound. Clears all [ON ERROR](#ON-ERROR) traps. Clears the loop stack.
 
 #### Parameters
 <code><var>mem_limit</var></code> specifies the upper limit of usable memory. Default is previous memory size. Default memory size is 65535.
@@ -717,10 +717,8 @@ Clears all variables, arrays, [DEF FN](#DEF-FN) user functions. Closes all files
 
 #### Errors
 * Any of the arguments has a string value: <samp>Type mismatch</samp>.
-* <code><var>mem_limit</var></code>, <code><var>stack_size</var></code> are not in `[-32768 to 65535]`: <samp>Overflow</samp>.
-* <code><var>mem_limit</var></code> or <code><var>stack_size</var></code> equal <code>0</code>: <samp>Illegal function call</samp>.
-* <code><var>mem_limit</var></code> equals <code>-1</code> or <code>65535</code>: <samp>Out of memory</samp>.
-* <code><var>mem_limit</var></code> or <code><var>expr</var></code> are too low: <samp>Out of memory</samp>.
+* <code><var>mem_limit</var></code> is not in `[0 to 65535]`: <samp>Overflow</samp>.
+* <code><var>mem_limit</var></code> is too low: <samp>Address out of range</samp>.
 
 ### CLOSE
 ***
