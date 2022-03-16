@@ -1154,7 +1154,7 @@ When listing to the screen, the same control characters are recognised as in the
 
 #### Errors
 * A line number is greater than <code>65529</code>: <samp>Syntax error</samp>.
-* <code><var>file_spec</var></code> has a string value: <samp>Type mismatch</samp>.
+* <code><var>file_num</var></code> has a string value: <samp>Type mismatch</samp>.
 
 ### LOAD
 ***
