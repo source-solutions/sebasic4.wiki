@@ -1103,7 +1103,7 @@ Code point | Replacement | Usual glyph
 
 ### KEY (macro toggle)
 ***
-<code><b>KEY {ON|OFF}</b></code>
+<code><b>KEY</b> {<b>ON</b>|<b>OFF</b>}</b></code>
 
 Toggles function-key macros `ON` or `OFF`.
 
