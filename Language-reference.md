@@ -1059,7 +1059,19 @@ Prints <code><var>prompt</var></code> to the screen and waits for the user to in
 * If the value entered for a numeric variable is not a valid numeric literal, or the number of values entered does not match the number of variables in the statement, <samp>?Redo from start</samp> is printed and all values must be entered again.
 * A <samp>Syntax error</samp> that is caused after the prompt is printed is only raised after the value shave been entered. No values are stored.
 
-### KEY
+### KEY (macro list)
+***
+<code><b>KEY</b> {<b>ON</b> | <b>OFF</b> | <b>LIST</b></code>
+
+Switches the function-key macros `ON` or `OFF`. If `LIST` is specified, prints a list of the 15 functino keys with the function-key macros defined for those keys to the console.
+
+Most characters are represented by their symbol equivalent in the current [codepage](#codepage). However, some characters get a different representation, which is a symbolic representation of their effect as control characters on the screen.
+
+Code point | Replacemetn | Usual glyph
+--- | --- | ---
+$0d | $1b | ←
+
+### KEY (macro definition)
 ***
 <code><b>KEY</b> <var>key_id</var>, <var>string_value</var></code>
 
