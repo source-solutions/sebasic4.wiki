@@ -15,7 +15,7 @@
 * [Functions](#Functions)
   * [ABS](#ABS), [ACOS](#ACOS), [ASC](#ASC), [ASIN](#ASIN), [ATAN](#ATAN), [CHR$](#CHR), [COS](#COS), [DEEK](#DEEK), [EXP](#EXP), [FIX](#FIX), [FN](#FN), [INKEY$](#INKEY), [INP](#INP), [INSTR](#INSTR), [INT](#INT), [LEFT$](#LEFT), [LEN](#LEN), [LOG](#LOG), [MID$](#MID), [PEEK](#PEEK), [RIGHT$](#RIGHT), [RND](#RND), [SGN](#SGN), [SIN](#SIN), [SQR](#SQR), [STR$](#STR), [STRING$](#STRING), [TAN](#TAN), [USR](#USR), [VAL](#VAL), [VAL$](#VAL-1)
 * [Statements](#Statements)
-  * [BLOAD](#BLOAD), [BSAVE](#BSAVE), [CALL](#CALL), [CHDIR](#CHDIR), [CLEAR](#CLEAR), [CLOSE](#CLOSE), [CLS](#CLS), [COLOR](#COLOR), [CONT](#CONT), [COPY](#COPY), [DATA](#DATA), [DEF FN](#DEF-FN), [DELETE](#DELETE), [DIM](#DIM), [DOKE](#DOKE), [EDIT](#EDIT), [ELSE](#ELSE), [END](#END), [ERROR](#ERROR), [FILES](#FILES), [FOR](#FOR), [GOSUB](#GOSUB), [GOTO](#GOTO), [IF](#IF), [INPUT](#INPUT), [KEY](#KEY), [KILL](#KILL), [LET](#LET), [LINE](#LINE), [LIST](#LIST), [LOAD](#LOAD), [LOCATE](#LOCATE), [MERGE](#MERGE), [MKDIR](#MKDIR), [NAME](#NAME), [NEW](#NEW), [NEXT](#NEXT), [OLD](#OLD), [ON](#ON), [ON ERROR](#ON-ERROR), [OPEN](#OPEN), [OUT](#OUT), [PALETTE](#PALETTE), [POKE](#POKE), [PRINT](#PRINT), [RANDOMIZE](#RANDOMIZE), [READ](#READ), [REM](#REM), [RENUM](#RENUM), [RMDIR](#RMDIR), [RUN](#RUN), [SAVE](#SAVE), [SCREEN](#SCREEN), [SEEK](#SEEK), [SOUND](#SOUND), [STOP](#STOP), [TRACE](#TRACE), [WAIT](#WAIT), [WEND](#WEND), [WHILE](#WHILE) 
+  * [BLOAD](#BLOAD), [BSAVE](#BSAVE), [CALL](#CALL), [CHDIR](#CHDIR), [CLEAR](#CLEAR), [CLOSE](#CLOSE), [CLS](#CLS), [COLOR](#COLOR), [CONT](#CONT), [COPY](#COPY), [DATA](#DATA), [DEF FN](#DEF-FN), [DELETE](#DELETE), [DIM](#DIM), [DOKE](#DOKE), [EDIT](#EDIT), [ELSE](#ELSE), [END](#END), [ERROR](#ERROR), [FILES](#FILES), [FOR](#FOR), [GOSUB](#GOSUB), [GOTO](#GOTO), [IF](#IF), [INPUT](#INPUT), [KEY](#KEY-macro-definition), [KILL](#KILL), [LET](#LET), [LINE](#LINE), [LIST](#LIST), [LOAD](#LOAD), [LOCATE](#LOCATE), [MERGE](#MERGE), [MKDIR](#MKDIR), [NAME](#NAME), [NEW](#NEW), [NEXT](#NEXT), [OLD](#OLD), [ON](#ON), [ON ERROR](#ON-ERROR), [OPEN](#OPEN), [OUT](#OUT), [PALETTE](#PALETTE), [POKE](#POKE), [PRINT](#PRINT), [RANDOMIZE](#RANDOMIZE), [READ](#READ), [REM](#REM), [RENUM](#RENUM), [RMDIR](#RMDIR), [RUN](#RUN), [SAVE](#SAVE), [SCREEN](#SCREEN), [SEEK](#SEEK), [SOUND](#SOUND), [STOP](#STOP), [TRACE](#TRACE), [WAIT](#WAIT), [WEND](#WEND), [WHILE](#WHILE) 
 * [Errors and messages](#Errors-and-messages)
   * [Errors](#errors-76)
   * [Other messages](#Other-messages)
@@ -1059,18 +1059,6 @@ Prints <code><var>prompt</var></code> to the screen and waits for the user to in
 * If the value entered for a numeric variable is not a valid numeric literal, or the number of values entered does not match the number of variables in the statement, <samp>?Redo from start</samp> is printed and all values must be entered again.
 * A <samp>Syntax error</samp> that is caused after the prompt is printed is only raised after the value shave been entered. No values are stored.
 
-### KEY (macro list)
-***
-<code><b>KEY</b> {<b>ON</b> | <b>OFF</b> | <b>LIST</b></code>
-
-Switches the function-key macros `ON` or `OFF`. If `LIST` is specified, prints a list of the 15 functino keys with the function-key macros defined for those keys to the console.
-
-Most characters are represented by their symbol equivalent in the current [codepage](#codepage). However, some characters get a different representation, which is a symbolic representation of their effect as control characters on the screen.
-
-Code point | Replacemetn | Usual glyph
---- | --- | ---
-$0d | $1b | ←
-
 ### KEY (macro definition)
 ***
 <code><b>KEY</b> <var>key_id</var>, <var>string_value</var></code>
@@ -1091,7 +1079,7 @@ Defines the string macro for functino key `key_id`. Only the first 15 characters
 * `key_id` has a string value: <sample>Type mismatch</sample>.
 
 
-### KEY LIST
+### KEY (macro list)
 ***
 <code><b>KEY LIST</b></code>
 
@@ -1112,6 +1100,12 @@ Code point | Replacement | Usual glyph
 `$1D` | `$11` | ◄
 `$1E` | `$18` | ↑
 `$1F` | `$19` | ↓
+
+### KEY (macro toggle)
+***
+<code><b>KEY {ON|OFF}</b></code>
+
+Toggles function-key macros `ON` or `OFF`.
 
 ### KILL
 ***
