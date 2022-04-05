@@ -177,6 +177,15 @@ D7:   Selects which bank the horizontal MMU should use. 0=DOCK, 1=EX.
 ```
 Modes `011`, `100`, `101` and `111` use both banks of VRAM. The first 16,364 bytes are stored in page 5 at offset zero. The second 16,384 bytes are stored in page 7 at offset zero. These modes always use the ULAplus palette.
 
+### Configurable Modes
+Some of the video modes enable the programmer to specify the arrangement of the screen in VRAM and wheteher 
+```
+VRAM offset
+0000-7CFF: avaialble for bitmap
+7D00-7E8F: d0-14 = address offset of each of the 200 scanlines.
+           d15   = 320 pixels (not set) or 640 pixels (set).
+7F00-7FC7: which 16 color palette to use for a given scanline.
+```
 ### Palettes
 ULAplus is controlled by two ports. Port #BF3B is the register port (write only). The byte output is interpreted as follows:
 * Bits 0-5: Select the register sub-group
@@ -247,7 +256,40 @@ IN: Reads keys (bit 0 to bit 4 inclusive)
 ```
 
 # Lambda DMA
-The direct memory access (DMA) core provides 24-bit memory access and blitter functions.
+The Lambda (Linear Address Memory Blitter and Direct Access) chip performs 24-bit direct memory access (DMA) and bit blit (blitter) functions.
+
+## Linear Address Memory
+Paged memory appears in the following order:
+```
+3C000 - 3FFFF : HOME 7 (upper VRAM)
+38000 - 3BFFF : HOME 5 (lower VRAM)
+34000 - 37FFF : HOME 3
+30000 - 33FFF : HOME 1 
+2C000 - 3FFFF : HOME 0 (paged at C000 in 16-bit address space)
+28000 - 3BFFF : HOME 2 (page at 8000 in 16-bit address space)
+24000 - 37FFF : HOME 4 
+20000 - 33FFF : HOME 6 
+10000 - 1FFFF : EX     (eight 8K pages)
+00000 - 0FFFF : DOCK   (eight 8K pages)
+```
+## Blitter
+The following operations are supported:
+```
+    AND
+    NOT
+    OR
+    XOR
+``
+Up to two sources and a destination are specified.
+    
+Optionally, a window is defined (for screen updates).
+    
+Data can be written backwards or forwards as with Z80 block copy operations.
+Source data can be mirrored (read in one direction and written back in the
+opposite direction to flip an image horizonatally).
+
+## Direct Memory Access
+Using the DMA halts the CPU.
 
 # Laura PSG
 The programmable sound generator (PSG) core provides:
