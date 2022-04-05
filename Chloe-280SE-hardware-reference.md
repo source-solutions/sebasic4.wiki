@@ -40,7 +40,25 @@ The video display processor (VDP) core generates a progressive 720×240 pixel pi
 * 32 K
 
 ## I/O
+The VDP uses the ULAplus palette (and I/O ports). It supports the Timex video modes in either video page (5 or 7), with or without ULAplus. It also provides four new modes. Video modes are selected via port #FF:
 
+### D0-2: Screen mode.
+* `000` – 256×192 (cell attributes) Spectrum [1]
+* `001` – 256×192 (offset cell attributes) Offset Spectrum [1][2]
+* `010` – 256×192 (byte attributes) Timex 8x1 [1]
+* `011` – 160×200 × 8bpp (256 colors) chunky [3][5]
+* `100` – 320/640×200 × 4/2bpp (16 colors/line from 256) low/med res [4][5]
+* `101` – 320×200 × 4bpp (15 colors/line from 256) filled [4][5][6]
+* `110` – 512×192 × 1bpp (2 colors from 256) Timex mono [1]
+* `111` – 320/640 × 200 (byte attributes) low/med res [4][5][7]
+
+1. With or without ULAplus.
+2. Offset from start of VRAM page by $2000.
+3. Standard screen size on C64, Amstrad CPC. 
+4. Standard screen size on Atari ST, Amiga.
+5. Following the bitmap data there are 200 entries that specify the offset to the start of each line of data and 200 entries that specify which of 256 palettes to use for each line. This requires a total of 4096 palette registers.
+6. In filled mode, zero is replaced with the previous value written to the screen. This limits the number of colors per line to 15 from each palette.
+7. Attibute byte is offset by 160 bytes from the bitmap byte. Attributes have foreground/background as per VIC II hi-res mode. Low bits of the attribute byte are background. High bits are foreground.
 
 # Arturo FPU
 The floating point unit (FPU) core provides 40-bit floating point arithmetic operations:
