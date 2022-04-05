@@ -165,6 +165,18 @@ The VDP uses the ULAplus palette (and I/O ports). It supports the Timex video mo
 6. In filled mode, zero is replaced with the previous value written to the screen. This limits the number of colors per line to 15 from each palette.
 7. Attibute byte is offset by 160 bytes from the bitmap byte. Attributes have foreground/background as per VIC II hi-res mode. Low bits of the attribute byte are background. High bits are foreground.
 
+```
+D3-5: Sets the BRIGHT screen colour in hi-res mode.
+        000 - Black on white.     100 - Green on magenta.
+        001 - Blue on yellow.     101 - Cyan on red.
+        010 - Red on cyan.        110 - Yellow on blue.
+        011 - Magenta on green.   111 - White on black.
+D6:   If set disables the generation of the timer interrupt.*
+D7:   Selects which bank the horizontal MMU should use. 0=DOCK, 1=EX.
+* may want to revist this, and consider the raster interrupt
+```
+Modes `011`, `100`, `101` and `111` use both banks of VRAM. The first 16,364 bytes are stored in page 5 at offset zero. The second 16,384 bytes are stored in page 7 at offset zero. These modes always use the ULAplus palette.
+
 ### Palettes
 ULAplus is controlled by two ports. Port #BF3B is the register port (write only). The byte output is interpreted as follows:
 * Bits 0-5: Select the register sub-group
@@ -221,6 +233,19 @@ The floating point unit (FPU) core provides 40-bit floating point arithmetic ope
 # Cola GLU
 The general logic unit (GLU) core provides integration for all the components that are not covered by other coprocessors, such as memory paging.
 
+Port #FE deals with basic I/O. As mentioned before addresses are fully decoded, so whereas on a normal Spectrum every even I/O address will address the ULA, the 280SE will only respond to the correct port. The port is decoded as follows:
+```
+D0-2: Border
+D3:   MIC
+D4:   EAR/beeper
+
+IN: Reads keys (bit 0 to bit 4 inclusive)
+#fefe  SHIFT, Z, X, C, V            #effe  0, 9, 8, 7, 6
+#fdfe  A, S, D, F, G                #dffe  P, O, I, U, Y
+#fbfe  Q, W, E, R, T                #bffe  ENTER, L, K, J, H
+#f7fe  1, 2, 3, 4, 5                #7ffe  SPACE, SYM SHFT, M, N, B
+```
+
 # Lambda DMA
 The direct memory access (DMA) core provides 24-bit memory access and blitter functions.
 
@@ -267,3 +292,20 @@ The joystick is configurable. By default it uses the Kempston standard on port `
 
 # Mouse
 K-mouse is supported on the standard port via PS/2.
+
+# I/O block
+```
+#..FF - Alicia / Cola (Timex control) register
+#..FE - Cola (GPIO) registers
+#..FD - Cola(MMU) registers
+#..FC - Lambda registers
+#..FA - Arturo (FPU) registers
+#..F8 - Laura (PSG) mixer
+#..F6 - Laura (PSG) data port
+#..F5 - Laura (PSG) register select
+#..F4 - Cola (Timex MMU) register
+#..EB - MMC SPI
+#..E7 - MMC device
+#..E3 - MMC RAM
+#..3B - ZXI registers
+```
