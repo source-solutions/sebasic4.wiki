@@ -239,6 +239,33 @@ The floating point unit (FPU) core provides 40-bit floating point arithmetic ope
 * Multiplication
 * Division
 
+```
+;fsub   x36
+;fmul   x37
+;fdiv   x13
+;fadd   x34
+; example ADD operation
+; STKEND points to end of calculator stack
+    ld hl, (stkend);    // next free entry in calculator stack
+    push hl;        // save it for write back
+    dec hl;         // point to last byte of value on stack
+    ld bc, $103B;       // FPU port range = ($013B to $0A3B)
+    otdr;           // write two 40-bit numbers to the FPU registers
+    ld a, fadd;     // op-code
+    out (c), a;     // BC = $003B (op-code port)
+    pop hl;         // HL = stkend
+    ld b, $5;       // BC = $053B (first register) - result is order-reversed
+    inir;           // write result to calculator stack
+    ld (stkend), hl;    // udpate stackend.
+; need to double check what order OTDR and INIR do the various operations in.
+; this has the advantage of a single op code to write or read the registers.
+; the down side is it uses a lot of port addresses, but the up-side is that you can
+; directly access each byte of either of the registers
+; FPU should take R1 and R2 and put the result in reverse order in R1.
+; I've used the ZXI ports because #3B is safe. Unfortunately it clashes with SpectraNet
+; but there's no way around it as OTDR and INIR stop on B = 0.
+```
+
 # Cola GLU
 The general logic unit (GLU) core provides integration for all the components that are not covered by other coprocessors, such as memory paging.
 
@@ -350,4 +377,47 @@ K-mouse is supported on the standard port via PS/2.
 #..E7 - MMC device
 #..E3 - MMC RAM
 #..3B - ZXI registers
+```
+
+# 512K memory map
+```
+$7C000: HOME 7 \_ 32K frame
+$78000: HOME 5 /  buffer
+$74000: HOME 3
+$70000: HOME 1
+$6C000: HOME 0
+$68000: HOME 2
+$64000: HOME 4
+$60000: HOME 6
+$5C000: DMA 7
+$58000: DMA 6
+$54000: DMA 5
+$50000: DMA 4
+$4C000: DMA 3
+$48000: DMA 2
+$44000: DMA 1
+$40000: DMA 0
+$3C000: DOCK 6 / 7
+$38000: DOCK 4 / 5
+$34000: DOCK 2 / 3
+$30000: DOCK 0 / 1
+$2C000: EX 6 / 7
+$28000: EX 4 / 5
+$24000: EX 2 / 3
+$20000: EX 0 / 1
+$1C000: MMCRAM 9 / A
+$18000: MMCRAM 7 / 8
+$14000: MMCRAM 5 / 6
+$10000: MMCRAM 3 / 4
+$0C000: MMCRAM 1 / 2
+$08000: MMCROM / MMCRAM 0
+$04000: ROM1
+$00000: ROM0
+
+Physical RAM map after booting
+---------------
+$C000 HOME 0
+$8000 EX 4 / 5
+$4000 EX 2 / 3
+$0000 ROM 1
 ```
