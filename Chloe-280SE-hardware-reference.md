@@ -39,6 +39,9 @@ The video display processor (VDP) core generates a progressive 720×240 pixel pi
 * 12 K
 * 32 K
 
+## I/O
+
+
 # Arturo FPU
 The floating point unit (FPU) core provides 40-bit floating point arithmetic operations:
 * Addition
