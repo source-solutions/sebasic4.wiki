@@ -285,6 +285,32 @@ IN: Reads keys (bit 0 to bit 4 inclusive)
 # Lambda DMA
 The Lambda (Linear Address Memory Blitter and Direct Access) chip performs 24-bit direct memory access (DMA) and bit blit (blitter) functions.
 
+```
+; blitter
+; parameter format (little endian)
+; source: 24-bit address
+; mask: 24-bit address
+; dest: 24-bit address
+; screen width: 16-bit (160 to 640)
+; rectangle width: 16-bit (1 to 640)
+; rectangle depth: 16-bit (1 to 200)
+; operand: 8-bit
+; operands:
+; $00 - copy source to dest
+; $01 - copy source (and mask) to dest
+; $02 - fill dest with zero
+; $03 - swap source/dest
+; $04 - copy mirror of source/mask to dest
+; $05 - copy flip of source/mask to dest
+; $06 - copy mirror/flip of source/mask to dest
+; PARAMS points to 16 bytes of data (see parameter format)
+    ld hl, params;      // blitter data
+    ld bc, $0F7F;       // let's use the ZX printer port
+    otir;           // write 15 bytes of data to the relevant ports  ($0f7f to $017f)
+    ld a, (hl);     // get the operand
+    out (c),a;      // do the blitter operation (#007F)
+```
+
 ## Linear Address Memory
 Paged memory appears in the following order:
 ```
