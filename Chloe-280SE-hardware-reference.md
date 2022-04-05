@@ -332,7 +332,7 @@ The following operations are supported:
     NOT
     OR
     XOR
-``
+```
 Up to two sources and a destination are specified.
     
 Optionally, a window is defined (for screen updates).
