@@ -28,6 +28,7 @@ SE Basic IV would not exist without those contributing code, reporting bugs, sen
 * __Eduardo Llana Ugalde__
 
 ### Localization
+* Basque: __Baskman__
 * Brazilian Portuguese: __Rodrigo Fernandes__, __Caroline Eira__
 * Bulgarian: __Vessela Kateva__
 * Croatian: __Antonela Prusina__
