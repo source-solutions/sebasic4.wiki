@@ -551,7 +551,7 @@ SE Basic IV beta releases have an incept date and codename based on characters f
   * `WHILE`/`WEND` loops.
   * Fixed function key repeat bug.
   * Combined code pages into unified base Unicode font to generate required code pages with BitsNPicas.
-  * New languages: Albanian, Arabic, Bosnian, Catalan, Chinese (Pinyin), Czech, Esperanto, Estonian, Icelandic, Indonesian, Irish, Korean, Maltese, Norweigan, Slovak, Slovene, Spanish (Latin America), Swahili, Welsh. This brings the total number of localizations to 48.
+  * New languages: Albanian, Arabic, Basque, Bosnian, Catalan, Chinese (Pinyin), Czech, Esperanto, Estonian, Icelandic, Indonesian, Irish, Korean, Maltese, Norweigan, Slovak, Slovene, Spanish (Latin America), Swahili, Welsh. This brings the total number of localizations to 48.
   * Updated code pages: CP437, CP1250, CP1251, CP1252, CP1253, CP1254, CP1255, CP1257, ATARI-ST, ATASCII, KOI8-R, PETSCII.
   * New code pages: CP1256 (incomplete), APPLE-II, ISO-8859-3, ISO-8859-16, PINYIN, RISC-OS. This brings the total number of code pages to 23.
   * `INSTR` function.
@@ -574,10 +574,11 @@ SE Basic IV beta releases have an incept date and codename based on characters f
   * `RUNBASIC` app provides a framework for packaging tokenized BASIC programs as applications.
   * An `AUTOEXEC.BAS` program in tokenized format stored in the root path will run automatically on a cold boot or hard reset.
   * User-defined channels: `OPEN #s,c$` with the channel creation address in the `open_x` system variable where `s` is a stream `[3 to 15]` and `c$` is an alphabetic character excluding `A`, `F`, `I`, `K`, `O`, `R`, `S` and `W`. `CLOSE #s` with the channel close routine following the channel letter in the channel descriptor.
-  * File commands no-longer use fixed buffers.
+  * File commands completely refactored and no-longer use fixed buffers.
   * Updated the behavior of `CLEAR`, `CLOSE`, `END` and `RUN` to match the documentation / Microsoft BASIC.
   * `CALL` and `RUN f$` now take comma-separated BASIC variables as parameters.
   * IM1 priority changed to run call user routine first.
+  * First beta release of the public API (for OS calls).
 * _TBA_ [Roy](https://bladerunner.fandom.com/wiki/Roy_Batty)
 
 ### Alpha releases
