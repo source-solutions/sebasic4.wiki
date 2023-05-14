@@ -1574,8 +1574,8 @@ Change the video mode. Video modes are described in the <a href="#videomodes">Vi
 
 Video mode | Notes
 --- | ---
-`0` | Text mode.</br>80x24 characters.</br>Two attributes picked from 16 colors.
-`1` | Bitmap mode.</br>240 x 192 pixels.</br>40x24 characters of 6x8 pixels.</br>8x1 attributes from 16 colors.
+`0` | Text mode. 80 x 24 characters. Two attributes picked from 16 colors.
+`1` | Bitmap mode. 240 x 192 pixels. 40 x 24 characters of 6 x 8 pixels. 8 x 1 attributes from 16 colors.
 
 #### Notes
 The driver for `SCREEN 1` is stored in RAM and can be replaced with a driver for any screen mode supported by the hardware. 
