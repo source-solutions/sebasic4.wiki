@@ -2,7 +2,7 @@
 
 [SE Basic IV](https://cheveron.github.io/sebasic4/) is a free open-source Z80 interpreter for Microsoft BASIC. Although it aims for a high degree of compatibility there are some differences. SE Basic IV is designed to run on the [Chloe 280SE](Chloe-280SE) but it is also compatible with Timex Sinclair models with 128K of RAM, esxDOS, Timex video modes and ULAplus. SE Basic IV runs plain text `.BAS` files. It implements floating-point arithmetic in the extended [Microsoft Binary Format](Technical-reference#microsoft-binary-format-extended) (MBF) and can therefore read and write binary data files created by 6502 versions of Microsoft BASIC.  
 
-This is the documentation for _SE Basic version 4.2-b9 (Freysa)_.
+This is the documentation for _SE Basic version 4.2-b10 (Roy)_.
 
 * [Quick start guide](Quick-start-guide), the essentials needed to get started.
 * [User's guide](User-guide), in-depth guide to using BASIC.
