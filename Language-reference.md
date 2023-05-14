@@ -756,7 +756,7 @@ Clears the screen or part of it. If <code><var>x</var></code> is not specified, 
 
 ### COLOR
 ***
-<code><b>COLOR</b> <var>foreground</var><b>,</b> <var>background</var> [<b>,</b> <var>border</var>]]</code>
+<code><b>COLOR</b> <var>foreground</var><b>,</b> <var>background</var> [<b>,</b> <var>border</var>]</code>
 
 Changes the current foreground and background attributes. All new characters printed will take the newly set attributes. Existing characters on the screen are not affected.
 
