@@ -1565,7 +1565,7 @@ In Microsofr BASIC you can append `, A` to save the file in plain text or `, P` 
 
 ### SCREEN
 ***
-<code><b>SCREEN</b> [<var>mode</var>]</code>
+<code><b>SCREEN</b> <var>mode</var></code>
 
 Change the video mode. Video modes are described in the <a href="#videomodes">Video Modes</a> section.
 
