@@ -15,7 +15,7 @@
 * [Functions](#Functions)
   * [ABS](#ABS), [ACOS](#ACOS), [ASC](#ASC), [ASIN](#ASIN), [ATAN](#ATAN), [CHR$](#CHR), [COS](#COS), [DEEK](#DEEK), [EXP](#EXP), [FIX](#FIX), [FN](#FN), [INKEY$](#INKEY), [INP](#INP), [INSTR](#INSTR), [INT](#INT), [LEFT$](#LEFT), [LEN](#LEN), [LOG](#LOG), [MID$](#MID), [PEEK](#PEEK), [RIGHT$](#RIGHT), [RND](#RND), [SGN](#SGN), [SIN](#SIN), [SQR](#SQR), [STR$](#STR), [STRING$](#STRING), [TAN](#TAN), [USR](#USR), [VAL](#VAL), [VAL$](#VAL-1)
 * [Statements](#Statements)
-  * [BLOAD](#BLOAD), [BSAVE](#BSAVE), [CALL](#CALL), [CHDIR](#CHDIR), [CLEAR](#CLEAR), [CLOSE](#CLOSE), [CLS](#CLS), [COLOR](#COLOR), [CONT](#CONT), [COPY](#COPY), [DATA](#DATA), [DEF FN](#DEF-FN), [DELETE](#DELETE), [DIM](#DIM), [DOKE](#DOKE), [EDIT](#EDIT), [ELSE](#ELSE), [END](#END), [ERROR](#ERROR), [FILES](#FILES), [FOR](#FOR), [GOSUB](#GOSUB), [GOTO](#GOTO), [IF](#IF), [INPUT](#INPUT), [KEY](#KEY-macro-definition), [KILL](#KILL), [LET](#LET), [LINE](#LINE), [LIST](#LIST), [LOAD](#LOAD), [LOCATE](#LOCATE), [MERGE](#MERGE), [MKDIR](#MKDIR), [NAME](#NAME), [NEW](#NEW), [NEXT](#NEXT), [OLD](#OLD), [ON](#ON), [ON ERROR](#ON-ERROR), [OPEN](#OPEN), [OUT](#OUT), [PALETTE](#PALETTE), [POKE](#POKE), [PRINT](#PRINT), [RANDOMIZE](#RANDOMIZE), [READ](#READ), [REM](#REM), [RENUM](#RENUM), [RMDIR](#RMDIR), [RUN](#RUN), [SAVE](#SAVE), [SCREEN](#SCREEN), [SEEK](#SEEK), [SOUND](#SOUND), [STOP](#STOP), [TRACE](#TRACE), [WAIT](#WAIT), [WEND](#WEND), [WHILE](#WHILE) 
+  * [ARC](#ARC), [BLOAD](#BLOAD), [BSAVE](#BSAVE), [CALL](#CALL), [CHDIR](#CHDIR), [CIRCLE](#CIRCLE), [CLEAR](#CLEAR), [CLOSE](#CLOSE), [CLS](#CLS), [COLOR](#COLOR), [CONT](#CONT), [COPY](#COPY), [DATA](#DATA), [DEF FN](#DEF-FN), [DELETE](#DELETE), [DIM](#DIM), [DOKE](#DOKE), [DRAW](#DRAW), [EDIT](#EDIT), [ELSE](#ELSE), [END](#END), [ERROR](#ERROR), [FILES](#FILES), [FOR](#FOR), [GOSUB](#GOSUB), [GOTO](#GOTO), [IF](#IF), [INPUT](#INPUT), [KEY](#KEY-macro-definition), [KILL](#KILL), [LET](#LET), [LINE](#LINE), [LIST](#LIST), [LOAD](#LOAD), [LOCATE](#LOCATE), [MERGE](#MERGE), [MKDIR](#MKDIR), [NAME](#NAME), [NEW](#NEW), [NEXT](#NEXT), [OLD](#OLD), [ON](#ON), [ON ERROR](#ON-ERROR), [OPEN](#OPEN), [OUT](#OUT), [PALETTE](#PALETTE), [PLOT](#PLOT), [POKE](#POKE), [PRINT](#PRINT), [RANDOMIZE](#RANDOMIZE), [READ](#READ), [REM](#REM), [RENUM](#RENUM), [RMDIR](#RMDIR), [RUN](#RUN), [SAVE](#SAVE), [SCREEN](#SCREEN), [SEEK](#SEEK), [SOUND](#SOUND), [STOP](#STOP), [TRACE](#TRACE), [WAIT](#WAIT), [WEND](#WEND), [WHILE](#WHILE) 
 * [Errors and messages](#Errors-and-messages)
   * [Errors](#errors-76)
   * [Other messages](#Other-messages)
@@ -641,6 +641,12 @@ The string value assigned to `a$` should be an expression using `x$`. For exampl
 * Expressions between curly braces `{` and `}` are not evaluated, but their syntax is checked upon entering. They are interpreted as strings that can be passed to VAL$ for actual evaluation.
 
 ## Statements
+### ARC
+***
+<code><b>ARC</b> <var>x</var> <b>,</b> <var>y</var> <b>,</b> <var>a</var></code>
+
+Draws a segment of a circle starting at the last [PLOT](#PLOT) location and ending <var>x</var> pixels to the right and <var>y</var> pixels up. The number of radians it must turn through is specified in <var>a</var>.
+
 ### BLOAD
 ***
 <code><b>BLOAD</b> <var>file_spec</var> <b>,</b> <var>offset</var></code>
@@ -702,6 +708,12 @@ Change the current folder on a disk device to <code><var>dir_spec</var></code>. 
 * No matching path is found: <samp>Path not found</samp>.
 * <code><var>dir_spec</var></code> has a numeric value: <samp>Type mismatch</samp>.
 * <code><var>dir_spec</var></code> is empty: <samp>Bad file name</samp>.
+
+### CIRCLE
+***
+<code><b>CIRCLE</b> <var>x</var> <b>,</b> <var>y</var> <b>,</b> <var>r</var></code>
+
+Draws a circle where <var>x</var> and <var>y</var> are the center coordinates and <var>r</var> is the radius.
 
 ### CLEAR
 ***
@@ -900,6 +912,12 @@ Sets the 16-bit value of the memory byte pair at <code><var>segment</var> * 16 +
 * <code><var>address</var></code> is not in `[-32768 to 65535]`: <samp>Overflow</samp>.
 * <code><var>value</var></code> is not in `[-32768 to 32767]`: <samp>Overflow</samp>.
 * <code><var>value</var></code> is not in `[0 to 65535]`: <samp>Illegal function call</samp>.
+
+### DRAW
+***
+<code><b>DRAW</b> <var>x</var> <b>,</b> <var>y</var></code>
+
+Draws a line <var>x</var> pixels to the right and <var>y</var> pixels up from the last [PLOT](#PLOT) location. Accepts negative values.
 
 ### EDIT
 ***
@@ -1385,7 +1403,11 @@ Colors are entered in compressed RGB format (lowest to highest bit). The red and
 * <code><var>attrib</var></code> or <code><var>colour</var></code> is not in `[ to 32767]`: <samp>Overflow</samp>
 * <code><var>attrib</var></code> or <code><var>colour</var></code> is not in range: <samp>Illegal function call</samp>
 
+### PLOT
+***
+<code><b>PLOT</b> <var>x</var> <b>,</b> <var>y</var></code>
 
+Draws a pixel at coordinates <var>x</var> and <var>y</var>.
 
 ### POKE
 ***
