@@ -585,8 +585,9 @@ SE Basic IV beta releases have an incept date and codename based on characters f
      * `PLOT` command sets a pixel to the current foreground/background color combination.
      * `CIRCLE` draws a circle in the the current color combination (0 to 239 by 0 to 121).
      * `DRAW` draws a line x, y distance from the last `PLOT` location (negative values accepted).
+     * Vector table for user-definable screen modes.
   * 80 column mode (`SCREEN 0`) updates.
-     * Line drawing commands can be entered in text mode but will produce a runtime error.`
+     * Line drawing commands can be entered in text mode but will produce a runtime error.
      * `PALETTE` values preserved when changing screen mode.
   * PLAY command for accessing the square wave and the GM-MIDI capabilities of the sound chip.
   * Refactored and removed the miscellaneous module to make room for the PLAY command.
