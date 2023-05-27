@@ -580,6 +580,16 @@ SE Basic IV beta releases have an incept date and codename based on characters f
   * IM1 priority changed to run call user routine first.
   * First beta release of the public API (for OS calls).
 * _TBA_ [Roy](https://bladerunner.fandom.com/wiki/Roy_Batty)
+  * Updated `COLOR` and `PALETTE` commands to work in any screen mode. `
+  * 40 column mode (`SCREEN 1`).
+     * `PLOT` command sets a pixel to the current foreground/background color combination.
+     * `CIRCLE` draws a circle in the the current color combination (0 to 239 by 0 to 121).
+     * `DRAW` draws a line x, y distance from the last `PLOT` location (negative values accepted).
+  * 80 column mode (`SCREEN 0`) updates.
+     * Line drawing commands can be entered in text mode but will produce a runtime error.`
+     * `PALETTE` values preserved when changing screen mode.
+  * PLAY command for accessing the square wave and the GM-MIDI capabilities of the sound chip.
+  * Refactored and removed the miscellaneous module to make room for the PLAY command.
 
 ### Alpha releases
 
