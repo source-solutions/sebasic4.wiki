@@ -580,7 +580,7 @@ SE Basic IV beta releases have an incept date and codename based on characters f
   * IM1 priority changed to run call user routine first.
   * First beta release of the public API (for OS calls).
 * _TBA_ [Roy](https://bladerunner.fandom.com/wiki/Roy_Batty)
-  * Updated `COLOR` and `PALETTE` commands to work in any screen mode. `
+  * Updated `COLOR` and `PALETTE` commands to work in any screen mode.
   * 40 column mode (`SCREEN 1`).
      * `PLOT` command sets a pixel to the current foreground/background color combination.
      * `CIRCLE` draws a circle in the the current color combination (0 to 239 by 0 to 121).
