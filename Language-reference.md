@@ -15,7 +15,7 @@
 * [Functions](#Functions)
   * [ABS](#ABS), [ACOS](#ACOS), [ASC](#ASC), [ASIN](#ASIN), [ATAN](#ATAN), [CHR$](#CHR), [COS](#COS), [DEEK](#DEEK), [EXP](#EXP), [FIX](#FIX), [FN](#FN), [INKEY$](#INKEY), [INP](#INP), [INSTR](#INSTR), [INT](#INT), [LEFT$](#LEFT), [LEN](#LEN), [LOG](#LOG), [MID$](#MID), [PEEK](#PEEK), [RIGHT$](#RIGHT), [RND](#RND), [SGN](#SGN), [SIN](#SIN), [SQR](#SQR), [STR$](#STR), [STRING$](#STRING), [TAN](#TAN), [USR](#USR), [VAL](#VAL), [VAL$](#VAL-1)
 * [Statements](#Statements)
-  * [ARC](#ARC), [BLOAD](#BLOAD), [BSAVE](#BSAVE), [CALL](#CALL), [CHDIR](#CHDIR), [CIRCLE](#CIRCLE), [CLEAR](#CLEAR), [CLOSE](#CLOSE), [CLS](#CLS), [COLOR](#COLOR), [CONT](#CONT), [COPY](#COPY), [DATA](#DATA), [DEF FN](#DEF-FN), [DELETE](#DELETE), [DIM](#DIM), [DOKE](#DOKE), [DRAW](#DRAW), [EDIT](#EDIT), [ELSE](#ELSE), [END](#END), [ERROR](#ERROR), [FILES](#FILES), [FOR](#FOR), [GOSUB](#GOSUB), [GOTO](#GOTO), [IF](#IF), [INPUT](#INPUT), [KEY](#KEY-macro-definition), [KILL](#KILL), [LET](#LET), [LINE](#LINE), [LIST](#LIST), [LOAD](#LOAD), [LOCATE](#LOCATE), [MERGE](#MERGE), [MKDIR](#MKDIR), [NAME](#NAME), [NEW](#NEW), [NEXT](#NEXT), [OLD](#OLD), [ON](#ON), [ON ERROR](#ON-ERROR), [OPEN](#OPEN), [OUT](#OUT), [PALETTE](#PALETTE), [PLOT](#PLOT), [POKE](#POKE), [PRINT](#PRINT), [RANDOMIZE](#RANDOMIZE), [READ](#READ), [REM](#REM), [RENUM](#RENUM), [RMDIR](#RMDIR), [RUN](#RUN), [SAVE](#SAVE), [SCREEN](#SCREEN), [SEEK](#SEEK), [SOUND](#SOUND), [STOP](#STOP), [TRACE](#TRACE), [WAIT](#WAIT), [WEND](#WEND), [WHILE](#WHILE) 
+  * [BLOAD](#BLOAD), [BSAVE](#BSAVE), [CALL](#CALL), [CHDIR](#CHDIR), [CIRCLE](#CIRCLE), [CLEAR](#CLEAR), [CLOSE](#CLOSE), [CLS](#CLS), [COLOR](#COLOR), [CONT](#CONT), [COPY](#COPY), [DATA](#DATA), [DEF FN](#DEF-FN), [DELETE](#DELETE), [DIM](#DIM), [DOKE](#DOKE), [DRAW](#DRAW), [EDIT](#EDIT), [ELSE](#ELSE), [END](#END), [ERROR](#ERROR), [FILES](#FILES), [FOR](#FOR), [GOSUB](#GOSUB), [GOTO](#GOTO), [IF](#IF), [INPUT](#INPUT), [KEY](#KEY-macro-definition), [KILL](#KILL), [LET](#LET), [LINE](#LINE), [LIST](#LIST), [LOAD](#LOAD), [LOCATE](#LOCATE), [MERGE](#MERGE), [MKDIR](#MKDIR), [NAME](#NAME), [NEW](#NEW), [NEXT](#NEXT), [OLD](#OLD), [ON](#ON), [ON ERROR](#ON-ERROR), [OPEN](#OPEN), [OUT](#OUT), [PALETTE](#PALETTE), [PLAY](#PLAY), [PLOT](#PLOT), [POKE](#POKE), [PRINT](#PRINT), [RANDOMIZE](#RANDOMIZE), [READ](#READ), [REM](#REM), [RENUM](#RENUM), [RMDIR](#RMDIR), [RUN](#RUN), [SAVE](#SAVE), [SCREEN](#SCREEN), [SEEK](#SEEK), [SOUND](#SOUND), [STOP](#STOP), [TRACE](#TRACE), [WAIT](#WAIT), [WEND](#WEND), [WHILE](#WHILE) 
 * [Errors and messages](#Errors-and-messages)
   * [Errors](#errors-76)
   * [Other messages](#Other-messages)
@@ -1402,6 +1402,44 @@ Colors are entered in compressed RGB format (lowest to highest bit). The red and
 * <code><var>attrib</var></code> or <code><var>colour</var></code> has a string value: <samp>Type mismatch</samp>.
 * <code><var>attrib</var></code> or <code><var>colour</var></code> is not in `[ to 32767]`: <samp>Overflow</samp>
 * <code><var>attrib</var></code> or <code><var>colour</var></code> is not in range: <samp>Illegal function call</samp>
+
+### PLAY
+***
+<code><b>PLAY</b> <var>string</var><b>[,</b> <var>string</var>[, ...]</code>
+
+PLAY up to 8 strings of music data in [MML](Music-Macro-Language) format to the square wave generator or GM-MIDI.
+
+#### Parameters
+<code><var>string</var></code> is a valid [MML](Music-Macro-Language) command sequence.
+
+#### Errors
+<code><var>string</var></code> is not valid [MML](Music-Macro-Language): <samp>Syntax error</samp>
+
+#### Music Macro Language
+SE Basic IV implements a version of MML (Music Macro Language).
+
+* Other than note names (`c`,`d`,`e`,`f`,`g`,`a`,`b`), commands are case-insensitive.
+* Upper case notes (`C`,`D`,`E`,`F`,`G`,`A`,`B`) are one octave higher than the current octave.
+* The default octave is `4`.
+* `R` is a rest.
+* `-` before a note flattens it.
+* `+` or `#` before a note sharpens it.
+* `&` indicates tied notes.
+* Comments can be enclosed between single quote marks ( `'` ).
+* `O` sets the octave (`1` to `8`).
+* (optional) `L` sets the note length (`0` to `9`) as classic MML, or triplets (`10` to `12`).
+* Phrases in square brackets ( `[``]` ) are played twice.
+* Brackets can be nested up to four levels.
+* A closing bracket without a matching opening bracket loops the preceding phrase indefinitely.
+* `T` sets the tempo in BPM (`32` to `255`, default `120`).
+* `V` sets the volume (`0` to `15`) and switches off envelopes on that channel.
+* `S` sets the envelope waveform (`0` to `15`) and activates it.
+* `M` sets the modulation frequency (`1` to `65536`).
+* `H` sets the MIDI channel (`1` to `16`).
+* `Z` sends a command (`0` to `255`) to the MIDI port.
+* `X` exits the PLAY command immediately.
+* `>` increases the octave by one.
+* `<` decreases the octave by one
 
 ### PLOT
 ***
