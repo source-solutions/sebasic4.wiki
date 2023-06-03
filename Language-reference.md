@@ -1405,12 +1405,13 @@ Colors are entered in compressed RGB format (lowest to highest bit). The red and
 
 ### PLAY
 ***
-<code><b>PLAY</b> <var>string</var><b>[,</b> <var>string</var>[, ...]</code>
+<code><b>PLAY</b>  [#</b> <var>device</var><b>,</b>] <var>string</var><b>[,</b> <var>string</var>[, ...]</code>
 
 PLAY up to 8 strings of music data in [MML](Music-Macro-Language) format to the square wave generator or GM-MIDI.
 
 #### Parameters
-<code><var>string</var></code> is a valid [MML](Music-Macro-Language) command sequence.
+* <code><var>device</var></code> is `0` (PSG) or `1` (MIDI).
+* <code><var>string</var></code> is a valid [MML](Music-Macro-Language) command sequence.
 
 #### Errors
 <code><var>string</var></code> is not valid [MML](Music-Macro-Language): <samp>Syntax error</samp>
