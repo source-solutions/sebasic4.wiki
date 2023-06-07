@@ -356,6 +356,12 @@ Aside from Windows, which has gone back to using numbers, most operating systems
 * `4.0` [Anya](https://buffy.fandom.com/wiki/Anya_Jenkins) - released in 2011 as a fork of OpenSE BASIC 3.1 with 80 column support. 
 * `4.1` [Buffy](https://buffy.fandom.com/wiki/Buffy_Summers) - released in 2013 as a failed attempt to refactor the entire codebase in one go.
 * `4.2.0` [Cordelia](https://buffy.fandom.com/wiki/Cordelia_Chase) - in development since 2019: scheduled for release on November 19, 2023.
+  * SE/OS APIs
+    * File system
+    * Console
+    * Graphics
+    * Sound 
+  * Trimmed messages to save space in the monitor.
 * `4.2.1` [Drusilla](https://buffy.fandom.com/wiki/Drusilla)
 * `4.2.2` [Eve](https://buffy.fandom.com/wiki/Eve_(Potential_Slayer))
 * `4.2.3` [Faith](https://buffy.fandom.com/wiki/Faith_Lehane)
