@@ -6,6 +6,7 @@
   * [Codepage 437](#Codepage-437)
 * [Keycodes](#Keycodes)
   * [Scancodes](#Scancodes)
+* [Palette](#Palette)
 * [Memory model](#Memory-model)
   * [Framebuffer](#Framebuffer)
 * [System variables](#System-variables)
@@ -299,6 +300,37 @@ Key | Code | Notes
 └────┴────┴────┴──────────────────────┴────┴────┴────┴────┘ └───┴───┴───┘
 ```
 __Note__: Code `$61` is present only 88 key and 89 key layouts. Code `$51` is present only on 89 key layouts.
+
+## Palette
+To convert a 24-bit color to an 8-bit ULAplus color, take the most significant bits of the 8-bit values of the RGB color and arrange them in GRB order. Then drop the least significant bit. For example:
+```
+dark orange = #ff8c00
+R = %111[11111], G = %100[01100], B = %000[00000]
+9-bit GRB = %10011100[0]
+8-bit GRB = %10011100
+``
+To convert an 8-bit ULAplus color to a 24-bit color, convert the 2-bit blue value to a 3-bit value by ORing the first two bits to get the least significant bit. Then repeat the values to get the 9-bit value and drop the least significant bit. For example:
+```
+dark orange - %10011100
+R = %111 G=%100 B=%00[0]
+9=bit R = %111 111 11[1]
+9-bit G = %100 100 10[0]
+9-bit B = %000 000 00[0]
+24-bit RGB = %11111111 10010010 00000000
+           = #FF9200
+```
+The canonical 8-bit values for the ULAplus 3-bit values are:
+```
+B      R/G  hex
+%00[0] %000 #00
+       %001 #24
+       %010 #49
+%01[1] %011 #6d
+       %100 #92
+%10[1] %101 #b6
+       %110 #db
+%11[1] %111 #ff
+```
 
 ## Memory model
 
