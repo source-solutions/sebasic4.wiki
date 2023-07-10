@@ -308,7 +308,7 @@ dark orange = #ff8c00
 R = %111[11111], G = %100[01100], B = %000[00000]
 9-bit GRB = %10011100[0]
 8-bit GRB = %10011100
-``
+```
 To convert an 8-bit ULAplus color to a 24-bit color, convert the 2-bit blue value to a 3-bit value by ORing the first two bits to get the least significant bit. Then repeat the values to get the 9-bit value and drop the least significant bit. For example:
 ```
 dark orange - %10011100
