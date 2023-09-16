@@ -49,8 +49,8 @@ Key | Description
 <kbd>Control</kbd> | Sets bit `7` and clears bits `6` and `5` on the next character entered. Enables entering characters `128` to `159`.
 <kbd>Alternate</kbd> | Sets bit `7` on next character entered. Enables entering characters `160` to `255`. 
 <kbd>Help</kbd> | Opens the on-line help. The program is restored on exit.
-<kbd>Ins</kbd> | Insert the last line entered into the edit line.
-<kbd>Compose</kbd> | Used to merge two character glyphs.
+<kbd>Ins</kbd> | Inserts the last line entered into the edit line.
+<kbd>Compose</kbd> | Merges two character glyphs.
 
 When a program is started, the commands in the program are followed until the program quits and returns to direct mode or until user input is required. When a program is running, a few keys have immediate effect:
 
