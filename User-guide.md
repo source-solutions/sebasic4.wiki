@@ -42,15 +42,15 @@ Key | Description
 <kbd>Del</kbd> | Delete the character at the cursor and shift all further characters one position to the left.
 <kbd>Clr</kbd> | Delete the current logical line.
 <kbd>Enter</kbd> | Execute or store the current logical line. A line starting with a number is stored as a program line.
-<kbd>End</kbd> |	Move the cursor to the first position after the end of the logical line.
+<kbd>End</kbd> | Move the cursor to the first position after the end of the logical line.
 <kbd>Home</kbd> | Move the cursor to the top left of the edit line.
 <kbd>Page Up</kbd> | Move backward through the automatic listing.
 <kbd>Page Down</kbd> | Move forward through the automatic listing.
 <kbd>Control</kbd> | Sets bit `7` and clears bits `6` and `5` on the next character entered. Enables entering characters `128` to `159`.
 <kbd>Alternate</kbd> | Sets bit `7` on next character entered. Enables entering characters `160` to `255`. 
-<kbd>Help</kbd> | Reserved
-<kbd>Ins</kbd> | Reserved
-<kbd>Compose</kbd> | Reserved
+<kbd>Help</kbd> | Opens the on-line help. The program is restored on exit.
+<kbd>Ins</kbd> | Insert the last line entered into the edit line.
+<kbd>Compose</kbd> | Used to merge two character glyphs.
 
 When a program is started, the commands in the program are followed until the program quits and returns to direct mode or until user input is required. When a program is running, a few keys have immediate effect:
 
