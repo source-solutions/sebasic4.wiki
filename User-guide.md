@@ -35,8 +35,8 @@ Key | Description
 --- | ---
 <kbd>↑</kbd> | Move the cursor up.
 <kbd>↓</kbd> | Move the cursor down.
-<kbd>←</kbd> | Move the cursor left.
-<kbd>→</kbd> | Move the cursor right.
+<kbd>←</kbd> | Move the cursor left. The left edge of the screen wraps around except at the top row.
+<kbd>→</kbd> | Move the cursor right. The right edge of the screen wraps around except at the bottom row.
 <kbd>Tab</kbd> | Move the cursor to the next tab stop. Tab stops are 8 columns wide.
 <kbd>Backspace</kbd> | Delete the character left of the cursor, shift all further characters on the logical line one position to the left.
 <kbd>Del</kbd> | Delete the character at the cursor and shift all further characters one position to the left.
