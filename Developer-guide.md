@@ -354,8 +354,8 @@ The primary target for SE Basic IV is the Chloe 280SE, a personal color computer
 Aside from Windows, which has gone back to using numbers, most operating systems now have some kind of naming convention. For example, Debian is named after characters from _Toy Story_ while Ubuntu is named after animals in alphabetical order. Because of the usenet:comp.sys.sinclair obsession with _Buffy the Vampire Slayer_, it seemed appropriate to name future releases of SE Basic after female characters from the Buffyverse. The canonical list of version names will continue with 4.2.x releases until the dedicated Chloe core is created. At that point the next release will be a 4.3.x release and this list will be renumbered.
 
 * `4.0` [Anya](https://buffy.fandom.com/wiki/Anya_Jenkins) - released in 2011 as a fork of OpenSE BASIC 3.1 with 80 column support. 
-* `4.1` [Buffy](https://buffy.fandom.com/wiki/Buffy_Summers) - released in 2013 as a failed attempt to refactor the entire codebase in one go.
-* `4.2.0` [Cordelia](https://buffy.fandom.com/wiki/Cordelia_Chase) - in development since 2019: scheduled for release on November 19, 2023.
+* `4.1` [Buffy](https://buffy.fandom.com/wiki/Buffy_Summers) - released in 2013 as a failed attempt to refactor the entire codebase in one go. Nicknamed "Buggy".
+* `4.2` [Cordelia](https://buffy.fandom.com/wiki/Cordelia_Chase) - released on May 1, 2024.
   * Audio: All audio commands now use the PSG instead of the buzzer.
     * `BEEP` command. Equivalent of `PRINT CHR$(7)`.
     * `PLAY` command optimized.
@@ -369,29 +369,29 @@ Aside from Windows, which has gone back to using numbers, most operating systems
   * Messages: trimmed to save space.
   * `NEW` command preserves status of `CAPS LOCK` and screen mode.
   * `SEEK` command (random access for files up to 4GB in length from BASIC).
-* `4.2.1` [Drusilla](https://buffy.fandom.com/wiki/Drusilla)
-* `4.2.2` [Eve](https://buffy.fandom.com/wiki/Eve_(Potential_Slayer))
-* `4.2.3` [Faith](https://buffy.fandom.com/wiki/Faith_Lehane)
-* `4.2.4` [Glory](https://buffy.fandom.com/wiki/Glorificus)
-* `4.2.5` [Harmony](https://buffy.fandom.com/wiki/Harmony_Kendall)
-* `4.2.6` [India](https://buffy.fandom.com/wiki/India_Cohen)
-* `4.2.7` [Jenny](https://buffy.fandom.com/wiki/Jennifer_Calendar)
-* `4.2.8` [Kendra](https://buffy.fandom.com/wiki/Kendra_Young)
-* `4.2.9` [Lucy](https://buffy.fandom.com/wiki/Lucy)
-* `4.2.10` [Molly](https://buffy.fandom.com/wiki/Molly)
-* `4.2.11` [Nikki](https://buffy.fandom.com/wiki/Nikki_Wood)
-* `4.2.12` [Olivia](https://buffy.fandom.com/wiki/Olivia_Williams)
-* `4.2.13` [Peaches](https://buffy.fandom.com/wiki/Peaches)
-* `4.2.14` [Queen](https://buffy.fandom.com/wiki/Queen_Puffles)
-* `4.2.15` [Rona](https://buffy.fandom.com/wiki/Rona)
-* `4.2.16` [Sandy](https://buffy.fandom.com/wiki/Sandy_(vampire))
-* `4.2.17` [Tara](https://buffy.fandom.com/wiki/Tara_Maclay)
-* `4.2.18` [Uftar](https://buffy.fandom.com/wiki/Oofdar)
-* `4.2.19` [Violet](https://buffy.fandom.com/wiki/Violet)
-* `4.2.20` [Willow](https://buffy.fandom.com/wiki/Willow_Rosenberg)
-* `4.2.21` [Xin](https://buffy.fandom.com/wiki/Xin_Rong)
-* `4.2.22` [Yuki](https://buffy.fandom.com/wiki/Yuki_Makimura)
-* `4.2.23` [Zoe](https://buffy.fandom.com/wiki/Zo%C3%AB_Kuryakin)
+* `4.3` [Drusilla](https://buffy.fandom.com/wiki/Drusilla)
+* `4.4` [Eve](https://buffy.fandom.com/wiki/Eve_(Potential_Slayer))
+* `4.5` [Faith](https://buffy.fandom.com/wiki/Faith_Lehane)
+* `4.6` [Glory](https://buffy.fandom.com/wiki/Glorificus)
+* `4.7` [Harmony](https://buffy.fandom.com/wiki/Harmony_Kendall)
+* `4.8` [India](https://buffy.fandom.com/wiki/India_Cohen)
+* `4.9` [Jenny](https://buffy.fandom.com/wiki/Jennifer_Calendar)
+* `5.0` [Kendra](https://buffy.fandom.com/wiki/Kendra_Young)
+* `5.1` [Lucy](https://buffy.fandom.com/wiki/Lucy)
+* `5.2` [Molly](https://buffy.fandom.com/wiki/Molly)
+* `5.3` [Nikki](https://buffy.fandom.com/wiki/Nikki_Wood)
+* `5.4` [Olivia](https://buffy.fandom.com/wiki/Olivia_Williams)
+* `5.5` [Peaches](https://buffy.fandom.com/wiki/Peaches)
+* `5.6` [Queen](https://buffy.fandom.com/wiki/Queen_Puffles)
+* `5.7` [Rona](https://buffy.fandom.com/wiki/Rona)
+* `5.8` [Sandy](https://buffy.fandom.com/wiki/Sandy_(vampire))
+* `5.9` [Tara](https://buffy.fandom.com/wiki/Tara_Maclay)
+* `6.0` [Uftar](https://buffy.fandom.com/wiki/Oofdar)
+* `6.1` [Violet](https://buffy.fandom.com/wiki/Violet)
+* `6.2` [Willow](https://buffy.fandom.com/wiki/Willow_Rosenberg)
+* `6.3` [Xin](https://buffy.fandom.com/wiki/Xin_Rong)
+* `6.4` [Yuki](https://buffy.fandom.com/wiki/Yuki_Makimura)
+* `6.5` [Zoe](https://buffy.fandom.com/wiki/Zo%C3%AB_Kuryakin)
 
 ### Beta releases
 
